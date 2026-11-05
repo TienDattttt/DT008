@@ -1,0 +1,27 @@
+{
+  "scope": "Independent codebase audit after two nonce/key regression tests",
+  "pytest": {
+    "command": ".venv/Scripts/python.exe -m pytest -q --basetemp=.tmp/pytest-codebase-audit",
+    "exit_code": 0,
+    "passed": 103,
+    "warnings": 14,
+    "warning_category": "Known Matplotlib/Pyparsing dependency deprecations",
+    "elapsed_seconds": 12.74
+  },
+  "ruff_check": {
+    "command": ".venv/Scripts/ruff.exe check src scripts tests notebooks .tmp/run_codebase_audit.py",
+    "exit_code": 0
+  },
+  "ruff_format": {
+    "command": ".venv/Scripts/ruff.exe format --check src scripts tests notebooks .tmp/run_codebase_audit.py",
+    "exit_code": 0,
+    "files": 29
+  },
+  "production_algorithm_modified": false,
+  "historical_science_artifacts_modified": false,
+  "full_image_benchmark_rerun": false,
+  "new_official_sts_execution": false,
+  "default_random_nonce_api_roundtrips": 2,
+  "notebook_run_all_rerun": false,
+  "notebook_existing_execution_validated": true
+}

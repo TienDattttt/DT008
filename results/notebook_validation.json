@@ -1,0 +1,30 @@
+{
+  "validated_at": "2026-10-26T03:32:17.816133+07:00",
+  "notebook": "notebooks\\01_reproduce_tyag019.ipynb",
+  "notebook_sha256": "c2d339f77797891a5d51e6a8681dcb2752a20ca5926c695ad12a619933188f12",
+  "notebook_code_sha256": "09b1d4de33c0853700d9905a1014d5978e1185f8154415757087ae93d754d220",
+  "nbformat_valid": true,
+  "cells": 56,
+  "executed_code_cells": 33,
+  "error_outputs": 0,
+  "embedded_plots": 11,
+  "html_tables": 26,
+  "execution_mode": "baseline_plus_recomputation",
+  "full_rebuild_executed_in_this_notebook_validation": false,
+  "baseline_unchanged": true,
+  "baseline_status": "passed",
+  "execution_artifacts": "results\\notebook_runs\\20261025T202909119466Z",
+  "csv_exports": 10,
+  "pytest": "101 passed; 14 known dependency deprecation warnings",
+  "ruff": "check and format passed; 28 files",
+  "independent_review": {
+    "status": "passed",
+    "maximum_code_cell_lines": 40,
+    "paper_table1_rows": 16,
+    "paper_table2_values_checked": 60,
+    "paper_table5_rows": 5,
+    "paper_table7_comparison_rows": 12,
+    "baseline_files_unchanged": 345,
+    "scope": "Default mode executed; full-rebuild notebook branch not executed"
+  }
+}

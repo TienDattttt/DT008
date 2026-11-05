@@ -1,0 +1,254 @@
+{
+  "status": "complete",
+  "classification": "declared reconstruction, not exact Table 7 replication",
+  "started_at_utc": "2026-10-25T17:08:23.380972+00:00",
+  "parent_run": "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\results\\reproduction",
+  "parent_key_fingerprint": "d077c0fbc5ce770ad1128f24d6902e5b7f1fa917bd2fcabbbe7be379d4f67c0f",
+  "configuration": {
+    "profile": "figure10-camera-reconstruction-v1",
+    "seed": 20261025,
+    "source": {
+      "path": "references/camera_candidate.tif",
+      "url": "https://links.uwaterloo.ca/Repository/TIF/camera.tif",
+      "file_sha256": "0a3f8f865cf5048fa9188bbb54091c1728a7d01a508d83d60c3da7d2e7d83a39",
+      "selection": "Official Waterloo camera image visually matches Figure 10; author-original bytes and input resolution are unverified."
+    },
+    "side_rule": "floor(sqrt(nominal_fraction * height * width)), capped to fit image",
+    "coordinate_rule": "Zero-based [top, left, bottom_exclusive, right_exclusive] rectangles",
+    "random_rule": "NumPy PCG64; draw top then left independently and uniformly from valid integer positions; allow overlap",
+    "cases": [
+      {
+        "name": "corner",
+        "placement": "corners",
+        "count": 4,
+        "nominal_fraction_each": 0.05
+      },
+      {
+        "name": "center",
+        "placement": "center",
+        "count": 1,
+        "nominal_fraction_each": 0.15
+      },
+      {
+        "name": "random",
+        "placement": "random",
+        "count": 14,
+        "nominal_fraction_each": 0.03
+      }
+    ],
+    "note": "Declared mask reconstruction, not exact Table 7 replication. Never adjust masks, seed or image to match published outcomes."
+  },
+  "cipher_configuration": {
+    "nonce_bytes": 16,
+    "mixing_steps": 256,
+    "warmup_steps": 1024
+  },
+  "config_sha256": "abf172f866ebdb2e746504746faf7e213385afe1d6dcafb9fe4693beecb38810",
+  "source_config_sha256": "6b749dfcbbc631d49d363b467e64ddccac5caad621a7e4adf1207a2b5350168d",
+  "module_sha256": "fc5e9acb8aed54075ae09fe236b7191b590464ee0c568e93a4d63e66a47dc17b",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "nonce_hex": "309450a554c32cff6ed19ac4e9e6b9e6",
+  "source_file_sha256": "0a3f8f865cf5048fa9188bbb54091c1728a7d01a508d83d60c3da7d2e7d83a39",
+  "source_pixel_sha256": "7e12901bff000a7fc1220c9667108353e9ef9a1b7bb406d34256016bfacb71d2",
+  "width": 256,
+  "height": 256,
+  "paper_reference": {
+    "corner": {
+      "effective_area_percent": 19.77,
+      "mse": 1437.56,
+      "psnr": 16.55,
+      "ssim": 0.7963
+    },
+    "center": {
+      "effective_area_percent": 14.91,
+      "mse": 1943.84,
+      "psnr": 15.24,
+      "ssim": 0.8305
+    },
+    "random": {
+      "effective_area_percent": 32.87,
+      "mse": 2841.69,
+      "psnr": 13.6,
+      "ssim": 0.6059
+    }
+  },
+  "caveats": [
+    "Visual source match does not establish author-original pixel equality or input resolution.",
+    "Original rectangle coordinates, rounding and random seed are undisclosed.",
+    "Masks are declared before running and are not fitted to Table 7 areas or metrics."
+  ],
+  "cases": [
+    {
+      "name": "corner",
+      "nominal_fraction_each": 0.05,
+      "rectangle_count": 4,
+      "square_side_pixels": 57,
+      "rectangles": [
+        {
+          "top": 0,
+          "left": 0,
+          "bottom_exclusive": 57,
+          "right_exclusive": 57
+        },
+        {
+          "top": 0,
+          "left": 199,
+          "bottom_exclusive": 57,
+          "right_exclusive": 256
+        },
+        {
+          "top": 199,
+          "left": 0,
+          "bottom_exclusive": 256,
+          "right_exclusive": 57
+        },
+        {
+          "top": 199,
+          "left": 199,
+          "bottom_exclusive": 256,
+          "right_exclusive": 256
+        }
+      ],
+      "effective_area_percent": 19.830322265625,
+      "occluded_pixels": 12996,
+      "changed_ciphertext_pixels": 12950,
+      "changed_plaintext_pixels": 13062,
+      "feedback_error_recurrence_verified": true,
+      "modified_blob_sha256": "247f51829aaa509012c250d44df02139cc87ba430714ca745f55ab2ca1988c40",
+      "recovered_pixel_sha256": "5e41b8760e785f1f8213a3c8e15f5905d7d9e78299bb466c9b6f172f57ea1266",
+      "mse": 1418.7411041259766,
+      "psnr": 16.61177209461012,
+      "ssim": 0.7970968294963205,
+      "ssim_global": 0.8346995262739354
+    },
+    {
+      "name": "center",
+      "nominal_fraction_each": 0.15,
+      "rectangle_count": 1,
+      "square_side_pixels": 99,
+      "rectangles": [
+        {
+          "top": 78,
+          "left": 78,
+          "bottom_exclusive": 177,
+          "right_exclusive": 177
+        }
+      ],
+      "effective_area_percent": 14.95513916015625,
+      "occluded_pixels": 9801,
+      "changed_ciphertext_pixels": 9753,
+      "changed_plaintext_pixels": 9851,
+      "feedback_error_recurrence_verified": true,
+      "modified_blob_sha256": "9ffe60f639508efc4d9d2323c1f5315fd55e4f7329435b07896965fd5e6409f8",
+      "recovered_pixel_sha256": "e1b9c494069dfe81271c5085be43c6205b4e533e178abe0ec936c7dfec56200b",
+      "mse": 1960.4783935546875,
+      "psnr": 15.207183005676608,
+      "ssim": 0.8286834303071124,
+      "ssim_global": 0.7467927911566692
+    },
+    {
+      "name": "random",
+      "nominal_fraction_each": 0.03,
+      "rectangle_count": 14,
+      "square_side_pixels": 44,
+      "rectangles": [
+        {
+          "top": 37,
+          "left": 34,
+          "bottom_exclusive": 81,
+          "right_exclusive": 78
+        },
+        {
+          "top": 135,
+          "left": 30,
+          "bottom_exclusive": 179,
+          "right_exclusive": 74
+        },
+        {
+          "top": 132,
+          "left": 66,
+          "bottom_exclusive": 176,
+          "right_exclusive": 110
+        },
+        {
+          "top": 135,
+          "left": 142,
+          "bottom_exclusive": 179,
+          "right_exclusive": 186
+        },
+        {
+          "top": 65,
+          "left": 17,
+          "bottom_exclusive": 109,
+          "right_exclusive": 61
+        },
+        {
+          "top": 199,
+          "left": 116,
+          "bottom_exclusive": 243,
+          "right_exclusive": 160
+        },
+        {
+          "top": 11,
+          "left": 68,
+          "bottom_exclusive": 55,
+          "right_exclusive": 112
+        },
+        {
+          "top": 57,
+          "left": 116,
+          "bottom_exclusive": 101,
+          "right_exclusive": 160
+        },
+        {
+          "top": 124,
+          "left": 168,
+          "bottom_exclusive": 168,
+          "right_exclusive": 212
+        },
+        {
+          "top": 209,
+          "left": 136,
+          "bottom_exclusive": 253,
+          "right_exclusive": 180
+        },
+        {
+          "top": 158,
+          "left": 186,
+          "bottom_exclusive": 202,
+          "right_exclusive": 230
+        },
+        {
+          "top": 13,
+          "left": 7,
+          "bottom_exclusive": 57,
+          "right_exclusive": 51
+        },
+        {
+          "top": 133,
+          "left": 194,
+          "bottom_exclusive": 177,
+          "right_exclusive": 238
+        },
+        {
+          "top": 198,
+          "left": 24,
+          "bottom_exclusive": 242,
+          "right_exclusive": 68
+        }
+      ],
+      "effective_area_percent": 35.125732421875,
+      "occluded_pixels": 23020,
+      "changed_ciphertext_pixels": 22924,
+      "changed_plaintext_pixels": 23308,
+      "feedback_error_recurrence_verified": true,
+      "modified_blob_sha256": "9b298980af7fa3ed3f66c3058e36ab241365859905731bd1ec4d076f608b1998",
+      "recovered_pixel_sha256": "81a1588fb0e115516282377b41ad860cfcf31dd4ef5cadc13fafb1d66f9c5d1d",
+      "mse": 3563.7337036132812,
+      "psnr": 12.611751165053596,
+      "ssim": 0.5689795626680153,
+      "ssim_global": 0.5681687961900437
+    }
+  ],
+  "finished_at_utc": "2026-10-25T17:08:36.861043+00:00"
+}

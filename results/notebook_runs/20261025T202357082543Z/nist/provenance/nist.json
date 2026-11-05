@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "kind": "executed_stage",
+  "stage": "nist",
+  "recorded_at_utc": "2026-10-25T20:25:29.390806+00:00",
+  "inputs": [
+    {
+      "base": "project",
+      "path": ".tools/nist_sts/assess.exe",
+      "sha256": "647b621de9af277c18012616652aa85872788f279af5e5bbe153bf8c71a90998"
+    },
+    {
+      "base": "project",
+      "path": ".tools/nist_sts/build.json",
+      "sha256": "cb1640ac12c1aee54aee95bd4cd292fad5919f5a8078c20d7386d2545f48c57a",
+      "snapshot": "provenance/sources/cb1640ac12c1aee54aee95bd4cd292fad5919f5a8078c20d7386d2545f48c57a/build.json"
+    },
+    {
+      "base": "project",
+      "path": "results/reproduction/keystream.bin",
+      "sha256": "322ad28e23d0da7507afe97a16cfa84135974b11310f4d802c23d268e379aff3"
+    },
+    {
+      "base": "project",
+      "path": "scripts/setup_nist.py",
+      "sha256": "db4b5a3b7088a33c181b11ed731b562073ee51c635837c31e659aa5738e34c7c",
+      "snapshot": "provenance/sources/db4b5a3b7088a33c181b11ed731b562073ee51c635837c31e659aa5738e34c7c/setup_nist.py"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/artifacts.py",
+      "sha256": "f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf",
+      "snapshot": "provenance/sources/f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf/artifacts.py"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/nist.py",
+      "sha256": "e68cbc58416e7a37c6e714911016e17c69d179feb0ca5cbfb4b441fe4a238ab6",
+      "snapshot": "provenance/sources/e68cbc58416e7a37c6e714911016e17c69d179feb0ca5cbfb4b441fe4a238ab6/nist.py"
+    },
+    {
+      "base": "project",
+      "path": "third_party/nist_sts/source/templates/template9",
+      "sha256": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca"
+    },
+    {
+      "base": "project",
+      "path": "third_party/nist_sts/sts-2_1_2.zip",
+      "sha256": "0238d2f1d26e120e3cc748ed2d4c674cdc636de37fc4027c76cc2a394fff9157"
+    }
+  ],
+  "outputs": [
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/ApproximateEntropy/results.txt",
+      "sha256": "e233e4423697768f0b24d68abc5d1a4c8523dda538ae0b1f2e625f642cbd9097"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/ApproximateEntropy/stats.txt",
+      "sha256": "3d24e81ddc9131a7e4d896aa305cd47f9275d3f786b93a9069d26145f84e5295"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/BlockFrequency/results.txt",
+      "sha256": "8f14f69f005a45b6c79daa80b5dd60e1e283f4ef5625f3ba7942a6591782bb4c"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/BlockFrequency/stats.txt",
+      "sha256": "98181893f3de81bd45b943ec5e23a20776a643599e0ac5610395ab7a45d8c0be"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/CumulativeSums/data1.txt",
+      "sha256": "edd3584e4f9596b585adace24c468a43e3a58152da0e7cf004689a9d5dc5dbf2"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/CumulativeSums/data2.txt",
+      "sha256": "820562a6f63ba06c8a2f3c0306445677b7ec66f8976a586173a93f4c6aa8a546"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/CumulativeSums/results.txt",
+      "sha256": "7e86740f8a7c00566ebb6a4ea5fe218f1781c5f46684723bfb276946b406e307"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/CumulativeSums/stats.txt",
+      "sha256": "71f6222226dfa8511eee24816165b174072b9f4ad31e882f7a0df289b675f6c6"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/FFT/results.txt",
+      "sha256": "c53f6e89a3b749d87fceb3362c18c63acd6f521ec06148873102ecd0eeb5565b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/FFT/stats.txt",
+      "sha256": "2d3fb4f25f521cc1db1e7eeef7a86e7a38563ba98df4e5c2ff63164eb21223da"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/finalAnalysisReport.txt",
+      "sha256": "59432e0883ce71df7b79931b12deba582c419e995e54d9615d24fccb672defd1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/freq.txt",
+      "sha256": "983ebff09d0f9cf2f3958dc7f1d8e009d1743274bf56e4202701a6034e1357ce"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Frequency/results.txt",
+      "sha256": "98b1ae95498637c82e64b4087fa43b5603e336a002a98e3919ca19c09d52b46f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Frequency/stats.txt",
+      "sha256": "179c5c1d94e3561e0724aa194e54834f8b12801353b331973ca25972c3076323"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/LinearComplexity/results.txt",
+      "sha256": "64a09fc585d8c97db21651e78a06f3a0747d3ac7282833c9fd9bac41d4793a8e"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/LinearComplexity/stats.txt",
+      "sha256": "48007913e36aadccb867ee74976ef78917aae42e5c7fea5e1c41a21503540845"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/LongestRun/results.txt",
+      "sha256": "d3292e4abe0ddd3825b125245efac5da9dc608706a16c48b45c488f25e73a29f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/LongestRun/stats.txt",
+      "sha256": "38a402e18110a971d51ac0fbe1d6ab0c60c428bbb2b7e767eb7bc4a81e2d6525"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data1.txt",
+      "sha256": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data10.txt",
+      "sha256": "d07a778547eca8c191e4cb05dd6643a7a8900f53389431e2060cfacde91c26d5"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data100.txt",
+      "sha256": "0e697ff0097e54b407c5f00417143ecb6df1e36a2bba3c28aa57977a4faf2bbe"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data101.txt",
+      "sha256": "fcba8869d2f5f9d57d423c4a95e5a7dab3f302cb775ad5524b63dd89a92dd615"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data102.txt",
+      "sha256": "a227403e1ec2261c72c0cde9be70790eded1764fc856d98b9e949aaf2c5c8851"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data103.txt",
+      "sha256": "3a3dc99d39cc668e3cf4211cf7c92437c3787c8936b2ed8defe14efdfd79dd92"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data104.txt",
+      "sha256": "ab5b00514590612efa2d20be647eb3939ad5f590ad3e0de897ae4acbec2415c1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data105.txt",
+      "sha256": "fde375ee9aa1dfbe799c5ee82b0df0671555085425f40f4f2bd307b26cffeb41"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data106.txt",
+      "sha256": "25935ef94c1dddce6d3fbc85a7e68815ee0514c00338f39b20d2696178d00a9a"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data107.txt",
+      "sha256": "540051bf7882c8f0987d2f9a3d833ff185126e44d3e008eb7cd26defca45b53e"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data108.txt",
+      "sha256": "1769c037be5ed38b2037462952ca30c983301baf6ef1aa4ccc83546973b9392f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data109.txt",
+      "sha256": "2490854c831b31cc87875a3808165f3bd53b2826d2bc945f0895beaad04c8985"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data11.txt",
+      "sha256": "2c89425c6dd792f1d63f4f13539a05e3cf9dcaa55d5a474fee5eba004ff8f18d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data110.txt",
+      "sha256": "239aa6b2a8915fec5e04c3e8fd4d2d76c90098e87049ec0ae827c8e73b45b4b4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data111.txt",
+      "sha256": "e20d1d2c867ab65255d1ad28f2715af8a103ee0e1257aad55f299ac80ee28368"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data112.txt",
+      "sha256": "dceb5d791f2bd241c68a7d3367d2f231d7df901a5c930043c2fba700009c0a64"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data113.txt",
+      "sha256": "32a68e9f79397990f622c770de7d8de19f6440a97c11b33f5e2748412c6745a3"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data114.txt",
+      "sha256": "8420d77a6b2d17f91b43ec450312a00302cf8fdb3cb975b07f83725e0c2fc505"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data115.txt",
+      "sha256": "06b8021a1999c3579c2f58eaa75ca548067f8977cf0647627a2f3ef1c5e4496c"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data116.txt",
+      "sha256": "936fab7af2a76c3a3e79a0af4626f8c6b8b45ae160e44d2a68fa9971fde5cf2b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data117.txt",
+      "sha256": "274b8f4c2512c6d9b9e89aef183ac03ebce62c5f8e5dd858a25d5576b5015d08"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data118.txt",
+      "sha256": "26e64731346fcc085029a94ff2ccc2f1478805bd39b69348ba130087e91fb047"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data119.txt",
+      "sha256": "c7ba7f46c16a98e9c419d7f9b922441f882904e755641cadd3bca4366ad84541"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data12.txt",
+      "sha256": "33345dfb6581f2a0ae7fb2971a2ed4cadf43777aaeb7067171c6dfe11387d638"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data120.txt",
+      "sha256": "fa5eabfd2b511de3843276a5546524aafa9df1dc95ebcfd40f98b2f292acd7b6"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data121.txt",
+      "sha256": "16da8c5d313e510fc0415a411c426f6594ccc54c01f7c8954a73c9a86c661468"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data122.txt",
+      "sha256": "2f494d885f09ac1b35587f062f007890486d62cc9d67dfada8b216352e55c7ea"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data123.txt",
+      "sha256": "724431a05dba007edfe6d16a675d4c137e9dd12070b8243eb8fd7bb3121c02ed"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data124.txt",
+      "sha256": "3ced1248f7cfd31378501730a186222a151f351c6b9a92b4ac936ece3acf900e"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data125.txt",
+      "sha256": "06cd07d5688b806cf21685b1cdedb8f3941dc5e1470881f40852fb29cb1d95fe"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data126.txt",
+      "sha256": "7ef067dcdb976ed1bc7d10c08b3be4d443c5d22b187c14c3a8569dfea95e5b73"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data127.txt",
+      "sha256": "331f4b548b475383d15a3e5af5cd2dd4b08790a0afe348e8a61ff604a59f046e"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data128.txt",
+      "sha256": "e270a73e192b010bbce9e6540090943e274c61a4e31fffecf2817001e297682b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data129.txt",
+      "sha256": "b787adf48d02ba6b86954983da57c6f4adf4e2ce45be539bc234c9e50730f372"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data13.txt",
+      "sha256": "4bba3860a24f889b704e64832ef48f1715d930095001314ad8171756a30b2579"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data130.txt",
+      "sha256": "ba6c6f537d2d3390af25a8b54098f3273339b00b7d56377f2b890f234911d76b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data131.txt",
+      "sha256": "21a51f53521571f4ac01eb44e4fc614bda0f8745dcb11003602becf80bc86ccf"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data132.txt",
+      "sha256": "71fbfb528b8c0600fe4a81400e47e08a7e2931d1b3d76165ac81960b97b66290"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data133.txt",
+      "sha256": "d142fd86ef4bd4ffe6c875a094282aff190b9b348d961547d87e548db014da22"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data134.txt",
+      "sha256": "34022260f136b2c9011693cdb7626ab30de05189130d3d8af89202f05777f03b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data135.txt",
+      "sha256": "3d8febaed8232ded7e500da818ee44b9683ef35049393d81568c040e9fbf3617"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data136.txt",
+      "sha256": "2f76a631f01c710a5f2c1607379862b960b3441c63458575e13c37ba8eb1bc93"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data137.txt",
+      "sha256": "3072ef3b6821a136d1ed81b808f19bfb099980a0bc739ea0be8c2975989c763c"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data138.txt",
+      "sha256": "6651fd558c90d956e9f7e89ad47c3f710297e8c0a255084183ce20803bda7d7b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data139.txt",
+      "sha256": "3a25b688c6508353cfa28b272d495a2df74a67c4e9344a1c31cfff551d985f1f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data14.txt",
+      "sha256": "4a3b6236ced2a9ff0b745fa117873552ff3cddf8136df69d95084fd3ecf2e372"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data140.txt",
+      "sha256": "6873e037a38e5afddd58b40729619680377b4fe4d8f9f003be578fb02a10af2b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data141.txt",
+      "sha256": "462fff883c19bc17f1b5165574a68d78c249df9f0a97df474e83ec586410b89d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data142.txt",
+      "sha256": "89a1e01640e4486ef2f4702b0c87f1ee1c81f25d9ec82f06b915e934d8727d01"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data143.txt",
+      "sha256": "97bd654d6b591a9929be69e24b36719ccfa60030c9475dce8a5a4ccc65596426"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data144.txt",
+      "sha256": "2de6254b3ed828d22325c6574d428c590d488be8e4b9283cce1756df2317325d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data145.txt",
+      "sha256": "76b27d1a0c4649750d2d9a332c911a7a7ad7b194f88999427f49b5d17026ec6d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data146.txt",
+      "sha256": "3ec92d08b9073aa77f37427c38c3a4c6173089df5c1be6e9cc0d9fb5c6931565"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data147.txt",
+      "sha256": "72f64fa073498831395d2806e225410f105026f9eca2532f968ce0b67627e6d7"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data148.txt",
+      "sha256": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data15.txt",
+      "sha256": "21e45d7ec626c6b4e7c833674fc342b3891d217448fc87c00f6649b77f15b955"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data16.txt",
+      "sha256": "6c6c685444940119cb8be57b99e41fb43a353b54de6b764792ceb11b08d55609"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data17.txt",
+      "sha256": "9d51901b7078f7649a4207eafc04f5e7be7509d410c2dad868adb5b2385cc237"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data18.txt",
+      "sha256": "0790d582545bcda4736fb8df4f8380c19a4c3def417c642659b6d182cc9cceca"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data19.txt",
+      "sha256": "79cbf2444afb027c1123f90db88c4fe696c8a0aac5a3cb9cd737296c52f498e3"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data2.txt",
+      "sha256": "3557c10b97fab729428281cabfcfbe2fff13867dbec0a0516f7ee611fae925b4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data20.txt",
+      "sha256": "581567ca473047859a8d8de5e145531d90b2fccbe08a939947a1b170e8936805"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data21.txt",
+      "sha256": "f6932c886471679041eea3a314f94fffcd0e0411590faaac5b4f00fd0a3c95b4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data22.txt",
+      "sha256": "92d9a11f65e182903c32ed3cddfc52ba527be41e96c424a42d4cef7eeb9a9de3"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data23.txt",
+      "sha256": "c376ae5744cb48f933741dacc0aafda5b08efa943856707fac5dda8d5e195cb1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data24.txt",
+      "sha256": "db3e6d1ddd48a59d1450f612cec2f51517d1e79103c9c21bb669499366b46da8"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data25.txt",
+      "sha256": "cfd41977c7e562bbaa6c4f81bb109ed861c98d9011de4b6c96ff27f2a96e59a2"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data26.txt",
+      "sha256": "141d29d4f1fd4b60a57cbafa0b3217d9222c9a8567806040eb20172eb9bf80c4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data27.txt",
+      "sha256": "c50f0340df382245803ffc39bf36278312c588f2771a7a149be4c4ea29e42875"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data28.txt",
+      "sha256": "71363d3a51d04e7c3bca08f50f968f8e11405e8ecacfe09a4defc02ac9876add"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data29.txt",
+      "sha256": "12e0192d9035544754d1f607e153f9d304c1388c9fe8b45d63c9eb1b2688a336"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data3.txt",
+      "sha256": "b485e69d79fcf76e87376eb778139f86b3d792f5c9f7d36879a5eac9c7cb91f9"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data30.txt",
+      "sha256": "ef21185728f40a7a125a3c5c077303962d8ba977a481419b6ef97fc636f034c9"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data31.txt",
+      "sha256": "7fd281b640e6bc48431255a4c3b378a857001395618dbde5e481e76bad5875be"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data32.txt",
+      "sha256": "8b531c8adb3caa44767ca5f423a6568b74c46d94e141611a90affd2f2202c0a1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data33.txt",
+      "sha256": "89a8dc7e805ac40ab58d08fd8a4d5f61e8e9dd7ada5284d8aefde6d7331df778"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data34.txt",
+      "sha256": "dbf753d48f854ddc356ade47bb85447a74780a8f02b88f58f90925a0e8aeb72b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data35.txt",
+      "sha256": "324fa1e5efb448354785ea3e1c01850e39e09a44e0adf3724a31f3aee06179cb"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data36.txt",
+      "sha256": "48bdea11d257bc7a5b4409c29fe541055eb614c0d6d4757527299ac0eeb1b7df"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data37.txt",
+      "sha256": "99df5c64509a1e961b80b4b7b40d8634b2da224f821110b71e6d88b6a451f9ca"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data38.txt",
+      "sha256": "7971df8b13c4bac0f2f29b91e3ec25f0e457d7e94548a4080b05e0d0dac16350"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data39.txt",
+      "sha256": "d87ecd525f88a0451240c2987dd9b12fa4ef7f6152d2bc3b7c78846397827ba9"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data4.txt",
+      "sha256": "4b079dcaa1480596a5dc433ef86e4467a70630b300105ed19ebda9666582611b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data40.txt",
+      "sha256": "e3d375495e01074eb8a61f4693ab98477f1818a31fd053cef6adf90f2c0e9918"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data41.txt",
+      "sha256": "e43a198f8daf7ec484b02fc88a9f44c28fdceb1416712ef45b3ea195dfbdc478"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data42.txt",
+      "sha256": "2e111bcbacd30b35c1332adf886a04142204f324131f11d3bd5989997b84723e"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data43.txt",
+      "sha256": "e0526c8a6e05a4abeb8c302eae8150b88fdd1d4115a0fb1c9642f7e35912f9f4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data44.txt",
+      "sha256": "d36d67be24c515f7a1fd552f1aae0a74920f79ef8c91cd137a2ced089a0e145f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data45.txt",
+      "sha256": "a0dc66f6314b0da30c82a64fe48bbbcc066d1b37782f3f269635188742b8d52b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data46.txt",
+      "sha256": "2c846eed9eb6c7a1ea072e34c9c54b010a23b4164434d421f7994bd8abc98f50"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data47.txt",
+      "sha256": "c5d2fe223307aba00468dbfb586ec0c84e70015a12a7e29046dc0fad6acb6dd2"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data48.txt",
+      "sha256": "33d4d3f6c648edd39dce056b0b0ec2fd16d0c03e2446f0b6c5101e9cc08319f1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data49.txt",
+      "sha256": "881ab115f41a0597bf894d79d34537d35e04337ed88206b48e9acc1dccb90a02"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data5.txt",
+      "sha256": "4fbee0ab53be19dea9a32c714f023e787076a23ade4fa462724c30f15dc828f0"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data50.txt",
+      "sha256": "e5121a5ce5c4365071bd2b4919808427a81ccc9f5cc8c92dbf24f3e40bebfbda"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data51.txt",
+      "sha256": "c32ace546193b5d8c2a5316374bda4548da9c6214e637a4f1fbb1de497daae49"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data52.txt",
+      "sha256": "f7e0aa5989ff1b064f15227fe50ea1f89885688101e0d3411e3fce351cc11352"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data53.txt",
+      "sha256": "46db1280f537ce3daaf1a209bc590bc709def2978a9326eaa2c9a4d4f146fe7d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data54.txt",
+      "sha256": "4d3caeda725877ec5cf4f59ecdd2bb596d93c11de75e821e0fc425331e94b9db"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data55.txt",
+      "sha256": "3d64216277ec9b1116623b5c6f0cd13b8c0b31124800e06fa27114c20138d628"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data56.txt",
+      "sha256": "087cd9efb5910be4f158f041f0010baeab8a279c55f891bd968c2778c0bc53a9"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data57.txt",
+      "sha256": "1caceb6bca3e94dc8631fc7f6cb20d049c1620d0eb4eed1a57587528976a9f04"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data58.txt",
+      "sha256": "dcda2233339077a12bbe3b60f9a47047b82d4b843110831205c6501ee28cc7fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data59.txt",
+      "sha256": "a663a576611d21f48a59d7bcee6ee3a52ec4a879916f61ca722eade45985e988"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data6.txt",
+      "sha256": "a3cba6baecc1bcfb3695690b3e9ff6d0b028f1d83613606c2cb9dbda06f24c84"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data60.txt",
+      "sha256": "adb16724538fc89e755609f58437c3df87ebfb7d49c211c7f400fb018be05acc"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data61.txt",
+      "sha256": "325a65d0d22f25c420d848a4308499df0c715a495e8e271ac4e88651c2a4cd2f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data62.txt",
+      "sha256": "580e013285eca102a06d4de493b7ff65b68833c945b7347da01b7bf4f8ea0084"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data63.txt",
+      "sha256": "41882d1b3c2e7cb6372e6ca727f773167519b949887eb36a512bcfb92b12d543"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data64.txt",
+      "sha256": "a0472cbd57e967c5c4bc56351c3dc8e810ec9950d06cba2c01ce269edfcbd8e8"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data65.txt",
+      "sha256": "8efb215959d668df7a7160d95180304a7f0b321d0bfadefd3224674c90f3e1ec"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data66.txt",
+      "sha256": "b00e2c4c884714d7b9dec2b95334051420cfa1bc6a198dc412084e8836b404f4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data67.txt",
+      "sha256": "bd7d6d8d80e091c20c0523bb0dad59af93ba915ef42a0d09f8150e32a77f84b8"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data68.txt",
+      "sha256": "dcb05a3109c50a6dfbd31116c463e078e7fe324c79ee45e2b491f00f880b5d81"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data69.txt",
+      "sha256": "e84ecbc7b16636cab194d1588bfd23168be09457058717a24eb953d26ac2a745"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data7.txt",
+      "sha256": "333c167640da4390d8e725e02bb70606e49f1edcb343656ae94b2f141f042398"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data70.txt",
+      "sha256": "71516c9f36505f945eb472a6e44cf220f1e6bf7b7d84980d6978e7e0f22f6c38"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data71.txt",
+      "sha256": "a8ea05f1e0225012eb95078c52190c342459b7c401158ff046052e2e7d1bb007"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data72.txt",
+      "sha256": "768f25f45d7b329eb04d5fabb7617fb345fad674d1b33ed54529b76fd92d1d0d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data73.txt",
+      "sha256": "718fc26673f8383f673063630c40b1b8897f921c454ae5a87946fec65acb7d18"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data74.txt",
+      "sha256": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data75.txt",
+      "sha256": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data76.txt",
+      "sha256": "275b37a25ca73b9dffa0a5bf0ceec54908316ce1bbe6164e88599df8deb231a0"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data77.txt",
+      "sha256": "6c7cf7eae0fbf95ca1f7c63fc27cfa90179dda90bdf763938350dde145603a3d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data78.txt",
+      "sha256": "3a8f470bebcd61858a322a54719720835be45899fdee054b2b12a8b059618fe4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data79.txt",
+      "sha256": "45ac1398a8734d0f85c2dc20a8988bcfac999e0a46df85c01b2f167cfa153146"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data8.txt",
+      "sha256": "d974f7f022916ead76e4175ea0b53e54e61833432f9da6074fee4cbd2a3babdd"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data80.txt",
+      "sha256": "4c5942611bafa1923a6bafaec0e513e83e285b31704b29a9d55ec751f2c1d3f4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data81.txt",
+      "sha256": "d35cc5e3c45eff6fd0c9b95743af83cd3d69327123ac38359513efe7966b5631"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data82.txt",
+      "sha256": "e000137daefdcf3f2b0f680da826f4230e1d3672fa10386d8ea11a064b3e20f2"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data83.txt",
+      "sha256": "f6ccc9dba61d4e97473b2f9882b2d59129f0c664d4e39364590e39b367cd9e0b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data84.txt",
+      "sha256": "3d84b403f0f4bb04d4df4831f6b1131e804f1b01b2060f96ab13ef3e8e22791c"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data85.txt",
+      "sha256": "ed2d5e1f596f7817b673b31ec24f895876d080c9d679ae091cb1e87406b850a9"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data86.txt",
+      "sha256": "e0f14612ef8a557744d76eec298bf515d2b50dfed417eec5b70ef19073cff03d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data87.txt",
+      "sha256": "582e95ebf295728e56e209a66b1d25e97c3fcddcc6001ed3e6aa6aa42505a650"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data88.txt",
+      "sha256": "e9997bf192d1e8d58a839a1294f50fdd887f0ea5f4c2b26cd8b8ab56eb322e4b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data89.txt",
+      "sha256": "b47aa5f483941596162304f6f3cb6e1e92fbe25a6164612e4be27560d3a4ced1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data9.txt",
+      "sha256": "019e6599f9a661de9e45899ef8aa6a2ce9a821888cd449451a8e761d734da419"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data90.txt",
+      "sha256": "e05b6fe5d8897974d600f87219e20652ae0b3afdc952e21f89d5dd5fcf59258a"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data91.txt",
+      "sha256": "34faa560a2ad8227b2c66b66a155909745323432ef728c989fc4f2ffc6c13c59"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data92.txt",
+      "sha256": "f01dfdade6aafaf316c25b39de315a96cf6da7d8e619137e9423a6a338982152"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data93.txt",
+      "sha256": "fe37f5b1e276cdcf2f1bf16c399d86b14707cd6392f3c42f2740fed1bfa2785b"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data94.txt",
+      "sha256": "5a551353a177bd8165322cbd6717618faa9ea37c044b4ef970f7524e70aff8d3"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data95.txt",
+      "sha256": "ee5e33e13df49baa9458f64c8a4772196befa0f9fba41efe1f271a1ac134a61c"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data96.txt",
+      "sha256": "a40051dcffc28d15a7af8bb5b4d0b0844b0b565308767ef4885d3d98c0774889"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data97.txt",
+      "sha256": "82936ad3c3d31b433d85138910fdfe50ff89de90a9e8574e6efc4dfb8f3b5fcc"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data98.txt",
+      "sha256": "779a795f6ac1f8e52bc84d7990f34f3eddcc49c5d3ff6fe4a9b277cf0bfcf46f"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/data99.txt",
+      "sha256": "42826f1ed04cf0b07279b368de9fc1efee23a7e0e117167f8f62afeefd518f98"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/results.txt",
+      "sha256": "c97a779b71f43eb0a662859890188e80c6a2690eea572962b3ec25c9240fa826"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/NonOverlappingTemplate/stats.txt",
+      "sha256": "b90db84e113de0094a36933b7747b7af51159d41828060350d8d1ad89833ed63"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/OverlappingTemplate/results.txt",
+      "sha256": "22214145c96558c90a1114b93d3d578d1564bfc949805d8304dfd902c7348aed"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/OverlappingTemplate/stats.txt",
+      "sha256": "1def4cc26e56fdd21de0abfcba99c59ea70da83c7a2657d0cca89e9475609fdb"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data1.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data2.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data3.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data4.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data5.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data6.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data7.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/data8.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/results.txt",
+      "sha256": "59c22ce470ed1f7dc53a390a76567b88ea82fbbf1822e2ac614fa842f2b4a1d7"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursions/stats.txt",
+      "sha256": "e093ed29e9be89ab35443d49fb3d304535e6532a15b822b4a4b6e947d6c2df70"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data1.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data10.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data11.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data12.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data13.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data14.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data15.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data16.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data17.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data18.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data2.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data3.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data4.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data5.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data6.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data7.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data8.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/data9.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/results.txt",
+      "sha256": "fd80d1a90395bc521e662bf58f6403a0f05b35924757430720a17d0b12c7a8f1"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/RandomExcursionsVariant/stats.txt",
+      "sha256": "a297147baaf89b2ebac28014c78203b4e31f5734bd4b246209a927b63cafb341"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Rank/results.txt",
+      "sha256": "445dfbeeba12fa960ac23a03fc934852f80038c52f8cfac5acd4a8caa9ec0529"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Rank/stats.txt",
+      "sha256": "5b34ec6e02dab0092a3937e036033a98f14308b39f42ac29f6ad30aff7e405ad"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Runs/results.txt",
+      "sha256": "e705be8933f864909d5b25f805ca6fd42864e85608126ec6160f62a509c79116"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Runs/stats.txt",
+      "sha256": "30ebc458f03dc6c18af2cabebe92199f3e0545e46397a2b856446c63f2a1c8b4"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Serial/data1.txt",
+      "sha256": "6c58368f13153ea7e27d9ca88330e656e415e78f4b5e289ba9fbb6524f94c28d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Serial/data2.txt",
+      "sha256": "a3bce7b94e656c04529fc2ec63c1d6271ebdd9101f1596b4711074cc0831515a"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Serial/results.txt",
+      "sha256": "2b1c4c28337f74ee335daddd1972c6a63f0483351d80c489776d5e96045dc1cc"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Serial/stats.txt",
+      "sha256": "5e613ae4680b965c0e4de485babf3f606a7893cf4d620e3e8e8e7799a79d3a7d"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Universal/results.txt",
+      "sha256": "1bb0963af912686679bf1bd3eca7668321f48e348957ba95fed6ea54d3a24aed"
+    },
+    {
+      "base": "run",
+      "path": "experiments/AlgorithmTesting/Universal/stats.txt",
+      "sha256": "4509a8c1f8b8ea3461e38f2135b03ada929046502d639ae1669688f370aa3be4"
+    },
+    {
+      "base": "run",
+      "path": "input.bin",
+      "sha256": "8280966c8f87aede02df7204523b98fb7349e6bc4fe64e7861fc223599f4de17"
+    },
+    {
+      "base": "run",
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "base": "run",
+      "path": "stdin.txt",
+      "sha256": "f1923b4bd0f301acbef40050ceb2eebf107244567e61062eebf3830d79d0d0bb"
+    },
+    {
+      "base": "run",
+      "path": "stdout.txt",
+      "sha256": "6b44af224b76da81b62cf8d15b888741e0efe9f74dcef2b4f097b10044f7ccf2"
+    },
+    {
+      "base": "run",
+      "path": "summary.json",
+      "sha256": "ad6f1be6c7e2979350a15df7ad6ba697b2d9a14b8a05c2f146fbf9619bd403bb"
+    },
+    {
+      "base": "run",
+      "path": "templates/template9",
+      "sha256": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca"
+    }
+  ]
+}

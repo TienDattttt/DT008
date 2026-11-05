@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "executed_stage",
+  "stage": "cropping_report",
+  "recorded_at_utc": "2026-10-25T18:15:36.763399+00:00",
+  "inputs": [
+    {
+      "base": "project",
+      "path": "references/paper_results.json",
+      "sha256": "88b66d81fff9d9b9fa3e94b6320258996ca57f232d77d31ac63d192d1eb6c1e0",
+      "snapshot": "provenance/sources/88b66d81fff9d9b9fa3e94b6320258996ca57f232d77d31ac63d192d1eb6c1e0/paper_results.json"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/config.json",
+      "sha256": "abf172f866ebdb2e746504746faf7e213385afe1d6dcafb9fe4693beecb38810"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/rectangles.json",
+      "sha256": "23c205ddafa585805961f1446bdb76b9292c15c51cbcf95e1012c79e76140c37"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/summary.json",
+      "sha256": "1f1ab56641c1ae7a28dbe2b4508462b9997c75a4930054e055cf2cf76bd88759"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/artifacts.py",
+      "sha256": "f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf",
+      "snapshot": "provenance/sources/f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf/artifacts.py"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/report.py",
+      "sha256": "93575498eb26d4302df49db333c0f1cded7539fff09f9e7709d8ac7ebae568af",
+      "snapshot": "provenance/sources/93575498eb26d4302df49db333c0f1cded7539fff09f9e7709d8ac7ebae568af/report.py"
+    }
+  ],
+  "outputs": [
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/report.md",
+      "sha256": "aaac324c5f6a3b6b6a8140e0cd0fbc9b0644bd5a2f8afc37f15c6c5dcbcb0943"
+    }
+  ]
+}

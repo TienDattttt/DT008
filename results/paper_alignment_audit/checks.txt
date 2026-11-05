@@ -1,0 +1,16 @@
+Audit date: 2026-10-26, Asia/Saigon
+Scope: separate read-only audit of results/reproduction; no new cipher profile or scientific run.
+
+Observed gates this turn:
+- pytest: 94 passed, 14 Matplotlib/Pyparsing deprecation warnings, 20.28 seconds.
+  Command: .venv/Scripts/python.exe -m pytest -q --basetemp=.tmp/pytest-paper-alignment
+- ruff check src scripts tests: all checks passed.
+- ruff format --check src scripts tests: 22 files already formatted.
+- scripts/audit_paper_alignment.py: 131 reference checks / 0 mismatches;
+  65 independent metric checks / 0 mismatches; 3 plaintext-only CPA counts match;
+  verifier 651 checks / 0 errors; all 347 watched baseline files unchanged.
+
+Verifier runs read-only via verify(root, run), saving its output only in this audit directory.
+Original results/reproduction/verification.json, reports, figures and measurements were not rewritten.
+This audit did not repeat the historical full cipher timing or NIST measurements.
+- Reference coverage probe: removing Clock from Table 3 in memory raises ValueError; no baseline file changed.

@@ -1,0 +1,8 @@
+{
+  "archived_at_utc": "2026-10-25T19:55:24.860769+00:00",
+  "classification": "Byte-exact source used for the completed first SSIM study, archived now before extension",
+  "original_path": "scripts/study_ssim.py",
+  "archive_path": "results/ssim_study/study_ssim_source.py",
+  "sha256": "571997012cf6b6b848c55855d32f901c4ad5f028341fd615c0a70dca76179945",
+  "matches_historical_plan_script_sha256": true
+}

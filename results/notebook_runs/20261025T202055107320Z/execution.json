@@ -1,0 +1,14 @@
+{
+  "mode": "baseline_plus_recomputation",
+  "run": "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\results\\reproduction",
+  "baseline_unchanged": true,
+  "baseline_files_checked": 345,
+  "roundtrip_clock_exact": true,
+  "nist_counts": {
+    "passed": 161,
+    "failed": 1,
+    "not_applicable": 26
+  },
+  "verification_checks": 651,
+  "figure_mask_source": "post-hoc JPEG threshold80"
+}

@@ -1,0 +1,7 @@
+Review fixes validation, 2026-10-26 Asia/Saigon
+pytest: 94 passed, 14 dependency deprecation warnings (23.11s)
+ruff check: all checks passed
+ruff format --check: 21 files already formatted
+Existing study artifacts: 651 checks passed, 0 errors
+Official NIST integration: all subtest results unchanged (161 pass, 1 fail, 26 N/A)
+Original summary and cipher core preserved. See docs/review_fixes.md.

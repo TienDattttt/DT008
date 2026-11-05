@@ -1,0 +1,7 @@
+{
+  "kind": "Source retained after execution; byte equality anchored to pre-measurement plan hash",
+  "executed_script_sha256": "a79a1e314287d5984ad5b3d77a6178f2d827494e9d8dd4acbfad5d35704567ed",
+  "snapshot": "executed_script.py",
+  "current_maintained_script": "scripts/study_differential.py",
+  "changes_after_run": "Automatic source snapshot, exact-nonce replay CLI, no-op flag and separate exhaustive NPCR-window phase added after the first study. No first-study measurement altered."
+}

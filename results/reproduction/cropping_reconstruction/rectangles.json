@@ -1,0 +1,122 @@
+{
+  "corner": [
+    {
+      "top": 0,
+      "left": 0,
+      "bottom_exclusive": 57,
+      "right_exclusive": 57
+    },
+    {
+      "top": 0,
+      "left": 199,
+      "bottom_exclusive": 57,
+      "right_exclusive": 256
+    },
+    {
+      "top": 199,
+      "left": 0,
+      "bottom_exclusive": 256,
+      "right_exclusive": 57
+    },
+    {
+      "top": 199,
+      "left": 199,
+      "bottom_exclusive": 256,
+      "right_exclusive": 256
+    }
+  ],
+  "center": [
+    {
+      "top": 78,
+      "left": 78,
+      "bottom_exclusive": 177,
+      "right_exclusive": 177
+    }
+  ],
+  "random": [
+    {
+      "top": 37,
+      "left": 34,
+      "bottom_exclusive": 81,
+      "right_exclusive": 78
+    },
+    {
+      "top": 135,
+      "left": 30,
+      "bottom_exclusive": 179,
+      "right_exclusive": 74
+    },
+    {
+      "top": 132,
+      "left": 66,
+      "bottom_exclusive": 176,
+      "right_exclusive": 110
+    },
+    {
+      "top": 135,
+      "left": 142,
+      "bottom_exclusive": 179,
+      "right_exclusive": 186
+    },
+    {
+      "top": 65,
+      "left": 17,
+      "bottom_exclusive": 109,
+      "right_exclusive": 61
+    },
+    {
+      "top": 199,
+      "left": 116,
+      "bottom_exclusive": 243,
+      "right_exclusive": 160
+    },
+    {
+      "top": 11,
+      "left": 68,
+      "bottom_exclusive": 55,
+      "right_exclusive": 112
+    },
+    {
+      "top": 57,
+      "left": 116,
+      "bottom_exclusive": 101,
+      "right_exclusive": 160
+    },
+    {
+      "top": 124,
+      "left": 168,
+      "bottom_exclusive": 168,
+      "right_exclusive": 212
+    },
+    {
+      "top": 209,
+      "left": 136,
+      "bottom_exclusive": 253,
+      "right_exclusive": 180
+    },
+    {
+      "top": 158,
+      "left": 186,
+      "bottom_exclusive": 202,
+      "right_exclusive": 230
+    },
+    {
+      "top": 13,
+      "left": 7,
+      "bottom_exclusive": 57,
+      "right_exclusive": 51
+    },
+    {
+      "top": 133,
+      "left": 194,
+      "bottom_exclusive": 177,
+      "right_exclusive": 238
+    },
+    {
+      "top": 198,
+      "left": 24,
+      "bottom_exclusive": 242,
+      "right_exclusive": 68
+    }
+  ]
+}

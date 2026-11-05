@@ -1,0 +1,120 @@
+image,metric,direction,paper,measured,difference,relative_difference_percent,comparison_limit
+clock,entropy,,7.9973,7.9969798872973685,-0.00032011270263154756,-0.00400275971429792,Declared profile; author key/nonce and sampling unavailable
+clock,mse_encrypted,,12127.9311,12200.498916625977,72.56781662597677,0.5983528107772378,Declared profile; author key/nonce and sampling unavailable
+clock,mae_encrypted,,90.1673,90.29820251464844,0.13090251464844016,0.1451773698984445,Declared profile; author key/nonce and sampling unavailable
+clock,psnr_encrypted,,7.2929,7.267027701679789,-0.025872298320211762,-0.35476008611405285,Declared profile; author key/nonce and sampling unavailable
+clock,ssim_global_encrypted,,0.0038,0.00536513310309937,0.0015651331030993704,41.18771323945712,SSIM implementation unconfirmed; conventions reported separately
+clock,ssim_encrypted,,0.0038,0.009481705676786497,0.005681705676786497,149.51857044174992,SSIM implementation unconfirmed; conventions reported separately
+clock,correlation_original,horizontal,0.95649,0.9564902737786883,2.737786883866278e-07,2.862326719428617e-05,Declared profile; author key/nonce and sampling unavailable
+clock,correlation_original,vertical,0.97408,0.974077462657508,-2.5373424918928578e-06,-0.0002604860475415631,Declared profile; author key/nonce and sampling unavailable
+clock,correlation_original,diagonal,0.93893,0.9389333558604942,3.3558604941585912e-06,0.0003574132783230476,Declared profile; author key/nonce and sampling unavailable
+clock,correlation,horizontal,0.00381,0.00042684899607233737,-0.0033831510039276625,-88.7966142763166,Declared profile; author key/nonce and sampling unavailable
+clock,correlation,vertical,-0.00107,-0.0014478218160228439,-0.0003778218160228439,-35.310450095592884,Declared profile; author key/nonce and sampling unavailable
+clock,correlation,diagonal,0.00071,-0.000645083646224425,-0.001355083646224425,-190.85685158090493,Declared profile; author key/nonce and sampling unavailable
+clock,encryption_seconds,,4.1009,4.360216666672689,0.2593166666726887,6.323408682793745,Different hardware/runtime and nonce repetition policy
+clock,decryption_seconds,,3.9323,4.328065100009553,0.395765100009553,10.064468631832591,Different hardware/runtime and nonce repetition policy
+peppers,entropy,,7.9994,7.999254188849554,-0.00014581115044531856,-0.00182277608877314,Declared profile; author key/nonce and sampling unavailable
+peppers,mse_encrypted,,9313.5647,9306.208267211914,-7.3564327880867495,-0.07898622090515728,Declared profile; author key/nonce and sampling unavailable
+peppers,mae_encrypted,,79.0616,79.0187759399414,-0.042824060058592295,-0.05416543563321802,Declared profile; author key/nonce and sampling unavailable
+peppers,psnr_encrypted,,8.4396,8.443075933187611,0.003475933187610636,0.041185994450099954,Declared profile; author key/nonce and sampling unavailable
+peppers,ssim_global_encrypted,,0.007,0.005145647676920892,-0.0018543523230791078,-26.490747472558684,SSIM implementation unconfirmed; conventions reported separately
+peppers,ssim_encrypted,,0.007,0.008275492650585433,0.0012754926505854332,18.221323579791903,SSIM implementation unconfirmed; conventions reported separately
+peppers,gvd,,0.97875,0.9787894117756721,3.9411775672126836e-05,0.004026745917969536,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation_original,horizontal,0.97917,0.9791739506945191,3.950694519083697e-06,0.00040347381139982814,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation_original,vertical,0.98264,0.982638528245274,-1.4717547259790464e-06,-0.00014977557660781634,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation_original,diagonal,0.96797,0.9679697746251806,-2.253748193625782e-07,-2.3283244249571598e-05,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation,horizontal,0.00363,-0.00017979797469095036,-0.0038097979746909505,-104.9531122504394,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation,vertical,0.00342,-0.0020750030554018664,-0.005495003055401866,-160.6726039591189,Declared profile; author key/nonce and sampling unavailable
+peppers,correlation,diagonal,-0.00273,0.003582110644684875,0.006312110644684874,231.2128441276511,Declared profile; author key/nonce and sampling unavailable
+peppers,encryption_seconds,,16.5407,17.212642333344167,0.6719423333441661,4.062357296512034,Different hardware/runtime and nonce repetition policy
+peppers,decryption_seconds,,15.3325,17.536048999997245,2.2035489999972455,14.371752812634897,Different hardware/runtime and nonce repetition policy
+mountain,entropy,,7.9994,7.999339411195047,-6.058880495274366e-05,-0.0007574168681744088,Declared profile; author key/nonce and sampling unavailable
+mountain,mse_encrypted,,12061.94,12048.861311848957,-13.078688151043025,-0.10842939154931151,Declared profile; author key/nonce and sampling unavailable
+mountain,mae_encrypted,,89.7557,89.722861328125,-0.032838671874998226,-0.03658672582910971,Declared profile; author key/nonce and sampling unavailable
+mountain,psnr_encrypted,,7.3166,7.321343553966643,0.004743553966642722,0.06483276339615014,Declared profile; author key/nonce and sampling unavailable
+mountain,ssim_global_encrypted,,0.007,0.005461628768356253,-0.001538371231643747,-21.976731880624957,SSIM implementation unconfirmed; conventions reported separately
+mountain,ssim_encrypted,,0.007,0.006430170706729896,-0.0005698292932701044,-8.140418475287206,SSIM implementation unconfirmed; conventions reported separately
+mountain,correlation_original,horizontal,0.86325,0.8632470745158679,-2.9254841320547342e-06,-0.00033889187744624784,Declared profile; author key/nonce and sampling unavailable
+mountain,correlation_original,vertical,0.85804,0.8580389261957325,-1.0738042675040305e-06,-0.00012514617820894486,Declared profile; author key/nonce and sampling unavailable
+mountain,correlation_original,diagonal,0.82658,0.8265830316274475,3.0316274475250538e-06,0.0003667675781563858,Declared profile; author key/nonce and sampling unavailable
+mountain,correlation,horizontal,-0.00213,-0.0015744863493683276,0.0005555136506316723,26.080453081299172,Declared profile; author key/nonce and sampling unavailable
+mountain,correlation,vertical,-0.00025,0.001382511428407302,0.001632511428407302,653.0045713629207,Declared profile; author key/nonce and sampling unavailable
+mountain,correlation,diagonal,-0.00127,-0.0015234396345607767,-0.0002534396345607766,-19.955876737069023,Declared profile; author key/nonce and sampling unavailable
+mountain,encryption_seconds,,19.1429,20.299561633340392,1.1566616333403914,6.042248736295918,Different hardware/runtime and nonce repetition policy
+mountain,decryption_seconds,,18.5561,20.370673999985836,1.8145739999858357,9.778854392818726,Different hardware/runtime and nonce repetition policy
+france,entropy,,7.9995,7.999541999232924,4.199923292347307e-05,0.0005250232254950068,Declared profile; author key/nonce and sampling unavailable
+france,mse_encrypted,,12466.1381,12471.612072172618,5.473972172618232,0.04391072943928186,Declared profile; author key/nonce and sampling unavailable
+france,mae_encrypted,,91.3338,91.41654965917819,0.08274965917819088,0.09060135369183248,Declared profile; author key/nonce and sampling unavailable
+france,psnr_encrypted,,7.1735,7.171577671488775,-0.001922328511224869,-0.026797637293160505,Declared profile; author key/nonce and sampling unavailable
+france,ssim_global_encrypted,,0.0063,0.002849813116423523,-0.0034501868835764772,-54.764871167880585,SSIM implementation unconfirmed; conventions reported separately
+france,ssim_encrypted,,0.0063,0.006560759769937494,0.00026075976993749413,4.139043967261812,SSIM implementation unconfirmed; conventions reported separately
+france,correlation_original,horizontal,0.89167,0.8916677788262212,-2.221173778793606e-06,-0.0002491026701350955,Declared profile; author key/nonce and sampling unavailable
+france,correlation_original,vertical,0.88787,0.8878687869689438,-1.2130310562685764e-06,-0.00013662259748257923,Declared profile; author key/nonce and sampling unavailable
+france,correlation_original,diagonal,0.82292,0.8229255943793367,5.5943793366708405e-06,0.0006798205580944492,Declared profile; author key/nonce and sampling unavailable
+france,correlation,horizontal,-0.0003,0.0005754343326726466,0.0008754343326726466,291.81144422421556,Declared profile; author key/nonce and sampling unavailable
+france,correlation,vertical,-0.00033,0.0024560714571556425,0.0027860714571556425,844.2640779259524,Declared profile; author key/nonce and sampling unavailable
+france,correlation,diagonal,-0.00139,-0.004199124149227784,-0.0028091241492277843,-202.09526253437295,Declared profile; author key/nonce and sampling unavailable
+france,encryption_seconds,,19.5121,22.03857043334089,2.52647043334089,12.948224093464518,Different hardware/runtime and nonce repetition policy
+france,decryption_seconds,,19.5239,25.50833763333503,5.98443763333503,30.651855588970594,Different hardware/runtime and nonce repetition policy
+male,entropy,,7.9998,7.999822640785795,2.2640785795502438e-05,0.00028301689786622714,Declared profile; author key/nonce and sampling unavailable
+male,mse_encrypted,,10305.7706,10311.511486053467,5.740886053466966,0.05570554863182153,Declared profile; author key/nonce and sampling unavailable
+male,mae_encrypted,,82.9362,82.95229721069336,0.016097210693359898,0.019409149072853467,Declared profile; author key/nonce and sampling unavailable
+male,psnr_encrypted,,8.0,7.997580309927741,-0.002419690072258618,-0.030246125903232723,Declared profile; author key/nonce and sampling unavailable
+male,ssim_global_encrypted,,0.0075,0.005588291398995753,-0.001911708601004247,-25.48944801338996,SSIM implementation unconfirmed; conventions reported separately
+male,ssim_encrypted,,0.0075,0.007527460523895171,2.7460523895171153e-05,0.3661403186022821,SSIM implementation unconfirmed; conventions reported separately
+male,correlation_original,horizontal,0.97744,0.9774482313626032,8.231362603194903e-06,0.0008421348219015902,Declared profile; author key/nonce and sampling unavailable
+male,correlation_original,vertical,0.98127,0.9812676868488104,-2.3131511895924106e-06,-0.00023573034838448242,Declared profile; author key/nonce and sampling unavailable
+male,correlation_original,diagonal,0.96715,0.9671463732575191,-3.6267424808889004e-06,-0.0003749927602635476,Declared profile; author key/nonce and sampling unavailable
+male,correlation,horizontal,0.00122,7.939202724254068e-05,-0.0011406079727574593,-93.49245678339831,Declared profile; author key/nonce and sampling unavailable
+male,correlation,vertical,0.00052,-0.00012430746085869223,-0.0006443074608586921,-123.90528093436387,Declared profile; author key/nonce and sampling unavailable
+male,correlation,diagonal,-0.00059,-0.0003989990637725701,0.00019100093622742993,32.373040038547444,Declared profile; author key/nonce and sampling unavailable
+male,encryption_seconds,,68.6464,51.33594386666664,-17.31045613333336,-25.21684477748776,Different hardware/runtime and nonce repetition policy
+male,decryption_seconds,,71.8017,51.13385860000077,-20.667841399999226,-28.784612899136405,Different hardware/runtime and nonce repetition policy
+clock,mse_decrypted,,0,0.0,0.0,,Byte equality checked independently; lossless recovery
+clock,ssim_decrypted,,1,1.0,0.0,0.0,Byte equality checked independently; lossless recovery
+clock,npcr_same_nonce,,99.58,50.0,-49.58,-49.7891142799759,Author nonce/pixel mutation policy unavailable; conditional comparison
+clock,uaci_same_nonce,,35.36,0.19607843137254902,-35.16392156862745,-99.44547954928578,Author nonce/pixel mutation policy unavailable; conditional comparison
+clock,npcr_fresh_nonce,,99.58,99.658203125,0.0782031250000017,0.07853296344647691,Author nonce/pixel mutation policy unavailable; conditional comparison
+clock,uaci_fresh_nonce,,35.36,33.53233187806373,-1.82766812193627,-5.1687446887337956,Author nonce/pixel mutation policy unavailable; conditional comparison
+peppers,mse_decrypted,,0,0.0,0.0,,Byte equality checked independently; lossless recovery
+peppers,ssim_decrypted,,1,1.0,0.0,0.0,Byte equality checked independently; lossless recovery
+peppers,npcr_same_nonce,,99.61,50.0,-49.61,-49.804236522437506,Author nonce/pixel mutation policy unavailable; conditional comparison
+peppers,uaci_same_nonce,,31.0,0.19607843137254902,-30.80392156862745,-99.3674889310563,Author nonce/pixel mutation policy unavailable; conditional comparison
+peppers,npcr_fresh_nonce,,99.61,99.59945678710938,-0.010543212890624432,-0.010584492411027439,Author nonce/pixel mutation policy unavailable; conditional comparison
+peppers,uaci_fresh_nonce,,31.0,33.472919838101255,2.472919838101255,7.977160768068565,Author nonce/pixel mutation policy unavailable; conditional comparison
+mountain,mse_decrypted,,0,0.0,0.0,,Byte equality checked independently; lossless recovery
+mountain,ssim_decrypted,,1,1.0,0.0,0.0,Byte equality checked independently; lossless recovery
+mountain,npcr_same_nonce,,99.61,50.0,-49.61,-49.804236522437506,Author nonce/pixel mutation policy unavailable; conditional comparison
+mountain,uaci_same_nonce,,35.2,0.19607843137254902,-35.003921568627455,-99.44295900178254,Author nonce/pixel mutation policy unavailable; conditional comparison
+mountain,npcr_fresh_nonce,,99.61,99.59733072916667,-0.012669270833328028,-0.012718874443658296,Author nonce/pixel mutation policy unavailable; conditional comparison
+mountain,uaci_fresh_nonce,,35.2,33.44950342116013,-1.750496578839872,-4.973001644431454,Author nonce/pixel mutation policy unavailable; conditional comparison
+france,mse_decrypted,,0,0.0,0.0,,Byte equality checked independently; lossless recovery
+france,ssim_decrypted,,1,1.0,0.0,0.0,Byte equality checked independently; lossless recovery
+france,npcr_same_nonce,,99.59,50.0,-49.59,-49.794156039763024,Author nonce/pixel mutation policy unavailable; conditional comparison
+france,uaci_same_nonce,,35.82,0.19607843137254902,-35.62392156862745,-99.45260069410232,Author nonce/pixel mutation policy unavailable; conditional comparison
+france,npcr_fresh_nonce,,99.59,99.61147513440861,0.021475134408603935,0.0215635449428697,Author nonce/pixel mutation policy unavailable; conditional comparison
+france,uaci_fresh_nonce,,35.82,33.478853234842326,-2.3411467651576743,-6.535864782684741,Author nonce/pixel mutation policy unavailable; conditional comparison
+male,mse_decrypted,,0,0.0,0.0,,Byte equality checked independently; lossless recovery
+male,ssim_decrypted,,1,1.0,0.0,0.0,Byte equality checked independently; lossless recovery
+male,npcr_same_nonce,,99.61,50.0,-49.61,-49.804236522437506,Author nonce/pixel mutation policy unavailable; conditional comparison
+male,uaci_same_nonce,,32.52,0.19607843137254902,-32.323921568627455,-99.39705279405736,Author nonce/pixel mutation policy unavailable; conditional comparison
+male,npcr_fresh_nonce,,99.61,99.61633682250977,0.0063368225097661934,0.006361632877990356,Author nonce/pixel mutation policy unavailable; conditional comparison
+male,uaci_fresh_nonce,,32.52,33.49505517996994,0.9750551799699352,2.998324661654167,Author nonce/pixel mutation policy unavailable; conditional comparison
+clock/bridge,cpa_same_nonce_percentage,,99.6429,99.6429443359375,4.4335937502637535e-05,4.4494828535337226e-05,"Paper statistic; plaintext-only identity, not a CPA security proof"
+peppers/mandrill,cpa_same_nonce_percentage,,99.5995,99.59945678710938,-4.321289063113909e-05,-4.338665418113453e-05,"Paper statistic; plaintext-only identity, not a CPA security proof"
+male/airport,cpa_same_nonce_percentage,,99.5999,99.59993362426758,3.362426757291814e-05,3.375933868700485e-05,"Paper statistic; plaintext-only identity, not a CPA security proof"
+camera/corner,effective_area_percent,,19.77,19.830322265625,0.060322265625000426,0.3051202105462844,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/corner,mse,,1437.56,1418.7411041259766,-18.818895874023383,-1.3090859424318557,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/corner,psnr,,16.55,16.61177209461012,0.06177209461012012,0.37324528465329376,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/corner,ssim_global,,0.7963,0.8346995262739354,0.03839952627393539,4.822243661174857,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/corner,ssim,,0.7963,0.7970968294963205,0.0007968294963205391,0.10006649457748827,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/center,effective_area_percent,,14.91,14.95513916015625,0.04513916015624986,0.30274419957243365,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/center,mse,,1943.84,1960.4783935546875,16.638393554687582,0.8559548910757873,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/center,psnr,,15.24,15.207183005676608,-0.032816994323392024,-0.2153346084212075,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/center,ssim_global,,0.8305,0.7467927911566692,-0.08370720884333083,-10.079134117198171,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/center,ssim,,0.8305,0.8286834303071124,-0.0018165696928875708,-0.21873205212372918,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/random,effective_area_percent,,32.87,35.125732421875,2.2557324218750026,6.862587228095536,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/random,mse,,2841.69,3563.7337036132812,722.0437036132812,25.408953953924645,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/random,psnr,,13.6,12.611751165053596,-0.988248834946404,-7.2665355510765,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/random,ssim_global,,0.6059,0.5681687961900437,-0.037731203809956315,-6.227298862841445,Reconstruction; author pixels/resolution/masks/SSIM unavailable
+camera/random,ssim,,0.6059,0.5689795626680153,-0.03692043733198469,-6.093486933814935,Reconstruction; author pixels/resolution/masks/SSIM unavailable

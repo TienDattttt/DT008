@@ -1,0 +1,123 @@
+{
+  "reference": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf",
+  "location": "Appendix B, Example #2, document page B-2 (PDF page 108)",
+  "tolerance": 2e-06,
+  "tolerance_reason": "Published reference and STS outputs are rounded to six decimal places; cumulative sums differ by one unit in the last place.",
+  "input_sha256": "7ae61691f949a9a92d5ed8b65722bfcf0179964064d5f2c7e2a971b32ac97d49",
+  "executable_sha256": "647b621de9af277c18012616652aa85872788f279af5e5bbe153bf8c71a90998",
+  "all_reference_values_match": true,
+  "checks": [
+    {
+      "test": "Frequency",
+      "subtest": "p_value",
+      "expected": 0.953749,
+      "actual": 0.953749,
+      "matches": true
+    },
+    {
+      "test": "BlockFrequency",
+      "subtest": "p_value",
+      "expected": 0.211072,
+      "actual": 0.211072,
+      "matches": true
+    },
+    {
+      "test": "CumulativeSums",
+      "subtest": "forward",
+      "expected": 0.669887,
+      "actual": 0.669886,
+      "matches": true
+    },
+    {
+      "test": "CumulativeSums",
+      "subtest": "reverse",
+      "expected": 0.724266,
+      "actual": 0.724265,
+      "matches": true
+    },
+    {
+      "test": "Runs",
+      "subtest": "p_value",
+      "expected": 0.561917,
+      "actual": 0.561917,
+      "matches": true
+    },
+    {
+      "test": "LongestRun",
+      "subtest": "p_value",
+      "expected": 0.718945,
+      "actual": 0.718945,
+      "matches": true
+    },
+    {
+      "test": "Rank",
+      "subtest": "p_value",
+      "expected": 0.306156,
+      "actual": 0.306156,
+      "matches": true
+    },
+    {
+      "test": "FFT",
+      "subtest": "p_value",
+      "expected": 0.847187,
+      "actual": 0.847187,
+      "matches": true
+    },
+    {
+      "test": "NonOverlappingTemplate",
+      "subtest": "000000001",
+      "expected": 0.07879,
+      "actual": 0.07879,
+      "matches": true
+    },
+    {
+      "test": "OverlappingTemplate",
+      "subtest": "p_value",
+      "expected": 0.110434,
+      "actual": 0.110434,
+      "matches": true
+    },
+    {
+      "test": "Universal",
+      "subtest": "p_value",
+      "expected": 0.282568,
+      "actual": 0.282568,
+      "matches": true
+    },
+    {
+      "test": "ApproximateEntropy",
+      "subtest": "p_value",
+      "expected": 0.700073,
+      "actual": 0.700073,
+      "matches": true
+    },
+    {
+      "test": "RandomExcursions",
+      "subtest": "1",
+      "expected": 0.786868,
+      "actual": 0.786868,
+      "matches": true
+    },
+    {
+      "test": "RandomExcursionsVariant",
+      "subtest": "-1",
+      "expected": 0.826009,
+      "actual": 0.826009,
+      "matches": true
+    },
+    {
+      "test": "LinearComplexity",
+      "subtest": "p_value",
+      "expected": 0.826335,
+      "actual": 0.826335,
+      "matches": true
+    },
+    {
+      "test": "Serial",
+      "subtest": "delta_1",
+      "expected": 0.766182,
+      "actual": 0.766182,
+      "matches": true
+    }
+  ]
+}

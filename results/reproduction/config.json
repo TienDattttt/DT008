@@ -1,0 +1,19 @@
+{
+  "profile": "declared-v1",
+  "seed": 20261025,
+  "cipher": {
+    "nonce_bytes": 16,
+    "mixing_steps": 256,
+    "warmup_steps": 1024
+  },
+  "timing": {
+    "warmup_runs": 1,
+    "repeats": 3
+  },
+  "nist": {
+    "sequence_bits": 1000000,
+    "sequence_count": 1,
+    "alpha": 0.01
+  },
+  "note": "Operational choices fill published gaps; no parameters are tuned to reported results."
+}

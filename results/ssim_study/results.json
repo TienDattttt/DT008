@@ -1,0 +1,1113 @@
+{
+  "schema_version": 1,
+  "completed_utc": "2026-10-25T19:49:39.675025+00:00",
+  "plan_sha256": "d35768432c7efeaa254762c309f15de7fdbb62e5d85ddd2ccec51c25486fdaeb",
+  "baseline_unchanged": true,
+  "baseline_files_checked": 345,
+  "baseline_agreement_checks": 16,
+  "independent_local_checks": 64,
+  "scores": [
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "global_population",
+      "paper_ssim": 0.0038,
+      "ssim": 0.00536513310309937,
+      "difference": 0.0015651331030993704,
+      "absolute_difference": 0.0015651331030993704,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "global_sample",
+      "paper_ssim": 0.0038,
+      "ssim": 0.0053650392496975815,
+      "difference": 0.0015650392496975815,
+      "absolute_difference": 0.0015650392496975815,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.0038,
+      "ssim": 0.010891244932982408,
+      "difference": 0.007091244932982408,
+      "absolute_difference": 0.007091244932982408,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009640780267324319,
+      "difference": 0.005840780267324319,
+      "absolute_difference": 0.005840780267324319,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009665330267980317,
+      "difference": 0.005865330267980317,
+      "absolute_difference": 0.005865330267980317,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009481705676786498,
+      "difference": 0.005681705676786499,
+      "absolute_difference": 0.005681705676786499,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009322284240272765,
+      "difference": 0.005522284240272766,
+      "absolute_difference": 0.005522284240272766,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009250754628943727,
+      "difference": 0.005450754628943727,
+      "absolute_difference": 0.005450754628943727,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009473753358629341,
+      "difference": 0.005673753358629342,
+      "absolute_difference": 0.005673753358629342,
+      "round4_match": false
+    },
+    {
+      "case": "clock",
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.0038,
+      "ssim": 0.009396839371143566,
+      "difference": 0.0055968393711435666,
+      "absolute_difference": 0.0055968393711435666,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "global_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.005145647676920892,
+      "difference": -0.0018543523230791078,
+      "absolute_difference": 0.0018543523230791078,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "global_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.00514562299084156,
+      "difference": -0.0018543770091584404,
+      "absolute_difference": 0.0018543770091584404,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.011059502787739284,
+      "difference": 0.004059502787739284,
+      "absolute_difference": 0.004059502787739284,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.009873573926890334,
+      "difference": 0.0028735739268903335,
+      "absolute_difference": 0.0028735739268903335,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.008450314555773844,
+      "difference": 0.001450314555773844,
+      "absolute_difference": 0.001450314555773844,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.008275492650585435,
+      "difference": 0.001275492650585435,
+      "absolute_difference": 0.001275492650585435,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.007798418576236307,
+      "difference": 0.0007984185762363065,
+      "absolute_difference": 0.0007984185762363065,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.007730080205519819,
+      "difference": 0.0007300802055198192,
+      "absolute_difference": 0.0007300802055198192,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.00904960763861111,
+      "difference": 0.0020496076386111095,
+      "absolute_difference": 0.0020496076386111095,
+      "round4_match": false
+    },
+    {
+      "case": "peppers",
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.008976524125227082,
+      "difference": 0.0019765241252270816,
+      "absolute_difference": 0.0019765241252270816,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "global_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.005461628768356253,
+      "difference": -0.001538371231643747,
+      "absolute_difference": 0.001538371231643747,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "global_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.00546161304046457,
+      "difference": -0.0015383869595354304,
+      "absolute_difference": 0.0015383869595354304,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.00878677756374367,
+      "difference": 0.0017867775637436705,
+      "absolute_difference": 0.0017867775637436705,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.007764802908849483,
+      "difference": 0.0007648029088494828,
+      "absolute_difference": 0.0007648029088494828,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.0065822627326868905,
+      "difference": -0.00041773726731310964,
+      "absolute_difference": 0.00041773726731310964,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.006430170706729896,
+      "difference": -0.0005698292932701044,
+      "absolute_difference": 0.0005698292932701044,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.006596203042002753,
+      "difference": -0.00040379695799724717,
+      "absolute_difference": 0.00040379695799724717,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.006537111537518026,
+      "difference": -0.00046288846248197443,
+      "absolute_difference": 0.00046288846248197443,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.007,
+      "ssim": 0.007056247466049817,
+      "difference": 5.6247466049816515e-05,
+      "absolute_difference": 5.6247466049816515e-05,
+      "round4_match": false
+    },
+    {
+      "case": "mountain",
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.007,
+      "ssim": 0.0069922829754902344,
+      "difference": -7.717024509765712e-06,
+      "absolute_difference": 7.717024509765712e-06,
+      "round4_match": true
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "global_population",
+      "paper_ssim": 0.0063,
+      "ssim": 0.002849813116423523,
+      "difference": -0.0034501868835764772,
+      "absolute_difference": 0.0034501868835764772,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "global_sample",
+      "paper_ssim": 0.0063,
+      "ssim": 0.0028497984866408875,
+      "difference": -0.0034502015133591126,
+      "absolute_difference": 0.0034502015133591126,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.0063,
+      "ssim": 0.009092310265205324,
+      "difference": 0.002792310265205324,
+      "absolute_difference": 0.002792310265205324,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.0063,
+      "ssim": 0.008141340512507913,
+      "difference": 0.0018413405125079132,
+      "absolute_difference": 0.0018413405125079132,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.0063,
+      "ssim": 0.006699116286579948,
+      "difference": 0.00039911628657994785,
+      "absolute_difference": 0.00039911628657994785,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.0063,
+      "ssim": 0.006560759769937494,
+      "difference": 0.00026075976993749413,
+      "absolute_difference": 0.00026075976993749413,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.0063,
+      "ssim": 0.00620027244999692,
+      "difference": -9.972755000308038e-05,
+      "absolute_difference": 9.972755000308038e-05,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.0063,
+      "ssim": 0.0061460086304061055,
+      "difference": -0.00015399136959389458,
+      "absolute_difference": 0.00015399136959389458,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.0063,
+      "ssim": 0.0072347374097922875,
+      "difference": 0.0009347374097922875,
+      "absolute_difference": 0.0009347374097922875,
+      "round4_match": false
+    },
+    {
+      "case": "france",
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.0063,
+      "ssim": 0.007176544997173919,
+      "difference": 0.0008765449971739189,
+      "absolute_difference": 0.0008765449971739189,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "global_population",
+      "paper_ssim": 0.0075,
+      "ssim": 0.005588291398995753,
+      "difference": -0.001911708601004247,
+      "absolute_difference": 0.001911708601004247,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "global_sample",
+      "paper_ssim": 0.0075,
+      "ssim": 0.005588285533321264,
+      "difference": -0.0019117144666787357,
+      "absolute_difference": 0.0019117144666787357,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.0075,
+      "ssim": 0.00986282207966617,
+      "difference": 0.00236282207966617,
+      "absolute_difference": 0.00236282207966617,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.0075,
+      "ssim": 0.00879355500943181,
+      "difference": 0.0012935550094318096,
+      "absolute_difference": 0.0012935550094318096,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.0075,
+      "ssim": 0.007685231307198948,
+      "difference": 0.00018523130719894868,
+      "absolute_difference": 0.00018523130719894868,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.0075,
+      "ssim": 0.007527460523895172,
+      "difference": 2.746052389517202e-05,
+      "absolute_difference": 2.746052389517202e-05,
+      "round4_match": true
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.0075,
+      "ssim": 0.007470931063660619,
+      "difference": -2.9068936339380312e-05,
+      "absolute_difference": 2.9068936339380312e-05,
+      "round4_match": true
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.0075,
+      "ssim": 0.007409008698136494,
+      "difference": -9.099130186350588e-05,
+      "absolute_difference": 9.099130186350588e-05,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.0075,
+      "ssim": 0.008039296869591041,
+      "difference": 0.0005392968695910414,
+      "absolute_difference": 0.0005392968695910414,
+      "round4_match": false
+    },
+    {
+      "case": "male",
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.0075,
+      "ssim": 0.007973418974380017,
+      "difference": 0.0004734189743800174,
+      "absolute_difference": 0.0004734189743800174,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "global_population",
+      "paper_ssim": 0.7963,
+      "ssim": 0.8346995262739354,
+      "difference": 0.03839952627393539,
+      "absolute_difference": 0.03839952627393539,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "global_sample",
+      "paper_ssim": 0.7963,
+      "ssim": 0.8346995090691005,
+      "difference": 0.0383995090691005,
+      "absolute_difference": 0.0383995090691005,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.7963,
+      "ssim": 0.8007536054353157,
+      "difference": 0.0044536054353156995,
+      "absolute_difference": 0.0044536054353156995,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.7963,
+      "ssim": 0.8004612362796064,
+      "difference": 0.004161236279606406,
+      "absolute_difference": 0.004161236279606406,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.7963,
+      "ssim": 0.7971488209510329,
+      "difference": 0.0008488209510328915,
+      "absolute_difference": 0.0008488209510328915,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.7963,
+      "ssim": 0.7970968294963205,
+      "difference": 0.0007968294963205391,
+      "absolute_difference": 0.0007968294963205391,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.7963,
+      "ssim": 0.79445942902255,
+      "difference": -0.0018405709774500512,
+      "absolute_difference": 0.0018405709774500512,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.7963,
+      "ssim": 0.7944348662193924,
+      "difference": -0.0018651337806075974,
+      "absolute_difference": 0.0018651337806075974,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.7963,
+      "ssim": 0.8032552153081841,
+      "difference": 0.006955215308184104,
+      "absolute_difference": 0.006955215308184104,
+      "round4_match": false
+    },
+    {
+      "case": "crop_corner",
+      "group": "cropping",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.7963,
+      "ssim": 0.803219719546846,
+      "difference": 0.006919719546846004,
+      "absolute_difference": 0.006919719546846004,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "global_population",
+      "paper_ssim": 0.8305,
+      "ssim": 0.7467927911566692,
+      "difference": -0.08370720884333083,
+      "absolute_difference": 0.08370720884333083,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "global_sample",
+      "paper_ssim": 0.8305,
+      "ssim": 0.7467927615532448,
+      "difference": -0.0837072384467552,
+      "absolute_difference": 0.0837072384467552,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8425251335634991,
+      "difference": 0.012025133563499102,
+      "absolute_difference": 0.012025133563499102,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8423907503843547,
+      "difference": 0.01189075038435472,
+      "absolute_difference": 0.01189075038435472,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8287087558657038,
+      "difference": -0.0017912441342962104,
+      "absolute_difference": 0.0017912441342962104,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8286834303071124,
+      "difference": -0.0018165696928875708,
+      "absolute_difference": 0.0018165696928875708,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8149411409114885,
+      "difference": -0.015558859088511512,
+      "absolute_difference": 0.015558859088511512,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8149287315230147,
+      "difference": -0.015571268476985312,
+      "absolute_difference": 0.015571268476985312,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.8305,
+      "ssim": 0.820974141299185,
+      "difference": -0.009525858700815015,
+      "absolute_difference": 0.009525858700815015,
+      "round4_match": false
+    },
+    {
+      "case": "crop_center",
+      "group": "cropping",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.8305,
+      "ssim": 0.8209512186492837,
+      "difference": -0.009548781350716351,
+      "absolute_difference": 0.009548781350716351,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "global_population",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5681687961900437,
+      "difference": -0.037731203809956315,
+      "absolute_difference": 0.037731203809956315,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "global_sample",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5681687492677175,
+      "difference": -0.03773125073228245,
+      "absolute_difference": 0.03773125073228245,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform3_population",
+      "paper_ssim": 0.6059,
+      "ssim": 0.6188254549086272,
+      "difference": 0.012925454908627176,
+      "absolute_difference": 0.012925454908627176,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform3_sample",
+      "paper_ssim": 0.6059,
+      "ssim": 0.6183349170620872,
+      "difference": 0.012434917062087214,
+      "absolute_difference": 0.012434917062087214,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform7_population",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5690838165207099,
+      "difference": -0.036816183479290054,
+      "absolute_difference": 0.036816183479290054,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform7_sample",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5689795626680153,
+      "difference": -0.03692043733198469,
+      "absolute_difference": 0.03692043733198469,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform11_population",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5288492243806883,
+      "difference": -0.07705077561931173,
+      "absolute_difference": 0.07705077561931173,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "uniform11_sample",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5287969490498972,
+      "difference": -0.07710305095010284,
+      "absolute_difference": 0.07710305095010284,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "gaussian11_population",
+      "paper_ssim": 0.6059,
+      "ssim": 0.550881228238094,
+      "difference": -0.05501877176190595,
+      "absolute_difference": 0.05501877176190595,
+      "round4_match": false
+    },
+    {
+      "case": "crop_random",
+      "group": "cropping",
+      "convention": "gaussian11_sample",
+      "paper_ssim": 0.6059,
+      "ssim": 0.5507940209092471,
+      "difference": -0.05510597909075288,
+      "absolute_difference": 0.05510597909075288,
+      "round4_match": false
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "group": "main",
+      "convention": "uniform11_population",
+      "case_count": 5,
+      "mean_absolute_error": 0.001370659252169756,
+      "root_mean_squared_error": 0.002502276484476546,
+      "maximum_absolute_error": 0.005522284240272766,
+      "round4_matches": 1
+    },
+    {
+      "rank": 2,
+      "group": "main",
+      "convention": "uniform11_sample",
+      "case_count": 5,
+      "mean_absolute_error": 0.0013777411936805842,
+      "root_mean_squared_error": 0.002469412951252442,
+      "maximum_absolute_error": 0.005450754628943727,
+      "round4_matches": 0
+    },
+    {
+      "rank": 3,
+      "group": "main",
+      "convention": "uniform7_sample",
+      "case_count": 5,
+      "mean_absolute_error": 0.001563049582894941,
+      "root_mean_squared_error": 0.002619240961071911,
+      "maximum_absolute_error": 0.005681705676786499,
+      "round4_matches": 1
+    },
+    {
+      "rank": 4,
+      "group": "main",
+      "convention": "uniform7_population",
+      "case_count": 5,
+      "mean_absolute_error": 0.001663545936969233,
+      "root_mean_squared_error": 0.002715644318943766,
+      "maximum_absolute_error": 0.005865330267980317,
+      "round4_matches": 0
+    },
+    {
+      "rank": 5,
+      "group": "main",
+      "convention": "gaussian11_sample",
+      "case_count": 5,
+      "mean_absolute_error": 0.0017862088984868698,
+      "root_mean_squared_error": 0.00269160824689732,
+      "maximum_absolute_error": 0.0055968393711435666,
+      "round4_matches": 1
+    },
+    {
+      "rank": 6,
+      "group": "main",
+      "convention": "gaussian11_population",
+      "case_count": 5,
+      "mean_absolute_error": 0.0018507285485347194,
+      "root_mean_squared_error": 0.0027408067266067363,
+      "maximum_absolute_error": 0.005673753358629342,
+      "round4_matches": 0
+    },
+    {
+      "rank": 7,
+      "group": "main",
+      "convention": "global_sample",
+      "case_count": 5,
+      "mean_absolute_error": 0.0020639438396858603,
+      "root_mean_squared_error": 0.0021823491502210323,
+      "maximum_absolute_error": 0.0034502015133591126,
+      "round4_matches": 0
+    },
+    {
+      "rank": 8,
+      "group": "main",
+      "convention": "global_population",
+      "case_count": 5,
+      "mean_absolute_error": 0.0020639504284805897,
+      "root_mean_squared_error": 0.002182350545702144,
+      "maximum_absolute_error": 0.0034501868835764772,
+      "round4_matches": 0
+    },
+    {
+      "rank": 9,
+      "group": "main",
+      "convention": "uniform3_sample",
+      "case_count": 5,
+      "mean_absolute_error": 0.0025228105250007715,
+      "root_mean_squared_error": 0.0030990606376540214,
+      "maximum_absolute_error": 0.005840780267324319,
+      "round4_matches": 0
+    },
+    {
+      "rank": 10,
+      "group": "main",
+      "convention": "uniform3_population",
+      "case_count": 5,
+      "mean_absolute_error": 0.0036185315258673717,
+      "root_mean_squared_error": 0.00408259271646924,
+      "maximum_absolute_error": 0.007091244932982408,
+      "round4_matches": 0
+    },
+    {
+      "rank": 1,
+      "group": "cropping",
+      "convention": "uniform3_sample",
+      "case_count": 3,
+      "mean_absolute_error": 0.009495634575349446,
+      "root_mean_squared_error": 0.010219800950748049,
+      "maximum_absolute_error": 0.012434917062087214,
+      "round4_matches": 0
+    },
+    {
+      "rank": 2,
+      "group": "cropping",
+      "convention": "uniform3_population",
+      "case_count": 3,
+      "mean_absolute_error": 0.009801397969147327,
+      "root_mean_squared_error": 0.010511990347351298,
+      "maximum_absolute_error": 0.012925454908627176,
+      "round4_matches": 0
+    },
+    {
+      "rank": 3,
+      "group": "cropping",
+      "convention": "uniform7_population",
+      "case_count": 3,
+      "mean_absolute_error": 0.013152082854873052,
+      "root_mean_squared_error": 0.021286618790031082,
+      "maximum_absolute_error": 0.036816183479290054,
+      "round4_matches": 0
+    },
+    {
+      "rank": 4,
+      "group": "cropping",
+      "convention": "uniform7_sample",
+      "case_count": 3,
+      "mean_absolute_error": 0.013177945507064267,
+      "root_mean_squared_error": 0.021346768338402988,
+      "maximum_absolute_error": 0.03692043733198469,
+      "round4_matches": 0
+    },
+    {
+      "rank": 5,
+      "group": "cropping",
+      "convention": "gaussian11_population",
+      "case_count": 3,
+      "mean_absolute_error": 0.023833281923635024,
+      "root_mean_squared_error": 0.03248682938340701,
+      "maximum_absolute_error": 0.05501877176190595,
+      "round4_matches": 0
+    },
+    {
+      "rank": 6,
+      "group": "cropping",
+      "convention": "gaussian11_sample",
+      "case_count": 3,
+      "mean_absolute_error": 0.023858159996105077,
+      "root_mean_squared_error": 0.03253577864157797,
+      "maximum_absolute_error": 0.05510597909075288,
+      "round4_matches": 0
+    },
+    {
+      "rank": 7,
+      "group": "cropping",
+      "convention": "uniform11_population",
+      "case_count": 3,
+      "mean_absolute_error": 0.0314834018950911,
+      "root_mean_squared_error": 0.04539562321486038,
+      "maximum_absolute_error": 0.07705077561931173,
+      "round4_matches": 0
+    },
+    {
+      "rank": 8,
+      "group": "cropping",
+      "convention": "uniform11_sample",
+      "case_count": 3,
+      "mean_absolute_error": 0.031513151069231915,
+      "root_mean_squared_error": 0.045426950854516875,
+      "maximum_absolute_error": 0.07710305095010284,
+      "round4_matches": 0
+    },
+    {
+      "rank": 9,
+      "group": "cropping",
+      "convention": "global_population",
+      "case_count": 3,
+      "mean_absolute_error": 0.053279312975740845,
+      "root_mean_squared_error": 0.057460317238224264,
+      "maximum_absolute_error": 0.08370720884333083,
+      "round4_matches": 0
+    },
+    {
+      "rank": 10,
+      "group": "cropping",
+      "convention": "global_sample",
+      "case_count": 3,
+      "mean_absolute_error": 0.053279332749379384,
+      "root_mean_squared_error": 0.05746033805142532,
+      "maximum_absolute_error": 0.0837072384467552,
+      "round4_matches": 0
+    },
+    {
+      "rank": 1,
+      "group": "all",
+      "convention": "uniform3_sample",
+      "case_count": 8,
+      "mean_absolute_error": 0.005137619543881524,
+      "root_mean_squared_error": 0.006720806114206232,
+      "maximum_absolute_error": 0.012434917062087214,
+      "round4_matches": 0
+    },
+    {
+      "rank": 2,
+      "group": "all",
+      "convention": "uniform7_sample",
+      "case_count": 8,
+      "mean_absolute_error": 0.005918635554458438,
+      "root_mean_squared_error": 0.01323515995153212,
+      "maximum_absolute_error": 0.03692043733198469,
+      "round4_matches": 1
+    },
+    {
+      "rank": 3,
+      "group": "all",
+      "convention": "uniform3_population",
+      "case_count": 8,
+      "mean_absolute_error": 0.0059371064420973545,
+      "root_mean_squared_error": 0.007201073180707676,
+      "maximum_absolute_error": 0.012925454908627176,
+      "round4_matches": 0
+    },
+    {
+      "rank": 4,
+      "group": "all",
+      "convention": "uniform7_population",
+      "case_count": 8,
+      "mean_absolute_error": 0.005971747281183165,
+      "root_mean_squared_error": 0.013210952079957042,
+      "maximum_absolute_error": 0.036816183479290054,
+      "round4_matches": 0
+    },
+    {
+      "rank": 5,
+      "group": "all",
+      "convention": "gaussian11_sample",
+      "case_count": 8,
+      "mean_absolute_error": 0.010063190560093698,
+      "root_mean_squared_error": 0.02003732283207737,
+      "maximum_absolute_error": 0.05510597909075288,
+      "round4_matches": 1
+    },
+    {
+      "rank": 6,
+      "group": "all",
+      "convention": "gaussian11_population",
+      "case_count": 8,
+      "mean_absolute_error": 0.010094186064197333,
+      "root_mean_squared_error": 0.020011691450633473,
+      "maximum_absolute_error": 0.05501877176190595,
+      "round4_matches": 0
+    },
+    {
+      "rank": 7,
+      "group": "all",
+      "convention": "uniform11_population",
+      "case_count": 8,
+      "mean_absolute_error": 0.012662937743265257,
+      "root_mean_squared_error": 0.027869326236968247,
+      "maximum_absolute_error": 0.07705077561931173,
+      "round4_matches": 1
+    },
+    {
+      "rank": 8,
+      "group": "all",
+      "convention": "uniform11_sample",
+      "case_count": 8,
+      "mean_absolute_error": 0.012678519897012333,
+      "root_mean_squared_error": 0.027886631190937934,
+      "maximum_absolute_error": 0.07710305095010284,
+      "round4_matches": 0
+    },
+    {
+      "rank": 9,
+      "group": "all",
+      "convention": "global_population",
+      "case_count": 8,
+      "mean_absolute_error": 0.021269711383703187,
+      "root_mean_squared_error": 0.035229386598537575,
+      "maximum_absolute_error": 0.08370720884333083,
+      "round4_matches": 0
+    },
+    {
+      "rank": 10,
+      "group": "all",
+      "convention": "global_sample",
+      "case_count": 8,
+      "mean_absolute_error": 0.021269714680820933,
+      "root_mean_squared_error": 0.03522939927464628,
+      "maximum_absolute_error": 0.0837072384467552,
+      "round4_matches": 0
+    }
+  ]
+}

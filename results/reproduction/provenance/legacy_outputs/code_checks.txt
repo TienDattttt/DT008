@@ -1,0 +1,7 @@
+...................                                                      [100%]
+19 passed in 1.19s
+All checks passed!
+15 files already formatted
+No broken requirements found.
+All checks passed!
+15 files already formatted

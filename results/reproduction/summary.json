@@ -1,0 +1,809 @@
+{
+  "status": "complete",
+  "started_at_utc": "2026-10-25T16:48:24.052186+00:00",
+  "metadata": {
+    "seed": 20261025,
+    "configuration": {
+      "profile": "declared-v1",
+      "seed": 20261025,
+      "cipher": {
+        "nonce_bytes": 16,
+        "mixing_steps": 256,
+        "warmup_steps": 1024
+      },
+      "timing": {
+        "warmup_runs": 1,
+        "repeats": 3
+      },
+      "nist": {
+        "sequence_bits": 1000000,
+        "sequence_count": 1,
+        "alpha": 0.01
+      },
+      "note": "Operational choices fill published gaps; no parameters are tuned to reported results."
+    },
+    "cipher": {
+      "nonce_bytes": 16,
+      "mixing_steps": 256,
+      "warmup_steps": 1024
+    },
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "logical_cpus": 16,
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "numpy": "1.26.4",
+    "package_versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "Pillow": "11.1.0",
+      "scikit-image": "0.24.0",
+      "matplotlib": "3.9.4"
+    },
+    "config_sha256": "e65bc792c26041a9bd4a67427d109b3614fb98cf7148860ec33a9aeaa393e85b",
+    "source_sha256": {
+      "src/petri_cipher/__init__.py": "d8ecb4e0d5b134b80dbc98cdcfa00a33265d078d7d13078e9f3f72b691b42dd8",
+      "src/petri_cipher/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "src/petri_cipher/cli.py": "1d1f1b3f1adac48c6a07407b097389d0df945b3475e87b5c02903d275e6d6f2f",
+      "src/petri_cipher/core.py": "81c118ad90774dd1e055a627cc52029fee3e0cb5d8b70e56c1ef32c7a6032b2a",
+      "src/petri_cipher/experiments.py": "c3884415b9ca82d97b09fba96b9c5166c16d1007954c3008f280902b66fad1aa",
+      "src/petri_cipher/figures.py": "858c708cb5ed1a13b2b14b16e11543d983dc742adc1eab2bbf013e47486f4d2f",
+      "src/petri_cipher/metrics.py": "189094e9f901513aa2f12130244e2b19f8f216ded9402b6a2d4be44e78fed1c2",
+      "src/petri_cipher/nist.py": "b92f51e3d593106bc49c59a8188aa492dfbfeb9ed6d4d1120b1f2d37109cdbaf"
+    },
+    "key_fingerprint": "d077c0fbc5ce770ad1128f24d6902e5b7f1fa917bd2fcabbbe7be379d4f67c0f",
+    "nonce_generation": "SHAKE-256 of experiment seed and unique case label; deterministic for reproducibility",
+    "source_manifest_sha256": "eee4a07baffa12d7bc235a0ae13842f1b88107bcecc0f329075a1202bd9dec3b",
+    "source_policy": "Original official TIFF bytes; no resize, crop, grayscale conversion, or other pixel transform.",
+    "comparison_policy": "One declared profile; no tuning to the published result tables"
+  },
+  "artifacts": {
+    "configuration": "config.json",
+    "measurements": "summary.json",
+    "progress": "progress.jsonl",
+    "key": "key.npz",
+    "source_manifest": "source_manifest.json"
+  },
+  "images": {
+    "clock": {
+      "width": 256,
+      "height": 256,
+      "nonce_hex": "d1ddb585fe32bb228c5da6fcc6213d20",
+      "plaintext_sha256": "387ee5db9823967215c379decb3b0b8255696921b47a29508bdcc4864b4bcba3",
+      "ciphertext_blob_sha256": "e2c58aa45943fe59ef7a7e471adf38e19b1a0056d28f35ec0f574248558c99f3",
+      "keystream_sha256": "712973bca138e2bbbc5eae56eb12b426669e31fcae42f385f8ec324965edcb96",
+      "recovered_exact": true,
+      "metrics": {
+        "entropy": 7.996979887297372,
+        "correlation": {
+          "horizontal": 0.00042684899607233737,
+          "vertical": -0.0014478218160228424,
+          "diagonal": -0.0006450836462244325
+        },
+        "correlation_original": {
+          "horizontal": 0.9564902737786873,
+          "vertical": 0.9740774626575083,
+          "diagonal": 0.9389333558604938
+        },
+        "mse_encrypted": 12200.498916625977,
+        "mae_encrypted": 90.29820251464844,
+        "psnr_encrypted": 7.267027701679789,
+        "ssim_encrypted": 0.009481705676786498,
+        "ssim_global_encrypted": 0.00536513310309937,
+        "mse_decrypted": 0.0,
+        "ssim_decrypted": 1.0,
+        "ssim_global_decrypted": 1.0,
+        "gvd": 0.9590517793346045
+      },
+      "timing": {
+        "scope": "End-to-end cipher APIs, including state initialization; excludes image I/O and metrics",
+        "warmup_runs": 1,
+        "repeats": 3,
+        "nonce_policy": "Fixed per image across repetitions",
+        "encryption_seconds": [
+          4.298985000001267,
+          4.4315025999967474,
+          4.350162400020054
+        ],
+        "decryption_seconds": [
+          4.393549600004917,
+          4.35073750000447,
+          4.239908200019272
+        ],
+        "encryption_mean_seconds": 4.360216666672689,
+        "decryption_mean_seconds": 4.328065100009553,
+        "encryption_min_seconds": 4.298985000001267,
+        "encryption_max_seconds": 4.4315025999967474,
+        "decryption_min_seconds": 4.239908200019272,
+        "decryption_max_seconds": 4.393549600004917,
+        "encryption_std_seconds": 0.0668284728658548,
+        "decryption_std_seconds": 0.07929027833558398,
+        "std_convention": "Sample standard deviation (ddof=1), or zero for one repetition"
+      }
+    },
+    "peppers": {
+      "width": 512,
+      "height": 512,
+      "nonce_hex": "90dd93d1bce8f62d901eb8345e44c9d4",
+      "plaintext_sha256": "f0007ce0b4d7c6c13d45acb47108d6115bc5f6d2421f0fa4747a9b3017df91bf",
+      "ciphertext_blob_sha256": "547977f341fb1e7b16c74d65ca0fd4a343ef4b04b66ffbf73461ca761312a57f",
+      "keystream_sha256": "dcb0567816baf24e5fb3ec7624c9c5938e5d842151f409b23d28b5829f25e286",
+      "recovered_exact": true,
+      "metrics": {
+        "entropy": 7.999254188849549,
+        "correlation": {
+          "horizontal": -0.0001797979746909409,
+          "vertical": -0.002075003055401883,
+          "diagonal": 0.0035821106446848744
+        },
+        "correlation_original": {
+          "horizontal": 0.9791739506945228,
+          "vertical": 0.9826385282452701,
+          "diagonal": 0.9679697746251824
+        },
+        "mse_encrypted": 9306.208267211914,
+        "mae_encrypted": 79.0187759399414,
+        "psnr_encrypted": 8.443075933187611,
+        "ssim_encrypted": 0.008275492650585435,
+        "ssim_global_encrypted": 0.005145647676920892,
+        "mse_decrypted": 0.0,
+        "ssim_decrypted": 1.0,
+        "ssim_global_decrypted": 1.0,
+        "gvd": 0.9787894117756721
+      },
+      "timing": {
+        "scope": "End-to-end cipher APIs, including state initialization; excludes image I/O and metrics",
+        "warmup_runs": 1,
+        "repeats": 3,
+        "nonce_policy": "Fixed per image across repetitions",
+        "encryption_seconds": [
+          17.093571700010216,
+          17.381132300011814,
+          17.163223000010476
+        ],
+        "decryption_seconds": [
+          17.508670699986396,
+          17.300640700006625,
+          17.79883559999871
+        ],
+        "encryption_mean_seconds": 17.212642333344167,
+        "decryption_mean_seconds": 17.536048999997245,
+        "encryption_min_seconds": 17.093571700010216,
+        "encryption_max_seconds": 17.381132300011814,
+        "decryption_min_seconds": 17.300640700006625,
+        "decryption_max_seconds": 17.79883559999871,
+        "encryption_std_seconds": 0.15001492441980466,
+        "decryption_std_seconds": 0.25022333639799493,
+        "std_convention": "Sample standard deviation (ddof=1), or zero for one repetition"
+      }
+    },
+    "mountain": {
+      "width": 640,
+      "height": 480,
+      "nonce_hex": "54cc878687d0becfe294ff0607570097",
+      "plaintext_sha256": "780d9bf02c0fbba9d28bff0a8b03b578df773e16a5e0e3c96876959a5b472162",
+      "ciphertext_blob_sha256": "282e87ab93a6f0e8ddd66c4cc166f8d4a5d8ec33d479a26e15882b9fb9619283",
+      "keystream_sha256": "c16b87504b495a15e8f5bcd53ff1d8ff33b92b2ead5d77759058fa6acb210bb8",
+      "recovered_exact": true,
+      "metrics": {
+        "entropy": 7.999339411195045,
+        "correlation": {
+          "horizontal": -0.0015744863493683222,
+          "vertical": 0.0013825114284072959,
+          "diagonal": -0.0015234396345607782
+        },
+        "correlation_original": {
+          "horizontal": 0.8632470745158554,
+          "vertical": 0.8580389261957403,
+          "diagonal": 0.8265830316274185
+        },
+        "mse_encrypted": 12048.861311848957,
+        "mae_encrypted": 89.722861328125,
+        "psnr_encrypted": 7.321343553966643,
+        "ssim_encrypted": 0.006430170706729896,
+        "ssim_global_encrypted": 0.005461628768356253,
+        "mse_decrypted": 0.0,
+        "ssim_decrypted": 1.0,
+        "ssim_global_decrypted": 1.0,
+        "gvd": 0.7222346608301289
+      },
+      "timing": {
+        "scope": "End-to-end cipher APIs, including state initialization; excludes image I/O and metrics",
+        "warmup_runs": 1,
+        "repeats": 3,
+        "nonce_policy": "Fixed per image across repetitions",
+        "encryption_seconds": [
+          20.122536300012143,
+          20.525253600004362,
+          20.250895000004675
+        ],
+        "decryption_seconds": [
+          20.292037099978188,
+          20.058524599997327,
+          20.76146029998199
+        ],
+        "encryption_mean_seconds": 20.299561633340392,
+        "decryption_mean_seconds": 20.370673999985836,
+        "encryption_min_seconds": 20.122536300012143,
+        "encryption_max_seconds": 20.525253600004362,
+        "decryption_min_seconds": 20.058524599997327,
+        "decryption_max_seconds": 20.76146029998199,
+        "encryption_std_seconds": 0.20572223221720734,
+        "decryption_std_seconds": 0.35800484788664794,
+        "std_convention": "Sample standard deviation (ddof=1), or zero for one repetition"
+      }
+    },
+    "france": {
+      "width": 672,
+      "height": 496,
+      "nonce_hex": "f564d653ec575072f2777097ec6be884",
+      "plaintext_sha256": "dcefdbad53004a38817d42dbb0e3f47901c8c894a4a864c15715678f3dccd0cd",
+      "ciphertext_blob_sha256": "c21dcf70061638866a088285cb4d4b49a1315c22309f1c3c2c7c8f502c06aa4c",
+      "keystream_sha256": "2af372a54ce3708b5efc3fe0f505ba977e10170e9a027303822fb57384952b2d",
+      "recovered_exact": true,
+      "metrics": {
+        "entropy": 7.999541999232923,
+        "correlation": {
+          "horizontal": 0.0005754343326726596,
+          "vertical": 0.0024560714571556486,
+          "diagonal": -0.0041991241492277745
+        },
+        "correlation_original": {
+          "horizontal": 0.8916677788262126,
+          "vertical": 0.8878687869688757,
+          "diagonal": 0.8229255943792891
+        },
+        "mse_encrypted": 12471.612072172618,
+        "mae_encrypted": 91.41654965917819,
+        "psnr_encrypted": 7.171577671488775,
+        "ssim_encrypted": 0.006560759769937494,
+        "ssim_global_encrypted": 0.002849813116423523,
+        "mse_decrypted": 0.0,
+        "ssim_decrypted": 1.0,
+        "ssim_global_decrypted": 1.0,
+        "gvd": 0.7843200466033868
+      },
+      "timing": {
+        "scope": "End-to-end cipher APIs, including state initialization; excludes image I/O and metrics",
+        "warmup_runs": 1,
+        "repeats": 3,
+        "nonce_policy": "Fixed per image across repetitions",
+        "encryption_seconds": [
+          21.4220186000166,
+          21.921602900023572,
+          22.772089799982496
+        ],
+        "decryption_seconds": [
+          21.550093900004867,
+          32.70209979999345,
+          22.27281920000678
+        ],
+        "encryption_mean_seconds": 22.03857043334089,
+        "decryption_mean_seconds": 25.50833763333503,
+        "encryption_min_seconds": 21.4220186000166,
+        "encryption_max_seconds": 22.772089799982496,
+        "decryption_min_seconds": 21.550093900004867,
+        "decryption_max_seconds": 32.70209979999345,
+        "encryption_std_seconds": 0.682593666929376,
+        "decryption_std_seconds": 6.240452190959418,
+        "std_convention": "Sample standard deviation (ddof=1), or zero for one repetition"
+      }
+    },
+    "male": {
+      "width": 1024,
+      "height": 1024,
+      "nonce_hex": "dd6c55900f66f21fe60afa88a586a135",
+      "plaintext_sha256": "c38a69664336adc86e4cca2c245394409e26abef4e0b5d7ff490975f381714e1",
+      "ciphertext_blob_sha256": "2ad8c8ae131b399bc2b904e1045231ca2827a08937cf817cf5ddc0fd25896bca",
+      "keystream_sha256": "322ad28e23d0da7507afe97a16cfa84135974b11310f4d802c23d268e379aff3",
+      "recovered_exact": true,
+      "metrics": {
+        "entropy": 7.999822640785793,
+        "correlation": {
+          "horizontal": 7.939202724255041e-05,
+          "vertical": -0.0001243074608586997,
+          "diagonal": -0.0003989990637725754
+        },
+        "correlation_original": {
+          "horizontal": 0.9774482313626369,
+          "vertical": 0.9812676868488239,
+          "diagonal": 0.967146373257521
+        },
+        "mse_encrypted": 10311.511486053467,
+        "mae_encrypted": 82.95229721069336,
+        "psnr_encrypted": 7.997580309927741,
+        "ssim_encrypted": 0.007527460523895172,
+        "ssim_global_encrypted": 0.005588291398995753,
+        "mse_decrypted": 0.0,
+        "ssim_decrypted": 1.0,
+        "ssim_global_decrypted": 1.0,
+        "gvd": 0.9749190390257605
+      },
+      "timing": {
+        "scope": "End-to-end cipher APIs, including state initialization; excludes image I/O and metrics",
+        "warmup_runs": 1,
+        "repeats": 3,
+        "nonce_policy": "Fixed per image across repetitions",
+        "encryption_seconds": [
+          51.69110329999239,
+          51.50933940001414,
+          50.807388899993384
+        ],
+        "decryption_seconds": [
+          51.402409400005126,
+          51.08883570000762,
+          50.91033069998957
+        ],
+        "encryption_mean_seconds": 51.33594386666664,
+        "decryption_mean_seconds": 51.13385860000077,
+        "encryption_min_seconds": 50.807388899993384,
+        "encryption_max_seconds": 51.69110329999239,
+        "decryption_min_seconds": 50.91033069998957,
+        "decryption_max_seconds": 51.402409400005126,
+        "encryption_std_seconds": 0.4666768618970198,
+        "decryption_std_seconds": 0.24910973063109051,
+        "std_convention": "Sample standard deviation (ddof=1), or zero for one repetition"
+      }
+    }
+  },
+  "differential": {
+    "clock": [
+      {
+        "position": "first",
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "pixel_count": 65536,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 100.0,
+        "uaci": 0.39215686274509803,
+        "recurrence_expected_npcr": 100.0,
+        "recurrence_expected_uaci": 0.39215686274509803
+      },
+      {
+        "position": "center",
+        "index": 32768,
+        "row": 128,
+        "column": 0,
+        "pixel_count": 65536,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 50.0,
+        "uaci": 0.19607843137254902,
+        "recurrence_expected_npcr": 50.0,
+        "recurrence_expected_uaci": 0.19607843137254902
+      },
+      {
+        "position": "last",
+        "index": 65535,
+        "row": 255,
+        "column": 255,
+        "pixel_count": 65536,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 0.00152587890625,
+        "uaci": 5.983838848039216e-06,
+        "recurrence_expected_npcr": 0.00152587890625,
+        "recurrence_expected_uaci": 5.983838848039216e-06
+      }
+    ],
+    "peppers": [
+      {
+        "position": "first",
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "pixel_count": 262144,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 100.0,
+        "uaci": 0.39215686274509803,
+        "recurrence_expected_npcr": 100.0,
+        "recurrence_expected_uaci": 0.39215686274509803
+      },
+      {
+        "position": "center",
+        "index": 131072,
+        "row": 256,
+        "column": 0,
+        "pixel_count": 262144,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 50.0,
+        "uaci": 0.19607843137254902,
+        "recurrence_expected_npcr": 50.0,
+        "recurrence_expected_uaci": 0.19607843137254902
+      },
+      {
+        "position": "last",
+        "index": 262143,
+        "row": 511,
+        "column": 511,
+        "pixel_count": 262144,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 0.0003814697265625,
+        "uaci": 1.495959712009804e-06,
+        "recurrence_expected_npcr": 0.0003814697265625,
+        "recurrence_expected_uaci": 1.495959712009804e-06
+      }
+    ],
+    "mountain": [
+      {
+        "position": "first",
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "pixel_count": 307200,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 100.0,
+        "uaci": 0.39215686274509803,
+        "recurrence_expected_npcr": 100.0,
+        "recurrence_expected_uaci": 0.39215686274509803
+      },
+      {
+        "position": "center",
+        "index": 153600,
+        "row": 240,
+        "column": 0,
+        "pixel_count": 307200,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 50.0,
+        "uaci": 0.19607843137254902,
+        "recurrence_expected_npcr": 50.0,
+        "recurrence_expected_uaci": 0.19607843137254902
+      },
+      {
+        "position": "last",
+        "index": 307199,
+        "row": 479,
+        "column": 639,
+        "pixel_count": 307200,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 0.00032552083333333337,
+        "uaci": 1.2765522875816995e-06,
+        "recurrence_expected_npcr": 0.0003255208333333333,
+        "recurrence_expected_uaci": 1.2765522875816993e-06
+      }
+    ],
+    "france": [
+      {
+        "position": "first",
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "pixel_count": 333312,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 100.0,
+        "uaci": 0.39215686274509803,
+        "recurrence_expected_npcr": 100.0,
+        "recurrence_expected_uaci": 0.39215686274509803
+      },
+      {
+        "position": "center",
+        "index": 166656,
+        "row": 248,
+        "column": 0,
+        "pixel_count": 333312,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 50.0,
+        "uaci": 0.19607843137254902,
+        "recurrence_expected_npcr": 50.0,
+        "recurrence_expected_uaci": 0.19607843137254902
+      },
+      {
+        "position": "last",
+        "index": 333311,
+        "row": 495,
+        "column": 671,
+        "pixel_count": 333312,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 0.00030001920122887867,
+        "uaci": 1.1765458871720733e-06,
+        "recurrence_expected_npcr": 0.00030001920122887867,
+        "recurrence_expected_uaci": 1.1765458871720733e-06
+      }
+    ],
+    "male": [
+      {
+        "position": "first",
+        "index": 0,
+        "row": 0,
+        "column": 0,
+        "pixel_count": 1048576,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 100.0,
+        "uaci": 0.39215686274509803,
+        "recurrence_expected_npcr": 100.0,
+        "recurrence_expected_uaci": 0.39215686274509803
+      },
+      {
+        "position": "center",
+        "index": 524288,
+        "row": 512,
+        "column": 0,
+        "pixel_count": 1048576,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 50.0,
+        "uaci": 0.19607843137254902,
+        "recurrence_expected_npcr": 50.0,
+        "recurrence_expected_uaci": 0.19607843137254902
+      },
+      {
+        "position": "last",
+        "index": 1048575,
+        "row": 1023,
+        "column": 1023,
+        "pixel_count": 1048576,
+        "change": "XOR bit 0 with 1",
+        "nonce_policy": "same nonce",
+        "execution": "Untimed cached keystream recovered from the actual round trip",
+        "npcr": 9.5367431640625e-05,
+        "uaci": 3.73989928002451e-07,
+        "recurrence_expected_npcr": 9.5367431640625e-05,
+        "recurrence_expected_uaci": 3.73989928002451e-07
+      }
+    ]
+  },
+  "fresh_nonce_differential": {
+    "clock": {
+      "position": "center",
+      "nonce_hex": "9016b7531b2b826b1e5614c2f5cf1e4c",
+      "nonce_policy": "fresh nonce; measures both nonce and plaintext change",
+      "execution": "Full cipher API, untimed",
+      "npcr": 99.658203125,
+      "uaci": 33.53233187806373
+    },
+    "peppers": {
+      "position": "center",
+      "nonce_hex": "3699aed1cd8d53f8e0c4a3faa9be71ea",
+      "nonce_policy": "fresh nonce; measures both nonce and plaintext change",
+      "execution": "Full cipher API, untimed",
+      "npcr": 99.59945678710938,
+      "uaci": 33.472919838101255
+    },
+    "mountain": {
+      "position": "center",
+      "nonce_hex": "90412856cb23971278e7b674727772ce",
+      "nonce_policy": "fresh nonce; measures both nonce and plaintext change",
+      "execution": "Full cipher API, untimed",
+      "npcr": 99.59733072916667,
+      "uaci": 33.44950342116013
+    },
+    "france": {
+      "position": "center",
+      "nonce_hex": "da27ac5e45d46876890a5dc1aba32f8f",
+      "nonce_policy": "fresh nonce; measures both nonce and plaintext change",
+      "execution": "Full cipher API, untimed",
+      "npcr": 99.61147513440861,
+      "uaci": 33.478853234842326
+    },
+    "male": {
+      "position": "center",
+      "nonce_hex": "250863d483e992125caee51401830db7",
+      "nonce_policy": "fresh nonce; measures both nonce and plaintext change",
+      "execution": "Full cipher API, untimed",
+      "npcr": 99.61633682250977,
+      "uaci": 33.49505517996994
+    }
+  },
+  "original_vs_cipher": {
+    "clock": {
+      "npcr": 99.615478515625,
+      "uaci": 35.41105980966605
+    },
+    "peppers": {
+      "npcr": 99.60708618164062,
+      "uaci": 30.98775527056526
+    },
+    "mountain": {
+      "npcr": 99.625,
+      "uaci": 35.185435814950985
+    },
+    "france": {
+      "npcr": 99.61087509600614,
+      "uaci": 35.84962731732478
+    },
+    "male": {
+      "npcr": 99.6058464050293,
+      "uaci": 32.530312631644456
+    }
+  },
+  "cpa": [
+    {
+      "first": "clock",
+      "second": "bridge",
+      "pixel_count": 65536,
+      "same_nonce": {
+        "nonce_hex": "d1ddb585fe32bb228c5da6fcc6213d20",
+        "execution": "Untimed cached keystream",
+        "pixels_satisfying_paper_inequality": 65302,
+        "percentage": 99.6429443359375,
+        "second_plaintext_recovered_using_first_known_plaintext": true
+      },
+      "fresh_nonce": {
+        "nonce_hex": "c2f23f1ff68c56efb003e64a0bc9d9ff",
+        "execution": "Full cipher API, untimed",
+        "pixels_satisfying_paper_inequality": 65260,
+        "percentage": 99.578857421875,
+        "second_plaintext_recovered_using_first_known_plaintext": false
+      }
+    },
+    {
+      "first": "peppers",
+      "second": "mandrill",
+      "pixel_count": 262144,
+      "same_nonce": {
+        "nonce_hex": "90dd93d1bce8f62d901eb8345e44c9d4",
+        "execution": "Untimed cached keystream",
+        "pixels_satisfying_paper_inequality": 261094,
+        "percentage": 99.59945678710938,
+        "second_plaintext_recovered_using_first_known_plaintext": true
+      },
+      "fresh_nonce": {
+        "nonce_hex": "81ace33306cd985f2658359da467e7f6",
+        "execution": "Full cipher API, untimed",
+        "pixels_satisfying_paper_inequality": 261134,
+        "percentage": 99.61471557617188,
+        "second_plaintext_recovered_using_first_known_plaintext": false
+      }
+    },
+    {
+      "first": "male",
+      "second": "airport",
+      "pixel_count": 1048576,
+      "same_nonce": {
+        "nonce_hex": "dd6c55900f66f21fe60afa88a586a135",
+        "execution": "Untimed cached keystream",
+        "pixels_satisfying_paper_inequality": 1044381,
+        "percentage": 99.59993362426758,
+        "second_plaintext_recovered_using_first_known_plaintext": true
+      },
+      "fresh_nonce": {
+        "nonce_hex": "656941925a4868a4c204fc443ab8a084",
+        "execution": "Full cipher API, untimed",
+        "pixels_satisfying_paper_inequality": 1044585,
+        "percentage": 99.61938858032227,
+        "second_plaintext_recovered_using_first_known_plaintext": false
+      }
+    }
+  ],
+  "key_sensitivity": {
+    "mountain": {
+      "change": "initial_marking[0] XOR 1",
+      "wrong_key_fingerprint": "2e04f3a2bb1d26403b4df9c3b8f367fe7a6d575e74ab46044ba888ba390b3735",
+      "execution": "Full decrypt API with original nonce",
+      "recovered_exact": false,
+      "mse": 12066.956432291667,
+      "psnr": 7.3148261615100765,
+      "ssim": 0.0061617054380080855,
+      "ssim_global": 0.004761134579282389
+    },
+    "peppers": {
+      "change": "initial_marking[0] XOR 1",
+      "wrong_key_fingerprint": "2e04f3a2bb1d26403b4df9c3b8f367fe7a6d575e74ab46044ba888ba390b3735",
+      "execution": "Full decrypt API with original nonce",
+      "recovered_exact": false,
+      "mse": 9299.899806976318,
+      "psnr": 8.446020911862016,
+      "ssim": 0.009231513875144788,
+      "ssim_global": 0.006332685130120008
+    }
+  },
+  "noise": [
+    {
+      "image": "peppers",
+      "density": 0.01,
+      "selected_pixels": 2621,
+      "changed_ciphertext_pixels": 2610,
+      "changed_plaintext_pixels": 5187,
+      "mask_path": "noise/1percent_masks.npz",
+      "rng": "NumPy PCG64, shared fixed-seed sequence",
+      "execution": "Untimed cached keystream; identical to full deterministic decryption",
+      "feedback_error_recurrence_verified": true,
+      "mse": 187.30224609375,
+      "psnr": 25.405373754826748,
+      "ssim": 0.7886018262588912,
+      "ssim_global": 0.9720881790614959
+    },
+    {
+      "image": "peppers",
+      "density": 0.05,
+      "selected_pixels": 13107,
+      "changed_ciphertext_pixels": 13052,
+      "changed_plaintext_pixels": 25423,
+      "mask_path": "noise/5percent_masks.npz",
+      "rng": "NumPy PCG64, shared fixed-seed sequence",
+      "execution": "Untimed cached keystream; identical to full deterministic decryption",
+      "feedback_error_recurrence_verified": true,
+      "mse": 897.0936889648438,
+      "psnr": 18.602425594339703,
+      "ssim": 0.36724627142840943,
+      "ssim_global": 0.8705933643827681
+    },
+    {
+      "image": "peppers",
+      "density": 0.1,
+      "selected_pixels": 26214,
+      "changed_ciphertext_pixels": 26096,
+      "changed_plaintext_pixels": 49589,
+      "mask_path": "noise/10percent_masks.npz",
+      "rng": "NumPy PCG64, shared fixed-seed sequence",
+      "execution": "Untimed cached keystream; identical to full deterministic decryption",
+      "feedback_error_recurrence_verified": true,
+      "mse": 1774.9506378173828,
+      "psnr": 15.63894081235456,
+      "ssim": 0.20416196027253405,
+      "ssim_global": 0.7539457357469601
+    },
+    {
+      "image": "peppers",
+      "density": 0.25,
+      "selected_pixels": 65536,
+      "changed_ciphertext_pixels": 65271,
+      "changed_plaintext_pixels": 114290,
+      "mask_path": "noise/25percent_masks.npz",
+      "rng": "NumPy PCG64, shared fixed-seed sequence",
+      "execution": "Untimed cached keystream; identical to full deterministic decryption",
+      "feedback_error_recurrence_verified": true,
+      "mse": 4052.955825805664,
+      "psnr": 12.053084905862201,
+      "ssim": 0.0829109632961575,
+      "ssim_global": 0.48690023329397325
+    }
+  ],
+  "cropping": {
+    "status": "skipped",
+    "reason": "Photographer source file and resolution unresolved; no substitute used"
+  },
+  "stage": "complete",
+  "updated_at_utc": "2026-10-25T17:07:33.058073+00:00",
+  "keystream": {
+    "path": "keystream.bin",
+    "source_image": "male",
+    "length_bytes": 1048576,
+    "sha256": "322ad28e23d0da7507afe97a16cfa84135974b11310f4d802c23d268e379aff3",
+    "extraction": "K[i] = P[i] XOR C[i] XOR C[i-1], with C[-1]=0; actual measured round trip"
+  },
+  "figures": [
+    "figures/image_grid.png",
+    "figures/histograms.png",
+    "figures/correlation_clock.png",
+    "figures/correlation_peppers.png",
+    "figures/correlation_mountain.png",
+    "figures/correlation_france.png",
+    "figures/correlation_male.png",
+    "figures/differential_positions.png",
+    "figures/key_sensitivity.png",
+    "figures/noise.png",
+    "figures/cpa.png"
+  ],
+  "finished_at_utc": "2026-10-25T17:07:33.058073+00:00"
+}

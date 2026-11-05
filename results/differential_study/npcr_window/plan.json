@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "2026-10-25T19:59:21.325660+00:00",
+  "classification": "Post-hoc exhaustive same-nonce printed-NPCR window",
+  "position_rule": "All integer j with round(100*(N-j)/N,2)==paper NPCR",
+  "mutation_rule": "Every XOR delta 1..255; covers all alternative byte values",
+  "traversal": [
+    "C",
+    "F"
+  ],
+  "cipher_change": "None; replay saved key/nonce keystream",
+  "script_sha256": "3af3a49b48e61665ddb443eacc49f9b2ed5dded92cd3712116c73b4e5fd14a62",
+  "paper_reference_sha256": "88b66d81fff9d9b9fa3e94b6320258996ca57f232d77d31ac63d192d1eb6c1e0",
+  "stopping_rule": "Exhaust the exact finite window on every main image and stop"
+}

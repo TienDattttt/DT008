@@ -1,0 +1,5341 @@
+{
+  "schema_version": 2,
+  "status": "passed",
+  "verified_at_utc": "2026-10-25T18:15:35.374695+00:00",
+  "run": "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\results\\reproduction",
+  "summary_sha256": "ef7966025a96462809c9deae91c4d8022526cbc986a7db266b5a731ac0359c32",
+  "inputs": [
+    {
+      "base": "project",
+      "path": "data/raw/airport.tif",
+      "sha256": "0fb2a6580c10b58276f403ff03d1736891960cfe2ca021bb1df1f4f7b90ec1b5"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/bridge.tif",
+      "sha256": "e41694ec5fd498687fb625ae15edbc077ecd47c359f42569e89d41f6375b9ff2"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/clock.tif",
+      "sha256": "ec07e39dd5a342e91d56852a971d45bd3ec31ccca778ade7ebcfe47a2fc215ac"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/france.tif",
+      "sha256": "d5df8502044d097eec65f1a40c6ed795d0db7cb17bc16d64f16749e426a8cf70"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/male.tif",
+      "sha256": "20654c370b0197d5c874a686e07c47642abc953790c5d0da23dacfd301f4a18d"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/mandrill.tif",
+      "sha256": "4fc937a08087b77b21736dfb594224a655a93cf536c0cdf181b16d9cd32900da"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/mountain.tif",
+      "sha256": "c2507b7cd1a8adb671a3e56329564a9fff3972e27e36db2f06b720c1037fd369"
+    },
+    {
+      "base": "project",
+      "path": "data/raw/peppers.tif",
+      "sha256": "a6bb4aab5b8475133fa63ffcb1a777aab5fbbc55212ff9d517ffd3b6caa9af30"
+    },
+    {
+      "base": "project",
+      "path": "data/sources.lock.json",
+      "sha256": "a2c4174a1031b4c8288c3ed8866e99694fe7423b7e77a00b9bd2cb83e98759e0"
+    },
+    {
+      "base": "project",
+      "path": "pyproject.toml",
+      "sha256": "4be8cebc0be6ab7641bc963d0384193ce2779e7b56749bd22828921c5941e0aa"
+    },
+    {
+      "base": "project",
+      "path": "references/camera_candidate.tif",
+      "sha256": "0a3f8f865cf5048fa9188bbb54091c1728a7d01a508d83d60c3da7d2e7d83a39"
+    },
+    {
+      "base": "project",
+      "path": "requirements-py311.lock",
+      "sha256": "959e902176794c4310c58ecc5021551218c7241de023f6a92825db4698e63a78"
+    },
+    {
+      "base": "run",
+      "path": "config.json",
+      "sha256": "e65bc792c26041a9bd4a67427d109b3614fb98cf7148860ec33a9aeaa393e85b"
+    },
+    {
+      "base": "run",
+      "path": "cpa/airport_fresh_nonce.bin",
+      "sha256": "b20f2a66858b86473ad45aad0e0c77c56a99dd48d2a9f101577e6853f5f454c1"
+    },
+    {
+      "base": "run",
+      "path": "cpa/airport_fresh_nonce.png",
+      "sha256": "49860159c2ead6f852b99bad52d7ffb5f65b3109f63f4a429897fa840065a0ef"
+    },
+    {
+      "base": "run",
+      "path": "cpa/airport_same_nonce.png",
+      "sha256": "0da1ee727ac9bc0c2176ac48f0d8c1ed4c957583f0bb8610a4cfed5d23cbbd52"
+    },
+    {
+      "base": "run",
+      "path": "cpa/bridge_fresh_nonce.bin",
+      "sha256": "a4eb20e98db0b6b577dda5b7cbf0ba2f21a6aa9e05504bfa3b50bcfb02a56f2d"
+    },
+    {
+      "base": "run",
+      "path": "cpa/bridge_fresh_nonce.png",
+      "sha256": "8edf1db947ec68394c0bf02e0d6fc0b64618a1c878f404febcd14b44a5701ce5"
+    },
+    {
+      "base": "run",
+      "path": "cpa/bridge_same_nonce.png",
+      "sha256": "6cd3b5e1cae8c946c91559bc38cb5a7a55a5c3ac596d0733d935033992ce769d"
+    },
+    {
+      "base": "run",
+      "path": "cpa/mandrill_fresh_nonce.bin",
+      "sha256": "d98f3ae7a2607a832bd6578dfc8467e55e99a976e4769265827af3aa2e03d3c6"
+    },
+    {
+      "base": "run",
+      "path": "cpa/mandrill_fresh_nonce.png",
+      "sha256": "1339f348de7dde9afdb846e22728ff18979706fa0b4e576ac8fdf87c603b950b"
+    },
+    {
+      "base": "run",
+      "path": "cpa/mandrill_same_nonce.png",
+      "sha256": "341bed36cf889fb002244836aef05a9a23e49ec36b83f8b6c76cf677153b0440"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/center_ciphertext.bin",
+      "sha256": "9ffe60f639508efc4d9d2323c1f5315fd55e4f7329435b07896965fd5e6409f8"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/center_mask.npz",
+      "sha256": "9e5ac5f4f1579668cffec6b8a678abe5c825e807cb9d764d98bf4eae339d2488"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/center_occluded.png",
+      "sha256": "e9b486d47e779285b8c9c21e998b065cddf48971f4cf5b7eb3da0d1dfc71fbec"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/center_recovered.png",
+      "sha256": "31d02c16cf56c5ac5a6542eefb169a30f25ac6f63bf6fa02da3fd192a7703b77"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/ciphertext.bin",
+      "sha256": "533a532babdc968b92e44cc68ed451b67d7c09c14881520119617bca0c99665f"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/config.json",
+      "sha256": "abf172f866ebdb2e746504746faf7e213385afe1d6dcafb9fe4693beecb38810"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/corner_ciphertext.bin",
+      "sha256": "247f51829aaa509012c250d44df02139cc87ba430714ca745f55ab2ca1988c40"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/corner_mask.npz",
+      "sha256": "a781a54ec8b0884a175d612c93253d83cfba831bc3e5c9650841a8ec7a0dcc5d"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/corner_occluded.png",
+      "sha256": "3052b61a7fb17b5308cb7e1c2ef4b738b49a672daa33698b06ce9da5b147b509"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/corner_recovered.png",
+      "sha256": "190b5c064453ceb13dff9b1f64fc3d4dc1bdc79851c06c8a3762330c1bc7fe82"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/encrypted.png",
+      "sha256": "fabcacb6b83cc7b7bfe651b62958bb65808002eb8070306f5ac94908c4506574"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/occlusion_grid.png",
+      "sha256": "a946401059f5df2f0ec7be95f27b11a81d2f8107e8bdd569ab97203621b20ee7"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/original.png",
+      "sha256": "71163e73dcf871efed3659b4722a1b6b68626dd340a75917c96a6a65b80f1191"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/random_ciphertext.bin",
+      "sha256": "9b298980af7fa3ed3f66c3058e36ab241365859905731bd1ec4d076f608b1998"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/random_mask.npz",
+      "sha256": "f6ff019df364efaa3db5477c2cad4f6b5c8c725823598249e9d32b93734cfa77"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/random_occluded.png",
+      "sha256": "0829303495c6ea812d7e1e9a484f50321db6265716594d202bf2940a20acb67f"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/random_recovered.png",
+      "sha256": "1324286ed9b2753e8965d395ad26084c0bb802e837fb98456b473486c111c3cf"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/rectangles.json",
+      "sha256": "23c205ddafa585805961f1446bdb76b9292c15c51cbcf95e1012c79e76140c37"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/summary.json",
+      "sha256": "1f1ab56641c1ae7a28dbe2b4508462b9997c75a4930054e055cf2cf76bd88759"
+    },
+    {
+      "base": "run",
+      "path": "figures/correlation_clock.png",
+      "sha256": "77695df5d94cfde7c15a0e94c60260b3d26b1e3afa92fea505c90ae01a1dd243"
+    },
+    {
+      "base": "run",
+      "path": "figures/correlation_france.png",
+      "sha256": "137c0bb7a8ed38b9296dfed17ff9780b81a5b4d90042a1937db86b5a51286903"
+    },
+    {
+      "base": "run",
+      "path": "figures/correlation_male.png",
+      "sha256": "bd2a5887201424acbf73570a80c440cf5dc9e464e1fb4700be5766e0539aeede"
+    },
+    {
+      "base": "run",
+      "path": "figures/correlation_mountain.png",
+      "sha256": "b62966b99e37975fab45b90c1475ccaeca9a4d5275441be65ab0c0cdfff323df"
+    },
+    {
+      "base": "run",
+      "path": "figures/correlation_peppers.png",
+      "sha256": "320fe26e6d0118c451c169767d18401eba0adb4dcd8923479d4b754e44663a14"
+    },
+    {
+      "base": "run",
+      "path": "figures/cpa.png",
+      "sha256": "c40dcb13d185a12ad856c01728c02ca8b1edeeef73e5d0c6cb7db36e1a1cc7af"
+    },
+    {
+      "base": "run",
+      "path": "figures/differential_positions.png",
+      "sha256": "20aee2cc26b399d51b61a926c5d4a8891ae78d831b6596c0eb30f509803aca72"
+    },
+    {
+      "base": "run",
+      "path": "figures/histograms.png",
+      "sha256": "83be324dcf72c39447a3d3cc6888b49c88f44c0369fa99bbc25e7b6e3fc09aba"
+    },
+    {
+      "base": "run",
+      "path": "figures/image_grid.png",
+      "sha256": "b31972d19100d9ee456749196cfb03b362a7745365a5e37a296e3bc84ea424f7"
+    },
+    {
+      "base": "run",
+      "path": "figures/key_sensitivity.png",
+      "sha256": "f302b95bc50067d5c1421fa3da4e0d22f17e597e443121fd04a8e7353bb5cf2c"
+    },
+    {
+      "base": "run",
+      "path": "figures/noise.png",
+      "sha256": "985891996f420b1a5a90483419f6098a128e22b2b56f1a0b6178498a2461767c"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/ciphertext.bin",
+      "sha256": "e2c58aa45943fe59ef7a7e471adf38e19b1a0056d28f35ec0f574248558c99f3"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/decrypted.png",
+      "sha256": "96c50f056b01f617ff752f2e6823228f3d0abd62e1069b596d01681e8028cc3d"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/differential_center.png",
+      "sha256": "eb957d880f30a21bd1eca9e3a45504847923759dd6c2eb124a731e79a80aabc7"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/differential_center_fresh_nonce.png",
+      "sha256": "1e8aab4f79cf5d9d515010b1d47baf8df5142014e5dfcb2a53cc59c323d2a0ff"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/differential_first.png",
+      "sha256": "efc30fcb3d09b809ae849f8ad8f224a78e61c747a8873e4d752a4f1be4331ef8"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/differential_last.png",
+      "sha256": "266868346753e7c6849e04f0eaebdc0df3d26edb16930b77169a04a8e872ba55"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/encrypted.png",
+      "sha256": "95ec6e464acd1a70b31a5ae5ba8ad66094b0417dea346b9c538f7800829a9572"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/nonce.bin",
+      "sha256": "849bd23ffa494a906e2b436026bb3a48599181cd5f5b9e029a8e414f4d071d3c"
+    },
+    {
+      "base": "run",
+      "path": "images/clock/original.png",
+      "sha256": "96c50f056b01f617ff752f2e6823228f3d0abd62e1069b596d01681e8028cc3d"
+    },
+    {
+      "base": "run",
+      "path": "images/france/ciphertext.bin",
+      "sha256": "c21dcf70061638866a088285cb4d4b49a1315c22309f1c3c2c7c8f502c06aa4c"
+    },
+    {
+      "base": "run",
+      "path": "images/france/decrypted.png",
+      "sha256": "b4c8f1ab21c47cac3cd632cb194babb7878a5f8117e32d899c0c9574249189ac"
+    },
+    {
+      "base": "run",
+      "path": "images/france/differential_center.png",
+      "sha256": "dba9d7dc3b51637a33e0445d458719c003e8bd2ce2160d6381a5569f053f0608"
+    },
+    {
+      "base": "run",
+      "path": "images/france/differential_center_fresh_nonce.png",
+      "sha256": "305ade87e14bc034e230a5b5c2aa7e7a71888a423aeb42dbdc81dc757a534340"
+    },
+    {
+      "base": "run",
+      "path": "images/france/differential_first.png",
+      "sha256": "4c2f2b3e38563744349815e667980e0a9e62c0ff266dba83d8622585a8b69509"
+    },
+    {
+      "base": "run",
+      "path": "images/france/differential_last.png",
+      "sha256": "7dd4c1f65ed0f0badada6243cf998aae03394f68683a329a11185591941b0ab7"
+    },
+    {
+      "base": "run",
+      "path": "images/france/encrypted.png",
+      "sha256": "958bea4fe8127b248073da1489e57acbc2fc58b8dbe5a058929eb3d5bce388c5"
+    },
+    {
+      "base": "run",
+      "path": "images/france/nonce.bin",
+      "sha256": "6a48e41c9f5cb59efb6c6ff9101c9111416016e9f020e79a4abc821d154d0351"
+    },
+    {
+      "base": "run",
+      "path": "images/france/original.png",
+      "sha256": "b4c8f1ab21c47cac3cd632cb194babb7878a5f8117e32d899c0c9574249189ac"
+    },
+    {
+      "base": "run",
+      "path": "images/male/ciphertext.bin",
+      "sha256": "2ad8c8ae131b399bc2b904e1045231ca2827a08937cf817cf5ddc0fd25896bca"
+    },
+    {
+      "base": "run",
+      "path": "images/male/decrypted.png",
+      "sha256": "92fb2adabb9d33c4cde35604bf4d87454007ee045cbbbae4a50f90734123c854"
+    },
+    {
+      "base": "run",
+      "path": "images/male/differential_center.png",
+      "sha256": "b51f424ff6fe7c90d0dd7874375cb4f6959208a108879552f56198f2d867b42a"
+    },
+    {
+      "base": "run",
+      "path": "images/male/differential_center_fresh_nonce.png",
+      "sha256": "219689af8269cc802cef340954cf5485aaf980af2da40ac62c4336308226860e"
+    },
+    {
+      "base": "run",
+      "path": "images/male/differential_first.png",
+      "sha256": "1bde10b289426e70ef2e62afc6ad519d0831ccbe7361bee30b385b34a3863f33"
+    },
+    {
+      "base": "run",
+      "path": "images/male/differential_last.png",
+      "sha256": "d02688cb84cb057bf887fca1e9d178deef54c458b41d011e54a801eac14ac58d"
+    },
+    {
+      "base": "run",
+      "path": "images/male/encrypted.png",
+      "sha256": "cf9f03730458cfdc58e5f293bcc20471d75cd63fb16a128ab47e1152ef576a0e"
+    },
+    {
+      "base": "run",
+      "path": "images/male/nonce.bin",
+      "sha256": "a5a8270ec4fc3a04f22b7eee839609af6b251ec3afd6df61f82f9674a94d4dac"
+    },
+    {
+      "base": "run",
+      "path": "images/male/original.png",
+      "sha256": "92fb2adabb9d33c4cde35604bf4d87454007ee045cbbbae4a50f90734123c854"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/ciphertext.bin",
+      "sha256": "282e87ab93a6f0e8ddd66c4cc166f8d4a5d8ec33d479a26e15882b9fb9619283"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/decrypted.png",
+      "sha256": "02ab7b1584af8dfa6b1442748256f924382e18337445f37981bd23aae5b5e584"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/differential_center.png",
+      "sha256": "1856f5c4cf98e27a250525334051c3005ec6b888c684729fecfe73b88bbbdda6"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/differential_center_fresh_nonce.png",
+      "sha256": "fb394ef46697b66c1b0459549dd0433efe0cb5d734067dce9dbe6ea0c94f388e"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/differential_first.png",
+      "sha256": "0e6fa91ee0b3e87c143f61b0cc0dbba5791a64b47d219b8ed661150f9dd5e213"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/differential_last.png",
+      "sha256": "c858dacd42ab6f7977c8ddbe68c1adc124ae9b27a01e2945f6e3d4abc17e3d2e"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/encrypted.png",
+      "sha256": "a059540427d4152c281412ea616274ddf8d8f2f70442b78596ffed6d1577d25e"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/nonce.bin",
+      "sha256": "221e06d39d14122a1e373f2d3b70f41287f414b0c1107e88b93ca8339d891ccb"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/original.png",
+      "sha256": "02ab7b1584af8dfa6b1442748256f924382e18337445f37981bd23aae5b5e584"
+    },
+    {
+      "base": "run",
+      "path": "images/mountain/wrong_key_decrypted.png",
+      "sha256": "54ac2a29f74853bcaaaa0fd35989ca4010fd1f06e8a15e33561503950616c580"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/ciphertext.bin",
+      "sha256": "547977f341fb1e7b16c74d65ca0fd4a343ef4b04b66ffbf73461ca761312a57f"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/decrypted.png",
+      "sha256": "d4f58eb4711dfa793f2456bcfbded66c3d8b116b571334c18aad154b737e2aa3"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/differential_center.png",
+      "sha256": "660c5819530c1642bfebc8a7e0ff85001150b5eea501e01c032315679a31b4ab"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/differential_center_fresh_nonce.png",
+      "sha256": "6c7edf3452f6c740b48a8a2607a635846dc2d23d58f0468b53fef46096d7e607"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/differential_first.png",
+      "sha256": "e8867103512b3d1c53f3e9a34930f208a5c483ef2e4cfae45f092b6f5d56ac03"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/differential_last.png",
+      "sha256": "d70ad793327b73a663527187b7f29781557fb3cfb8d2c8f32090f2fd9fac26fc"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/encrypted.png",
+      "sha256": "b5a142f8ac8b8788be079691948095b7f3ea2506a82918e9682db52218815f1e"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/nonce.bin",
+      "sha256": "355138708cd1cd1fdbe94e079cedbc21b1acb839e19f1dab846b9a5e3f224372"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/original.png",
+      "sha256": "d4f58eb4711dfa793f2456bcfbded66c3d8b116b571334c18aad154b737e2aa3"
+    },
+    {
+      "base": "run",
+      "path": "images/peppers/wrong_key_decrypted.png",
+      "sha256": "33beb40f68d43df086db5ce4d39ae7289a6397ef381323de52dd98e0e61cbe14"
+    },
+    {
+      "base": "run",
+      "path": "key.npz",
+      "sha256": "a991bdd51e506282fe094b8c08ce4762f446ae97888f72564d7e6a7014244fda"
+    },
+    {
+      "base": "run",
+      "path": "keystream.bin",
+      "sha256": "322ad28e23d0da7507afe97a16cfa84135974b11310f4d802c23d268e379aff3"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/ApproximateEntropy/results.txt",
+      "sha256": "e233e4423697768f0b24d68abc5d1a4c8523dda538ae0b1f2e625f642cbd9097"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/ApproximateEntropy/stats.txt",
+      "sha256": "3d24e81ddc9131a7e4d896aa305cd47f9275d3f786b93a9069d26145f84e5295"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/BlockFrequency/results.txt",
+      "sha256": "8f14f69f005a45b6c79daa80b5dd60e1e283f4ef5625f3ba7942a6591782bb4c"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/BlockFrequency/stats.txt",
+      "sha256": "98181893f3de81bd45b943ec5e23a20776a643599e0ac5610395ab7a45d8c0be"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/CumulativeSums/data1.txt",
+      "sha256": "edd3584e4f9596b585adace24c468a43e3a58152da0e7cf004689a9d5dc5dbf2"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/CumulativeSums/data2.txt",
+      "sha256": "820562a6f63ba06c8a2f3c0306445677b7ec66f8976a586173a93f4c6aa8a546"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/CumulativeSums/results.txt",
+      "sha256": "7e86740f8a7c00566ebb6a4ea5fe218f1781c5f46684723bfb276946b406e307"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/CumulativeSums/stats.txt",
+      "sha256": "71f6222226dfa8511eee24816165b174072b9f4ad31e882f7a0df289b675f6c6"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/FFT/results.txt",
+      "sha256": "c53f6e89a3b749d87fceb3362c18c63acd6f521ec06148873102ecd0eeb5565b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/FFT/stats.txt",
+      "sha256": "2d3fb4f25f521cc1db1e7eeef7a86e7a38563ba98df4e5c2ff63164eb21223da"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/finalAnalysisReport.txt",
+      "sha256": "59432e0883ce71df7b79931b12deba582c419e995e54d9615d24fccb672defd1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/freq.txt",
+      "sha256": "983ebff09d0f9cf2f3958dc7f1d8e009d1743274bf56e4202701a6034e1357ce"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Frequency/results.txt",
+      "sha256": "98b1ae95498637c82e64b4087fa43b5603e336a002a98e3919ca19c09d52b46f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Frequency/stats.txt",
+      "sha256": "179c5c1d94e3561e0724aa194e54834f8b12801353b331973ca25972c3076323"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/LinearComplexity/results.txt",
+      "sha256": "64a09fc585d8c97db21651e78a06f3a0747d3ac7282833c9fd9bac41d4793a8e"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/LinearComplexity/stats.txt",
+      "sha256": "48007913e36aadccb867ee74976ef78917aae42e5c7fea5e1c41a21503540845"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/LongestRun/results.txt",
+      "sha256": "d3292e4abe0ddd3825b125245efac5da9dc608706a16c48b45c488f25e73a29f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/LongestRun/stats.txt",
+      "sha256": "38a402e18110a971d51ac0fbe1d6ab0c60c428bbb2b7e767eb7bc4a81e2d6525"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data1.txt",
+      "sha256": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data10.txt",
+      "sha256": "d07a778547eca8c191e4cb05dd6643a7a8900f53389431e2060cfacde91c26d5"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data100.txt",
+      "sha256": "0e697ff0097e54b407c5f00417143ecb6df1e36a2bba3c28aa57977a4faf2bbe"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data101.txt",
+      "sha256": "fcba8869d2f5f9d57d423c4a95e5a7dab3f302cb775ad5524b63dd89a92dd615"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data102.txt",
+      "sha256": "a227403e1ec2261c72c0cde9be70790eded1764fc856d98b9e949aaf2c5c8851"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data103.txt",
+      "sha256": "3a3dc99d39cc668e3cf4211cf7c92437c3787c8936b2ed8defe14efdfd79dd92"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data104.txt",
+      "sha256": "ab5b00514590612efa2d20be647eb3939ad5f590ad3e0de897ae4acbec2415c1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data105.txt",
+      "sha256": "fde375ee9aa1dfbe799c5ee82b0df0671555085425f40f4f2bd307b26cffeb41"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data106.txt",
+      "sha256": "25935ef94c1dddce6d3fbc85a7e68815ee0514c00338f39b20d2696178d00a9a"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data107.txt",
+      "sha256": "540051bf7882c8f0987d2f9a3d833ff185126e44d3e008eb7cd26defca45b53e"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data108.txt",
+      "sha256": "1769c037be5ed38b2037462952ca30c983301baf6ef1aa4ccc83546973b9392f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data109.txt",
+      "sha256": "2490854c831b31cc87875a3808165f3bd53b2826d2bc945f0895beaad04c8985"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data11.txt",
+      "sha256": "2c89425c6dd792f1d63f4f13539a05e3cf9dcaa55d5a474fee5eba004ff8f18d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data110.txt",
+      "sha256": "239aa6b2a8915fec5e04c3e8fd4d2d76c90098e87049ec0ae827c8e73b45b4b4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data111.txt",
+      "sha256": "e20d1d2c867ab65255d1ad28f2715af8a103ee0e1257aad55f299ac80ee28368"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data112.txt",
+      "sha256": "dceb5d791f2bd241c68a7d3367d2f231d7df901a5c930043c2fba700009c0a64"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data113.txt",
+      "sha256": "32a68e9f79397990f622c770de7d8de19f6440a97c11b33f5e2748412c6745a3"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data114.txt",
+      "sha256": "8420d77a6b2d17f91b43ec450312a00302cf8fdb3cb975b07f83725e0c2fc505"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data115.txt",
+      "sha256": "06b8021a1999c3579c2f58eaa75ca548067f8977cf0647627a2f3ef1c5e4496c"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data116.txt",
+      "sha256": "936fab7af2a76c3a3e79a0af4626f8c6b8b45ae160e44d2a68fa9971fde5cf2b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data117.txt",
+      "sha256": "274b8f4c2512c6d9b9e89aef183ac03ebce62c5f8e5dd858a25d5576b5015d08"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data118.txt",
+      "sha256": "26e64731346fcc085029a94ff2ccc2f1478805bd39b69348ba130087e91fb047"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data119.txt",
+      "sha256": "c7ba7f46c16a98e9c419d7f9b922441f882904e755641cadd3bca4366ad84541"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data12.txt",
+      "sha256": "33345dfb6581f2a0ae7fb2971a2ed4cadf43777aaeb7067171c6dfe11387d638"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data120.txt",
+      "sha256": "fa5eabfd2b511de3843276a5546524aafa9df1dc95ebcfd40f98b2f292acd7b6"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data121.txt",
+      "sha256": "16da8c5d313e510fc0415a411c426f6594ccc54c01f7c8954a73c9a86c661468"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data122.txt",
+      "sha256": "2f494d885f09ac1b35587f062f007890486d62cc9d67dfada8b216352e55c7ea"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data123.txt",
+      "sha256": "724431a05dba007edfe6d16a675d4c137e9dd12070b8243eb8fd7bb3121c02ed"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data124.txt",
+      "sha256": "3ced1248f7cfd31378501730a186222a151f351c6b9a92b4ac936ece3acf900e"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data125.txt",
+      "sha256": "06cd07d5688b806cf21685b1cdedb8f3941dc5e1470881f40852fb29cb1d95fe"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data126.txt",
+      "sha256": "7ef067dcdb976ed1bc7d10c08b3be4d443c5d22b187c14c3a8569dfea95e5b73"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data127.txt",
+      "sha256": "331f4b548b475383d15a3e5af5cd2dd4b08790a0afe348e8a61ff604a59f046e"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data128.txt",
+      "sha256": "e270a73e192b010bbce9e6540090943e274c61a4e31fffecf2817001e297682b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data129.txt",
+      "sha256": "b787adf48d02ba6b86954983da57c6f4adf4e2ce45be539bc234c9e50730f372"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data13.txt",
+      "sha256": "4bba3860a24f889b704e64832ef48f1715d930095001314ad8171756a30b2579"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data130.txt",
+      "sha256": "ba6c6f537d2d3390af25a8b54098f3273339b00b7d56377f2b890f234911d76b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data131.txt",
+      "sha256": "21a51f53521571f4ac01eb44e4fc614bda0f8745dcb11003602becf80bc86ccf"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data132.txt",
+      "sha256": "71fbfb528b8c0600fe4a81400e47e08a7e2931d1b3d76165ac81960b97b66290"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data133.txt",
+      "sha256": "d142fd86ef4bd4ffe6c875a094282aff190b9b348d961547d87e548db014da22"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data134.txt",
+      "sha256": "34022260f136b2c9011693cdb7626ab30de05189130d3d8af89202f05777f03b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data135.txt",
+      "sha256": "3d8febaed8232ded7e500da818ee44b9683ef35049393d81568c040e9fbf3617"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data136.txt",
+      "sha256": "2f76a631f01c710a5f2c1607379862b960b3441c63458575e13c37ba8eb1bc93"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data137.txt",
+      "sha256": "3072ef3b6821a136d1ed81b808f19bfb099980a0bc739ea0be8c2975989c763c"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data138.txt",
+      "sha256": "6651fd558c90d956e9f7e89ad47c3f710297e8c0a255084183ce20803bda7d7b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data139.txt",
+      "sha256": "3a25b688c6508353cfa28b272d495a2df74a67c4e9344a1c31cfff551d985f1f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data14.txt",
+      "sha256": "4a3b6236ced2a9ff0b745fa117873552ff3cddf8136df69d95084fd3ecf2e372"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data140.txt",
+      "sha256": "6873e037a38e5afddd58b40729619680377b4fe4d8f9f003be578fb02a10af2b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data141.txt",
+      "sha256": "462fff883c19bc17f1b5165574a68d78c249df9f0a97df474e83ec586410b89d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data142.txt",
+      "sha256": "89a1e01640e4486ef2f4702b0c87f1ee1c81f25d9ec82f06b915e934d8727d01"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data143.txt",
+      "sha256": "97bd654d6b591a9929be69e24b36719ccfa60030c9475dce8a5a4ccc65596426"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data144.txt",
+      "sha256": "2de6254b3ed828d22325c6574d428c590d488be8e4b9283cce1756df2317325d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data145.txt",
+      "sha256": "76b27d1a0c4649750d2d9a332c911a7a7ad7b194f88999427f49b5d17026ec6d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data146.txt",
+      "sha256": "3ec92d08b9073aa77f37427c38c3a4c6173089df5c1be6e9cc0d9fb5c6931565"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data147.txt",
+      "sha256": "72f64fa073498831395d2806e225410f105026f9eca2532f968ce0b67627e6d7"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data148.txt",
+      "sha256": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data15.txt",
+      "sha256": "21e45d7ec626c6b4e7c833674fc342b3891d217448fc87c00f6649b77f15b955"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data16.txt",
+      "sha256": "6c6c685444940119cb8be57b99e41fb43a353b54de6b764792ceb11b08d55609"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data17.txt",
+      "sha256": "9d51901b7078f7649a4207eafc04f5e7be7509d410c2dad868adb5b2385cc237"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data18.txt",
+      "sha256": "0790d582545bcda4736fb8df4f8380c19a4c3def417c642659b6d182cc9cceca"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data19.txt",
+      "sha256": "79cbf2444afb027c1123f90db88c4fe696c8a0aac5a3cb9cd737296c52f498e3"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data2.txt",
+      "sha256": "3557c10b97fab729428281cabfcfbe2fff13867dbec0a0516f7ee611fae925b4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data20.txt",
+      "sha256": "581567ca473047859a8d8de5e145531d90b2fccbe08a939947a1b170e8936805"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data21.txt",
+      "sha256": "f6932c886471679041eea3a314f94fffcd0e0411590faaac5b4f00fd0a3c95b4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data22.txt",
+      "sha256": "92d9a11f65e182903c32ed3cddfc52ba527be41e96c424a42d4cef7eeb9a9de3"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data23.txt",
+      "sha256": "c376ae5744cb48f933741dacc0aafda5b08efa943856707fac5dda8d5e195cb1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data24.txt",
+      "sha256": "db3e6d1ddd48a59d1450f612cec2f51517d1e79103c9c21bb669499366b46da8"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data25.txt",
+      "sha256": "cfd41977c7e562bbaa6c4f81bb109ed861c98d9011de4b6c96ff27f2a96e59a2"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data26.txt",
+      "sha256": "141d29d4f1fd4b60a57cbafa0b3217d9222c9a8567806040eb20172eb9bf80c4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data27.txt",
+      "sha256": "c50f0340df382245803ffc39bf36278312c588f2771a7a149be4c4ea29e42875"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data28.txt",
+      "sha256": "71363d3a51d04e7c3bca08f50f968f8e11405e8ecacfe09a4defc02ac9876add"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data29.txt",
+      "sha256": "12e0192d9035544754d1f607e153f9d304c1388c9fe8b45d63c9eb1b2688a336"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data3.txt",
+      "sha256": "b485e69d79fcf76e87376eb778139f86b3d792f5c9f7d36879a5eac9c7cb91f9"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data30.txt",
+      "sha256": "ef21185728f40a7a125a3c5c077303962d8ba977a481419b6ef97fc636f034c9"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data31.txt",
+      "sha256": "7fd281b640e6bc48431255a4c3b378a857001395618dbde5e481e76bad5875be"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data32.txt",
+      "sha256": "8b531c8adb3caa44767ca5f423a6568b74c46d94e141611a90affd2f2202c0a1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data33.txt",
+      "sha256": "89a8dc7e805ac40ab58d08fd8a4d5f61e8e9dd7ada5284d8aefde6d7331df778"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data34.txt",
+      "sha256": "dbf753d48f854ddc356ade47bb85447a74780a8f02b88f58f90925a0e8aeb72b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data35.txt",
+      "sha256": "324fa1e5efb448354785ea3e1c01850e39e09a44e0adf3724a31f3aee06179cb"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data36.txt",
+      "sha256": "48bdea11d257bc7a5b4409c29fe541055eb614c0d6d4757527299ac0eeb1b7df"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data37.txt",
+      "sha256": "99df5c64509a1e961b80b4b7b40d8634b2da224f821110b71e6d88b6a451f9ca"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data38.txt",
+      "sha256": "7971df8b13c4bac0f2f29b91e3ec25f0e457d7e94548a4080b05e0d0dac16350"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data39.txt",
+      "sha256": "d87ecd525f88a0451240c2987dd9b12fa4ef7f6152d2bc3b7c78846397827ba9"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data4.txt",
+      "sha256": "4b079dcaa1480596a5dc433ef86e4467a70630b300105ed19ebda9666582611b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data40.txt",
+      "sha256": "e3d375495e01074eb8a61f4693ab98477f1818a31fd053cef6adf90f2c0e9918"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data41.txt",
+      "sha256": "e43a198f8daf7ec484b02fc88a9f44c28fdceb1416712ef45b3ea195dfbdc478"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data42.txt",
+      "sha256": "2e111bcbacd30b35c1332adf886a04142204f324131f11d3bd5989997b84723e"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data43.txt",
+      "sha256": "e0526c8a6e05a4abeb8c302eae8150b88fdd1d4115a0fb1c9642f7e35912f9f4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data44.txt",
+      "sha256": "d36d67be24c515f7a1fd552f1aae0a74920f79ef8c91cd137a2ced089a0e145f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data45.txt",
+      "sha256": "a0dc66f6314b0da30c82a64fe48bbbcc066d1b37782f3f269635188742b8d52b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data46.txt",
+      "sha256": "2c846eed9eb6c7a1ea072e34c9c54b010a23b4164434d421f7994bd8abc98f50"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data47.txt",
+      "sha256": "c5d2fe223307aba00468dbfb586ec0c84e70015a12a7e29046dc0fad6acb6dd2"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data48.txt",
+      "sha256": "33d4d3f6c648edd39dce056b0b0ec2fd16d0c03e2446f0b6c5101e9cc08319f1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data49.txt",
+      "sha256": "881ab115f41a0597bf894d79d34537d35e04337ed88206b48e9acc1dccb90a02"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data5.txt",
+      "sha256": "4fbee0ab53be19dea9a32c714f023e787076a23ade4fa462724c30f15dc828f0"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data50.txt",
+      "sha256": "e5121a5ce5c4365071bd2b4919808427a81ccc9f5cc8c92dbf24f3e40bebfbda"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data51.txt",
+      "sha256": "c32ace546193b5d8c2a5316374bda4548da9c6214e637a4f1fbb1de497daae49"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data52.txt",
+      "sha256": "f7e0aa5989ff1b064f15227fe50ea1f89885688101e0d3411e3fce351cc11352"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data53.txt",
+      "sha256": "46db1280f537ce3daaf1a209bc590bc709def2978a9326eaa2c9a4d4f146fe7d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data54.txt",
+      "sha256": "4d3caeda725877ec5cf4f59ecdd2bb596d93c11de75e821e0fc425331e94b9db"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data55.txt",
+      "sha256": "3d64216277ec9b1116623b5c6f0cd13b8c0b31124800e06fa27114c20138d628"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data56.txt",
+      "sha256": "087cd9efb5910be4f158f041f0010baeab8a279c55f891bd968c2778c0bc53a9"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data57.txt",
+      "sha256": "1caceb6bca3e94dc8631fc7f6cb20d049c1620d0eb4eed1a57587528976a9f04"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data58.txt",
+      "sha256": "dcda2233339077a12bbe3b60f9a47047b82d4b843110831205c6501ee28cc7fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data59.txt",
+      "sha256": "a663a576611d21f48a59d7bcee6ee3a52ec4a879916f61ca722eade45985e988"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data6.txt",
+      "sha256": "a3cba6baecc1bcfb3695690b3e9ff6d0b028f1d83613606c2cb9dbda06f24c84"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data60.txt",
+      "sha256": "adb16724538fc89e755609f58437c3df87ebfb7d49c211c7f400fb018be05acc"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data61.txt",
+      "sha256": "325a65d0d22f25c420d848a4308499df0c715a495e8e271ac4e88651c2a4cd2f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data62.txt",
+      "sha256": "580e013285eca102a06d4de493b7ff65b68833c945b7347da01b7bf4f8ea0084"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data63.txt",
+      "sha256": "41882d1b3c2e7cb6372e6ca727f773167519b949887eb36a512bcfb92b12d543"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data64.txt",
+      "sha256": "a0472cbd57e967c5c4bc56351c3dc8e810ec9950d06cba2c01ce269edfcbd8e8"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data65.txt",
+      "sha256": "8efb215959d668df7a7160d95180304a7f0b321d0bfadefd3224674c90f3e1ec"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data66.txt",
+      "sha256": "b00e2c4c884714d7b9dec2b95334051420cfa1bc6a198dc412084e8836b404f4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data67.txt",
+      "sha256": "bd7d6d8d80e091c20c0523bb0dad59af93ba915ef42a0d09f8150e32a77f84b8"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data68.txt",
+      "sha256": "dcb05a3109c50a6dfbd31116c463e078e7fe324c79ee45e2b491f00f880b5d81"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data69.txt",
+      "sha256": "e84ecbc7b16636cab194d1588bfd23168be09457058717a24eb953d26ac2a745"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data7.txt",
+      "sha256": "333c167640da4390d8e725e02bb70606e49f1edcb343656ae94b2f141f042398"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data70.txt",
+      "sha256": "71516c9f36505f945eb472a6e44cf220f1e6bf7b7d84980d6978e7e0f22f6c38"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data71.txt",
+      "sha256": "a8ea05f1e0225012eb95078c52190c342459b7c401158ff046052e2e7d1bb007"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data72.txt",
+      "sha256": "768f25f45d7b329eb04d5fabb7617fb345fad674d1b33ed54529b76fd92d1d0d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data73.txt",
+      "sha256": "718fc26673f8383f673063630c40b1b8897f921c454ae5a87946fec65acb7d18"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data74.txt",
+      "sha256": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data75.txt",
+      "sha256": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data76.txt",
+      "sha256": "275b37a25ca73b9dffa0a5bf0ceec54908316ce1bbe6164e88599df8deb231a0"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data77.txt",
+      "sha256": "6c7cf7eae0fbf95ca1f7c63fc27cfa90179dda90bdf763938350dde145603a3d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data78.txt",
+      "sha256": "3a8f470bebcd61858a322a54719720835be45899fdee054b2b12a8b059618fe4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data79.txt",
+      "sha256": "45ac1398a8734d0f85c2dc20a8988bcfac999e0a46df85c01b2f167cfa153146"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data8.txt",
+      "sha256": "d974f7f022916ead76e4175ea0b53e54e61833432f9da6074fee4cbd2a3babdd"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data80.txt",
+      "sha256": "4c5942611bafa1923a6bafaec0e513e83e285b31704b29a9d55ec751f2c1d3f4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data81.txt",
+      "sha256": "d35cc5e3c45eff6fd0c9b95743af83cd3d69327123ac38359513efe7966b5631"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data82.txt",
+      "sha256": "e000137daefdcf3f2b0f680da826f4230e1d3672fa10386d8ea11a064b3e20f2"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data83.txt",
+      "sha256": "f6ccc9dba61d4e97473b2f9882b2d59129f0c664d4e39364590e39b367cd9e0b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data84.txt",
+      "sha256": "3d84b403f0f4bb04d4df4831f6b1131e804f1b01b2060f96ab13ef3e8e22791c"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data85.txt",
+      "sha256": "ed2d5e1f596f7817b673b31ec24f895876d080c9d679ae091cb1e87406b850a9"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data86.txt",
+      "sha256": "e0f14612ef8a557744d76eec298bf515d2b50dfed417eec5b70ef19073cff03d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data87.txt",
+      "sha256": "582e95ebf295728e56e209a66b1d25e97c3fcddcc6001ed3e6aa6aa42505a650"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data88.txt",
+      "sha256": "e9997bf192d1e8d58a839a1294f50fdd887f0ea5f4c2b26cd8b8ab56eb322e4b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data89.txt",
+      "sha256": "b47aa5f483941596162304f6f3cb6e1e92fbe25a6164612e4be27560d3a4ced1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data9.txt",
+      "sha256": "019e6599f9a661de9e45899ef8aa6a2ce9a821888cd449451a8e761d734da419"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data90.txt",
+      "sha256": "e05b6fe5d8897974d600f87219e20652ae0b3afdc952e21f89d5dd5fcf59258a"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data91.txt",
+      "sha256": "34faa560a2ad8227b2c66b66a155909745323432ef728c989fc4f2ffc6c13c59"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data92.txt",
+      "sha256": "f01dfdade6aafaf316c25b39de315a96cf6da7d8e619137e9423a6a338982152"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data93.txt",
+      "sha256": "fe37f5b1e276cdcf2f1bf16c399d86b14707cd6392f3c42f2740fed1bfa2785b"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data94.txt",
+      "sha256": "5a551353a177bd8165322cbd6717618faa9ea37c044b4ef970f7524e70aff8d3"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data95.txt",
+      "sha256": "ee5e33e13df49baa9458f64c8a4772196befa0f9fba41efe1f271a1ac134a61c"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data96.txt",
+      "sha256": "a40051dcffc28d15a7af8bb5b4d0b0844b0b565308767ef4885d3d98c0774889"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data97.txt",
+      "sha256": "82936ad3c3d31b433d85138910fdfe50ff89de90a9e8574e6efc4dfb8f3b5fcc"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data98.txt",
+      "sha256": "779a795f6ac1f8e52bc84d7990f34f3eddcc49c5d3ff6fe4a9b277cf0bfcf46f"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data99.txt",
+      "sha256": "42826f1ed04cf0b07279b368de9fc1efee23a7e0e117167f8f62afeefd518f98"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/results.txt",
+      "sha256": "c97a779b71f43eb0a662859890188e80c6a2690eea572962b3ec25c9240fa826"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/stats.txt",
+      "sha256": "b90db84e113de0094a36933b7747b7af51159d41828060350d8d1ad89833ed63"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/OverlappingTemplate/results.txt",
+      "sha256": "22214145c96558c90a1114b93d3d578d1564bfc949805d8304dfd902c7348aed"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/OverlappingTemplate/stats.txt",
+      "sha256": "1def4cc26e56fdd21de0abfcba99c59ea70da83c7a2657d0cca89e9475609fdb"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data1.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data2.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data3.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data4.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data5.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data6.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data7.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/data8.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/results.txt",
+      "sha256": "59c22ce470ed1f7dc53a390a76567b88ea82fbbf1822e2ac614fa842f2b4a1d7"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursions/stats.txt",
+      "sha256": "e093ed29e9be89ab35443d49fb3d304535e6532a15b822b4a4b6e947d6c2df70"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data1.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data10.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data11.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data12.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data13.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data14.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data15.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data16.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data17.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data18.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data2.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data3.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data4.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data5.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data6.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data7.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data8.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data9.txt",
+      "sha256": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/results.txt",
+      "sha256": "fd80d1a90395bc521e662bf58f6403a0f05b35924757430720a17d0b12c7a8f1"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/stats.txt",
+      "sha256": "a297147baaf89b2ebac28014c78203b4e31f5734bd4b246209a927b63cafb341"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Rank/results.txt",
+      "sha256": "445dfbeeba12fa960ac23a03fc934852f80038c52f8cfac5acd4a8caa9ec0529"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Rank/stats.txt",
+      "sha256": "5b34ec6e02dab0092a3937e036033a98f14308b39f42ac29f6ad30aff7e405ad"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Runs/results.txt",
+      "sha256": "e705be8933f864909d5b25f805ca6fd42864e85608126ec6160f62a509c79116"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Runs/stats.txt",
+      "sha256": "30ebc458f03dc6c18af2cabebe92199f3e0545e46397a2b856446c63f2a1c8b4"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Serial/data1.txt",
+      "sha256": "6c58368f13153ea7e27d9ca88330e656e415e78f4b5e289ba9fbb6524f94c28d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Serial/data2.txt",
+      "sha256": "a3bce7b94e656c04529fc2ec63c1d6271ebdd9101f1596b4711074cc0831515a"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Serial/results.txt",
+      "sha256": "2b1c4c28337f74ee335daddd1972c6a63f0483351d80c489776d5e96045dc1cc"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Serial/stats.txt",
+      "sha256": "5e613ae4680b965c0e4de485babf3f606a7893cf4d620e3e8e8e7799a79d3a7d"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Universal/results.txt",
+      "sha256": "1bb0963af912686679bf1bd3eca7668321f48e348957ba95fed6ea54d3a24aed"
+    },
+    {
+      "base": "run",
+      "path": "nist/experiments/AlgorithmTesting/Universal/stats.txt",
+      "sha256": "4509a8c1f8b8ea3461e38f2135b03ada929046502d639ae1669688f370aa3be4"
+    },
+    {
+      "base": "run",
+      "path": "nist/input.bin",
+      "sha256": "8280966c8f87aede02df7204523b98fb7349e6bc4fe64e7861fc223599f4de17"
+    },
+    {
+      "base": "run",
+      "path": "nist/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "base": "run",
+      "path": "nist/stdin.txt",
+      "sha256": "f1923b4bd0f301acbef40050ceb2eebf107244567e61062eebf3830d79d0d0bb"
+    },
+    {
+      "base": "run",
+      "path": "nist/stdout.txt",
+      "sha256": "6b44af224b76da81b62cf8d15b888741e0efe9f74dcef2b4f097b10044f7ccf2"
+    },
+    {
+      "base": "run",
+      "path": "nist/summary.json",
+      "sha256": "40cd1a3a414763e2f999fcafe65b45bc12fc1e8342ceba8ad911d00ece98afe9"
+    },
+    {
+      "base": "run",
+      "path": "nist/templates/template9",
+      "sha256": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca"
+    },
+    {
+      "base": "run",
+      "path": "noise/10percent_encrypted.png",
+      "sha256": "947d084b10b650181ee7b51b3a4b44e2c9aadb436144b57606e0046fa3e360dd"
+    },
+    {
+      "base": "run",
+      "path": "noise/10percent_masks.npz",
+      "sha256": "675683af1925968ebfb4628b909540617759f6de326665d49ad014d792eb9bf5"
+    },
+    {
+      "base": "run",
+      "path": "noise/10percent_recovered.png",
+      "sha256": "b0b8fcb87d62a266fec9dd988eeab1b60dfd27150af10fa41f483f8af162ac74"
+    },
+    {
+      "base": "run",
+      "path": "noise/1percent_encrypted.png",
+      "sha256": "ffe55321df2e9ac9243be9552c869ee499c3afc4830c19b7a916efa9774a0505"
+    },
+    {
+      "base": "run",
+      "path": "noise/1percent_masks.npz",
+      "sha256": "5eff325b1152e38ba0967b8454f45eaf574fd597c04d4a75d5039f1d71868a90"
+    },
+    {
+      "base": "run",
+      "path": "noise/1percent_recovered.png",
+      "sha256": "ddb15ef97664a5523122b61e1b69fb2c979d2fecc44515dffe45938d2a9fcc50"
+    },
+    {
+      "base": "run",
+      "path": "noise/25percent_encrypted.png",
+      "sha256": "a6fd60fbea98ee658aa77d971b5561c6cd35d65dd1eed5db285a30b8069d8bcd"
+    },
+    {
+      "base": "run",
+      "path": "noise/25percent_masks.npz",
+      "sha256": "cf44c8abbdd80eda97730b4ce2014e42a5d7143011df51965a2833023c7f8f96"
+    },
+    {
+      "base": "run",
+      "path": "noise/25percent_recovered.png",
+      "sha256": "ff0260a58dd08ec7dce82f1cc75d163313b3e221e1586ea6123ef4ccb26ab35a"
+    },
+    {
+      "base": "run",
+      "path": "noise/5percent_encrypted.png",
+      "sha256": "3750c2e42bb34fefc4c3b2515ad694fb799cd78c408c732ab41fa39dccfcf655"
+    },
+    {
+      "base": "run",
+      "path": "noise/5percent_masks.npz",
+      "sha256": "0a6eff57d05fb364e19590ac860fbee60a2d975a4d7b9bfbb0fbfbfc7bc8eea6"
+    },
+    {
+      "base": "run",
+      "path": "noise/5percent_recovered.png",
+      "sha256": "5f606ce28d1ad51e2c8720c7f0ffc1343bc2a00c10f07644e53cab117fc6b8b5"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/__init__.py",
+      "sha256": "d8ecb4e0d5b134b80dbc98cdcfa00a33265d078d7d13078e9f3f72b691b42dd8"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/cli.py",
+      "sha256": "1d1f1b3f1adac48c6a07407b097389d0df945b3475e87b5c02903d275e6d6f2f"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/core.py",
+      "sha256": "81c118ad90774dd1e055a627cc52029fee3e0cb5d8b70e56c1ef32c7a6032b2a"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/experiments.py",
+      "sha256": "c3884415b9ca82d97b09fba96b9c5166c16d1007954c3008f280902b66fad1aa"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/figures.py",
+      "sha256": "858c708cb5ed1a13b2b14b16e11543d983dc742adc1eab2bbf013e47486f4d2f"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/metrics.py",
+      "sha256": "189094e9f901513aa2f12130244e2b19f8f216ded9402b6a2d4be44e78fed1c2"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources/src/petri_cipher/nist.py",
+      "sha256": "b92f51e3d593106bc49c59a8188aa492dfbfeb9ed6d4d1120b1f2d37109cdbaf"
+    },
+    {
+      "base": "run",
+      "path": "provenance/legacy_sources.json",
+      "sha256": "6a45b2bbdce0b921d758731d5e948c8bdbbe736562f75b800957ee598abec8ef"
+    },
+    {
+      "base": "run",
+      "path": "source_manifest.json",
+      "sha256": "eee4a07baffa12d7bc235a0ae13842f1b88107bcecc0f329075a1202bd9dec3b"
+    },
+    {
+      "base": "run",
+      "path": "summary.json",
+      "sha256": "ef7966025a96462809c9deae91c4d8022526cbc986a7db266b5a731ac0359c32"
+    },
+    {
+      "base": "run",
+      "path": "wrong_key.npz",
+      "sha256": "177eb7b489fc439d0e7d3811b96e9a282c66d498ea739e4eec949c375e667fb0"
+    },
+    {
+      "base": "project",
+      "path": "scripts/verify_run.py",
+      "sha256": "f7cd0a2706c4af585cd00e7622ba22bb7812c5bd16ac58ff943f025564f3fa66"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/artifacts.py",
+      "sha256": "f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/config.py",
+      "sha256": "bc9f831955f3c562f09f724e4a63000b1f99edb88d4f35f40838fc3ad38f2540"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/core.py",
+      "sha256": "81c118ad90774dd1e055a627cc52029fee3e0cb5d8b70e56c1ef32c7a6032b2a"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/metrics.py",
+      "sha256": "189094e9f901513aa2f12130244e2b19f8f216ded9402b6a2d4be44e78fed1c2"
+    }
+  ],
+  "scientific_inventory": [
+    "config.json",
+    "cpa/airport_fresh_nonce.bin",
+    "cpa/airport_fresh_nonce.png",
+    "cpa/airport_same_nonce.png",
+    "cpa/bridge_fresh_nonce.bin",
+    "cpa/bridge_fresh_nonce.png",
+    "cpa/bridge_same_nonce.png",
+    "cpa/mandrill_fresh_nonce.bin",
+    "cpa/mandrill_fresh_nonce.png",
+    "cpa/mandrill_same_nonce.png",
+    "cropping_reconstruction/center_ciphertext.bin",
+    "cropping_reconstruction/center_mask.npz",
+    "cropping_reconstruction/center_occluded.png",
+    "cropping_reconstruction/center_recovered.png",
+    "cropping_reconstruction/ciphertext.bin",
+    "cropping_reconstruction/config.json",
+    "cropping_reconstruction/corner_ciphertext.bin",
+    "cropping_reconstruction/corner_mask.npz",
+    "cropping_reconstruction/corner_occluded.png",
+    "cropping_reconstruction/corner_recovered.png",
+    "cropping_reconstruction/encrypted.png",
+    "cropping_reconstruction/occlusion_grid.png",
+    "cropping_reconstruction/original.png",
+    "cropping_reconstruction/random_ciphertext.bin",
+    "cropping_reconstruction/random_mask.npz",
+    "cropping_reconstruction/random_occluded.png",
+    "cropping_reconstruction/random_recovered.png",
+    "cropping_reconstruction/rectangles.json",
+    "cropping_reconstruction/summary.json",
+    "figures/correlation_clock.png",
+    "figures/correlation_france.png",
+    "figures/correlation_male.png",
+    "figures/correlation_mountain.png",
+    "figures/correlation_peppers.png",
+    "figures/cpa.png",
+    "figures/differential_positions.png",
+    "figures/histograms.png",
+    "figures/image_grid.png",
+    "figures/key_sensitivity.png",
+    "figures/noise.png",
+    "images/clock/ciphertext.bin",
+    "images/clock/decrypted.png",
+    "images/clock/differential_center.png",
+    "images/clock/differential_center_fresh_nonce.png",
+    "images/clock/differential_first.png",
+    "images/clock/differential_last.png",
+    "images/clock/encrypted.png",
+    "images/clock/nonce.bin",
+    "images/clock/original.png",
+    "images/france/ciphertext.bin",
+    "images/france/decrypted.png",
+    "images/france/differential_center.png",
+    "images/france/differential_center_fresh_nonce.png",
+    "images/france/differential_first.png",
+    "images/france/differential_last.png",
+    "images/france/encrypted.png",
+    "images/france/nonce.bin",
+    "images/france/original.png",
+    "images/male/ciphertext.bin",
+    "images/male/decrypted.png",
+    "images/male/differential_center.png",
+    "images/male/differential_center_fresh_nonce.png",
+    "images/male/differential_first.png",
+    "images/male/differential_last.png",
+    "images/male/encrypted.png",
+    "images/male/nonce.bin",
+    "images/male/original.png",
+    "images/mountain/ciphertext.bin",
+    "images/mountain/decrypted.png",
+    "images/mountain/differential_center.png",
+    "images/mountain/differential_center_fresh_nonce.png",
+    "images/mountain/differential_first.png",
+    "images/mountain/differential_last.png",
+    "images/mountain/encrypted.png",
+    "images/mountain/nonce.bin",
+    "images/mountain/original.png",
+    "images/mountain/wrong_key_decrypted.png",
+    "images/peppers/ciphertext.bin",
+    "images/peppers/decrypted.png",
+    "images/peppers/differential_center.png",
+    "images/peppers/differential_center_fresh_nonce.png",
+    "images/peppers/differential_first.png",
+    "images/peppers/differential_last.png",
+    "images/peppers/encrypted.png",
+    "images/peppers/nonce.bin",
+    "images/peppers/original.png",
+    "images/peppers/wrong_key_decrypted.png",
+    "key.npz",
+    "keystream.bin",
+    "nist/experiments/AlgorithmTesting/ApproximateEntropy/results.txt",
+    "nist/experiments/AlgorithmTesting/ApproximateEntropy/stats.txt",
+    "nist/experiments/AlgorithmTesting/BlockFrequency/results.txt",
+    "nist/experiments/AlgorithmTesting/BlockFrequency/stats.txt",
+    "nist/experiments/AlgorithmTesting/CumulativeSums/data1.txt",
+    "nist/experiments/AlgorithmTesting/CumulativeSums/data2.txt",
+    "nist/experiments/AlgorithmTesting/CumulativeSums/results.txt",
+    "nist/experiments/AlgorithmTesting/CumulativeSums/stats.txt",
+    "nist/experiments/AlgorithmTesting/FFT/results.txt",
+    "nist/experiments/AlgorithmTesting/FFT/stats.txt",
+    "nist/experiments/AlgorithmTesting/Frequency/results.txt",
+    "nist/experiments/AlgorithmTesting/Frequency/stats.txt",
+    "nist/experiments/AlgorithmTesting/LinearComplexity/results.txt",
+    "nist/experiments/AlgorithmTesting/LinearComplexity/stats.txt",
+    "nist/experiments/AlgorithmTesting/LongestRun/results.txt",
+    "nist/experiments/AlgorithmTesting/LongestRun/stats.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data1.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data10.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data100.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data101.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data102.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data103.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data104.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data105.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data106.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data107.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data108.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data109.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data11.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data110.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data111.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data112.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data113.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data114.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data115.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data116.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data117.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data118.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data119.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data12.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data120.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data121.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data122.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data123.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data124.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data125.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data126.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data127.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data128.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data129.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data13.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data130.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data131.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data132.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data133.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data134.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data135.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data136.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data137.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data138.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data139.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data14.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data140.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data141.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data142.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data143.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data144.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data145.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data146.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data147.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data148.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data15.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data16.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data17.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data18.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data19.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data2.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data20.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data21.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data22.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data23.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data24.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data25.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data26.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data27.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data28.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data29.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data3.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data30.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data31.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data32.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data33.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data34.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data35.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data36.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data37.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data38.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data39.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data4.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data40.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data41.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data42.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data43.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data44.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data45.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data46.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data47.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data48.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data49.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data5.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data50.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data51.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data52.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data53.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data54.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data55.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data56.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data57.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data58.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data59.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data6.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data60.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data61.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data62.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data63.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data64.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data65.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data66.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data67.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data68.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data69.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data7.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data70.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data71.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data72.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data73.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data74.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data75.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data76.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data77.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data78.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data79.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data8.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data80.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data81.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data82.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data83.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data84.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data85.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data86.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data87.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data88.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data89.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data9.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data90.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data91.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data92.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data93.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data94.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data95.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data96.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data97.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data98.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/data99.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/results.txt",
+    "nist/experiments/AlgorithmTesting/NonOverlappingTemplate/stats.txt",
+    "nist/experiments/AlgorithmTesting/OverlappingTemplate/results.txt",
+    "nist/experiments/AlgorithmTesting/OverlappingTemplate/stats.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data1.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data2.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data3.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data4.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data5.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data6.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data7.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/data8.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/results.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursions/stats.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data1.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data10.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data11.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data12.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data13.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data14.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data15.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data16.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data17.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data18.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data2.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data3.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data4.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data5.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data6.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data7.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data8.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/data9.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/results.txt",
+    "nist/experiments/AlgorithmTesting/RandomExcursionsVariant/stats.txt",
+    "nist/experiments/AlgorithmTesting/Rank/results.txt",
+    "nist/experiments/AlgorithmTesting/Rank/stats.txt",
+    "nist/experiments/AlgorithmTesting/Runs/results.txt",
+    "nist/experiments/AlgorithmTesting/Runs/stats.txt",
+    "nist/experiments/AlgorithmTesting/Serial/data1.txt",
+    "nist/experiments/AlgorithmTesting/Serial/data2.txt",
+    "nist/experiments/AlgorithmTesting/Serial/results.txt",
+    "nist/experiments/AlgorithmTesting/Serial/stats.txt",
+    "nist/experiments/AlgorithmTesting/Universal/results.txt",
+    "nist/experiments/AlgorithmTesting/Universal/stats.txt",
+    "nist/experiments/AlgorithmTesting/finalAnalysisReport.txt",
+    "nist/experiments/AlgorithmTesting/freq.txt",
+    "nist/input.bin",
+    "nist/stderr.txt",
+    "nist/stdin.txt",
+    "nist/stdout.txt",
+    "nist/summary.json",
+    "nist/templates/template9",
+    "noise/10percent_encrypted.png",
+    "noise/10percent_masks.npz",
+    "noise/10percent_recovered.png",
+    "noise/1percent_encrypted.png",
+    "noise/1percent_masks.npz",
+    "noise/1percent_recovered.png",
+    "noise/25percent_encrypted.png",
+    "noise/25percent_masks.npz",
+    "noise/25percent_recovered.png",
+    "noise/5percent_encrypted.png",
+    "noise/5percent_masks.npz",
+    "noise/5percent_recovered.png",
+    "provenance/legacy_sources.json",
+    "provenance/legacy_sources/src/petri_cipher/__init__.py",
+    "provenance/legacy_sources/src/petri_cipher/__main__.py",
+    "provenance/legacy_sources/src/petri_cipher/cli.py",
+    "provenance/legacy_sources/src/petri_cipher/core.py",
+    "provenance/legacy_sources/src/petri_cipher/experiments.py",
+    "provenance/legacy_sources/src/petri_cipher/figures.py",
+    "provenance/legacy_sources/src/petri_cipher/metrics.py",
+    "provenance/legacy_sources/src/petri_cipher/nist.py",
+    "source_manifest.json",
+    "summary.json",
+    "wrong_key.npz"
+  ],
+  "verified_scope": [
+    "image_experiments",
+    "nist",
+    "cropping_reconstruction"
+  ],
+  "generation_provenance": "legacy_partial; recorded main source hashes archived, missing historical stages not recreated",
+  "metric_tolerance": {
+    "relative": 1e-11,
+    "absolute": 1e-10
+  },
+  "method": "Artifact checks, independent XOR identities, 64-byte generator prefix per image; no timing rerun",
+  "check_count": 651,
+  "error_count": 0,
+  "errors": [],
+  "checks": [
+    {
+      "name": "main_status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exactly_five_main_images",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "config_sha256",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_manifest_sha256",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "saved_configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "resolved_cipher_configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_archive_kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/__init__.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/__init__.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/__main__.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/__main__.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/cli.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/cli.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/core.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/core.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/experiments.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/experiments.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/figures.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/figures.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/metrics.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/metrics.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy_source_record:src/petri_cipher/nist.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_sha256:src/petri_cipher/nist.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_file_sha256:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_pixel_sha256:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dimensions:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_mode:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_lock:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required_main_sources",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "key_fingerprint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nonce:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_nonce:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_sha256:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "encrypted_png:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recovered_pixels:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "plaintext_sha256:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_dimensions:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:clock:entropy",
+      "passed": true,
+      "detail": "Recomputed value: 7.996979887297372"
+    },
+    {
+      "name": "metric:clock:correlation:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.00042684899607233737"
+    },
+    {
+      "name": "metric:clock:correlation:vertical",
+      "passed": true,
+      "detail": "Recomputed value: -0.0014478218160228424"
+    },
+    {
+      "name": "metric:clock:correlation:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0006450836462244325"
+    },
+    {
+      "name": "metric:clock:correlation_original:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.9564902737786873"
+    },
+    {
+      "name": "metric:clock:correlation_original:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.9740774626575083"
+    },
+    {
+      "name": "metric:clock:correlation_original:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.9389333558604938"
+    },
+    {
+      "name": "metric:clock:mse_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 12200.498916625977"
+    },
+    {
+      "name": "metric:clock:mae_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 90.29820251464844"
+    },
+    {
+      "name": "metric:clock:psnr_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 7.267027701679789"
+    },
+    {
+      "name": "metric:clock:ssim_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.009481705676786498"
+    },
+    {
+      "name": "metric:clock:ssim_global_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.00536513310309937"
+    },
+    {
+      "name": "metric:clock:mse_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.0"
+    },
+    {
+      "name": "metric:clock:ssim_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:clock:ssim_global_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:clock:gvd",
+      "passed": true,
+      "detail": "Recomputed value: 0.9590517793346045"
+    },
+    {
+      "name": "metric:original_vs_cipher:clock:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.615478515625"
+    },
+    {
+      "name": "metric:original_vs_cipher:clock:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 35.41105980966605"
+    },
+    {
+      "name": "exact_recovery_metrics:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keystream_sha256:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "regenerated_stream_prefix:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_repeats:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_values:clock:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:clock:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:clock:encryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 4.298985000001267"
+    },
+    {
+      "name": "metric:timing:clock:encryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 4.4315025999967474"
+    },
+    {
+      "name": "metric:timing:clock:encryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.0668284728658548"
+    },
+    {
+      "name": "timing_values:clock:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:clock:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:clock:decryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 4.239908200019272"
+    },
+    {
+      "name": "metric:timing:clock:decryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 4.393549600004917"
+    },
+    {
+      "name": "metric:timing:clock:decryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.07929027833558398"
+    },
+    {
+      "name": "metric:fresh_differential:clock:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.658203125"
+    },
+    {
+      "name": "metric:fresh_differential:clock:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 33.53233187806373"
+    },
+    {
+      "name": "nonce:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_nonce:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_sha256:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "encrypted_png:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recovered_pixels:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "plaintext_sha256:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_dimensions:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:france:entropy",
+      "passed": true,
+      "detail": "Recomputed value: 7.999541999232923"
+    },
+    {
+      "name": "metric:france:correlation:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.0005754343326726596"
+    },
+    {
+      "name": "metric:france:correlation:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.0024560714571556486"
+    },
+    {
+      "name": "metric:france:correlation:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0041991241492277745"
+    },
+    {
+      "name": "metric:france:correlation_original:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.8916677788262126"
+    },
+    {
+      "name": "metric:france:correlation_original:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.8878687869688757"
+    },
+    {
+      "name": "metric:france:correlation_original:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.8229255943792891"
+    },
+    {
+      "name": "metric:france:mse_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 12471.612072172618"
+    },
+    {
+      "name": "metric:france:mae_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 91.41654965917819"
+    },
+    {
+      "name": "metric:france:psnr_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 7.171577671488775"
+    },
+    {
+      "name": "metric:france:ssim_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.006560759769937494"
+    },
+    {
+      "name": "metric:france:ssim_global_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.002849813116423523"
+    },
+    {
+      "name": "metric:france:mse_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.0"
+    },
+    {
+      "name": "metric:france:ssim_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:france:ssim_global_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:france:gvd",
+      "passed": true,
+      "detail": "Recomputed value: 0.7843200466033868"
+    },
+    {
+      "name": "metric:original_vs_cipher:france:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.61087509600614"
+    },
+    {
+      "name": "metric:original_vs_cipher:france:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 35.84962731732478"
+    },
+    {
+      "name": "exact_recovery_metrics:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keystream_sha256:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "regenerated_stream_prefix:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_repeats:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_values:france:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:france:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:france:encryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 21.4220186000166"
+    },
+    {
+      "name": "metric:timing:france:encryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 22.772089799982496"
+    },
+    {
+      "name": "metric:timing:france:encryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.682593666929376"
+    },
+    {
+      "name": "timing_values:france:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:france:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:france:decryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 21.550093900004867"
+    },
+    {
+      "name": "metric:timing:france:decryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 32.70209979999345"
+    },
+    {
+      "name": "metric:timing:france:decryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 6.240452190959418"
+    },
+    {
+      "name": "metric:fresh_differential:france:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.61147513440861"
+    },
+    {
+      "name": "metric:fresh_differential:france:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 33.478853234842326"
+    },
+    {
+      "name": "nonce:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_nonce:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_sha256:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "encrypted_png:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recovered_pixels:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "plaintext_sha256:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_dimensions:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:male:entropy",
+      "passed": true,
+      "detail": "Recomputed value: 7.999822640785793"
+    },
+    {
+      "name": "metric:male:correlation:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 7.939202724255041e-05"
+    },
+    {
+      "name": "metric:male:correlation:vertical",
+      "passed": true,
+      "detail": "Recomputed value: -0.0001243074608586997"
+    },
+    {
+      "name": "metric:male:correlation:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0003989990637725754"
+    },
+    {
+      "name": "metric:male:correlation_original:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.9774482313626369"
+    },
+    {
+      "name": "metric:male:correlation_original:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.9812676868488239"
+    },
+    {
+      "name": "metric:male:correlation_original:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.967146373257521"
+    },
+    {
+      "name": "metric:male:mse_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 10311.511486053467"
+    },
+    {
+      "name": "metric:male:mae_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 82.95229721069336"
+    },
+    {
+      "name": "metric:male:psnr_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 7.997580309927741"
+    },
+    {
+      "name": "metric:male:ssim_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.007527460523895172"
+    },
+    {
+      "name": "metric:male:ssim_global_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.005588291398995753"
+    },
+    {
+      "name": "metric:male:mse_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.0"
+    },
+    {
+      "name": "metric:male:ssim_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:male:ssim_global_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:male:gvd",
+      "passed": true,
+      "detail": "Recomputed value: 0.9749190390257605"
+    },
+    {
+      "name": "metric:original_vs_cipher:male:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.6058464050293"
+    },
+    {
+      "name": "metric:original_vs_cipher:male:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 32.530312631644456"
+    },
+    {
+      "name": "exact_recovery_metrics:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keystream_sha256:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "regenerated_stream_prefix:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_repeats:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_values:male:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:male:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:male:encryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 50.807388899993384"
+    },
+    {
+      "name": "metric:timing:male:encryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 51.69110329999239"
+    },
+    {
+      "name": "metric:timing:male:encryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.4666768618970198"
+    },
+    {
+      "name": "timing_values:male:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:male:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:male:decryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 50.91033069998957"
+    },
+    {
+      "name": "metric:timing:male:decryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 51.402409400005126"
+    },
+    {
+      "name": "metric:timing:male:decryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.24910973063109051"
+    },
+    {
+      "name": "metric:fresh_differential:male:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.61633682250977"
+    },
+    {
+      "name": "metric:fresh_differential:male:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 33.49505517996994"
+    },
+    {
+      "name": "nonce:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_nonce:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_sha256:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "encrypted_png:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recovered_pixels:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "plaintext_sha256:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_dimensions:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:mountain:entropy",
+      "passed": true,
+      "detail": "Recomputed value: 7.999339411195045"
+    },
+    {
+      "name": "metric:mountain:correlation:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0015744863493683222"
+    },
+    {
+      "name": "metric:mountain:correlation:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.0013825114284072959"
+    },
+    {
+      "name": "metric:mountain:correlation:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0015234396345607782"
+    },
+    {
+      "name": "metric:mountain:correlation_original:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.8632470745158554"
+    },
+    {
+      "name": "metric:mountain:correlation_original:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.8580389261957403"
+    },
+    {
+      "name": "metric:mountain:correlation_original:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.8265830316274185"
+    },
+    {
+      "name": "metric:mountain:mse_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 12048.861311848957"
+    },
+    {
+      "name": "metric:mountain:mae_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 89.722861328125"
+    },
+    {
+      "name": "metric:mountain:psnr_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 7.321343553966643"
+    },
+    {
+      "name": "metric:mountain:ssim_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.006430170706729896"
+    },
+    {
+      "name": "metric:mountain:ssim_global_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.005461628768356253"
+    },
+    {
+      "name": "metric:mountain:mse_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.0"
+    },
+    {
+      "name": "metric:mountain:ssim_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:mountain:ssim_global_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:mountain:gvd",
+      "passed": true,
+      "detail": "Recomputed value: 0.7222346608301289"
+    },
+    {
+      "name": "metric:original_vs_cipher:mountain:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.625"
+    },
+    {
+      "name": "metric:original_vs_cipher:mountain:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 35.185435814950985"
+    },
+    {
+      "name": "exact_recovery_metrics:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keystream_sha256:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "regenerated_stream_prefix:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_repeats:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_values:mountain:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:mountain:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:mountain:encryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 20.122536300012143"
+    },
+    {
+      "name": "metric:timing:mountain:encryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 20.525253600004362"
+    },
+    {
+      "name": "metric:timing:mountain:encryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.20572223221720734"
+    },
+    {
+      "name": "timing_values:mountain:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:mountain:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:mountain:decryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 20.058524599997327"
+    },
+    {
+      "name": "metric:timing:mountain:decryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 20.76146029998199"
+    },
+    {
+      "name": "metric:timing:mountain:decryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.35800484788664794"
+    },
+    {
+      "name": "metric:fresh_differential:mountain:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.59733072916667"
+    },
+    {
+      "name": "metric:fresh_differential:mountain:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 33.44950342116013"
+    },
+    {
+      "name": "nonce:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_nonce:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blob_sha256:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "encrypted_png:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recovered_pixels:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "plaintext_sha256:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "summary_dimensions:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:peppers:entropy",
+      "passed": true,
+      "detail": "Recomputed value: 7.999254188849549"
+    },
+    {
+      "name": "metric:peppers:correlation:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: -0.0001797979746909409"
+    },
+    {
+      "name": "metric:peppers:correlation:vertical",
+      "passed": true,
+      "detail": "Recomputed value: -0.002075003055401883"
+    },
+    {
+      "name": "metric:peppers:correlation:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.0035821106446848744"
+    },
+    {
+      "name": "metric:peppers:correlation_original:horizontal",
+      "passed": true,
+      "detail": "Recomputed value: 0.9791739506945228"
+    },
+    {
+      "name": "metric:peppers:correlation_original:vertical",
+      "passed": true,
+      "detail": "Recomputed value: 0.9826385282452701"
+    },
+    {
+      "name": "metric:peppers:correlation_original:diagonal",
+      "passed": true,
+      "detail": "Recomputed value: 0.9679697746251824"
+    },
+    {
+      "name": "metric:peppers:mse_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 9306.208267211914"
+    },
+    {
+      "name": "metric:peppers:mae_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 79.0187759399414"
+    },
+    {
+      "name": "metric:peppers:psnr_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 8.443075933187611"
+    },
+    {
+      "name": "metric:peppers:ssim_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.008275492650585435"
+    },
+    {
+      "name": "metric:peppers:ssim_global_encrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.005145647676920892"
+    },
+    {
+      "name": "metric:peppers:mse_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 0.0"
+    },
+    {
+      "name": "metric:peppers:ssim_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:peppers:ssim_global_decrypted",
+      "passed": true,
+      "detail": "Recomputed value: 1.0"
+    },
+    {
+      "name": "metric:peppers:gvd",
+      "passed": true,
+      "detail": "Recomputed value: 0.9787894117756721"
+    },
+    {
+      "name": "metric:original_vs_cipher:peppers:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.60708618164062"
+    },
+    {
+      "name": "metric:original_vs_cipher:peppers:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 30.98775527056526"
+    },
+    {
+      "name": "exact_recovery_metrics:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "keystream_sha256:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "regenerated_stream_prefix:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_repeats:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_values:peppers:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:peppers:encryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:peppers:encryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 17.093571700010216"
+    },
+    {
+      "name": "metric:timing:peppers:encryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 17.381132300011814"
+    },
+    {
+      "name": "metric:timing:peppers:encryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.15001492441980468"
+    },
+    {
+      "name": "timing_values:peppers:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timing_mean:peppers:decryption",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:timing:peppers:decryption_min_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 17.300640700006625"
+    },
+    {
+      "name": "metric:timing:peppers:decryption_max_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 17.79883559999871"
+    },
+    {
+      "name": "metric:timing:peppers:decryption_std_seconds",
+      "passed": true,
+      "detail": "Recomputed value: 0.25022333639799493"
+    },
+    {
+      "name": "metric:fresh_differential:peppers:npcr",
+      "passed": true,
+      "detail": "Recomputed value: 99.59945678710938"
+    },
+    {
+      "name": "metric:fresh_differential:peppers:uaci",
+      "passed": true,
+      "detail": "Recomputed value: 33.472919838101255"
+    },
+    {
+      "name": "saved_longest_keystream",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "saved_keystream_metadata",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_cases:clock",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:clock:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:clock:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:clock:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:clock:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:clock:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:clock:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:clock:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:clock:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:clock:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_cases:france",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:france:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:france:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:france:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:france:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:france:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:france:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:france:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:france:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:france:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_cases:male",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:male:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:male:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:male:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:male:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:male:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:male:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:male:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:male:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:male:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_cases:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:mountain:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:mountain:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:mountain:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:mountain:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:mountain:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:mountain:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:mountain:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:mountain:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:mountain:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_cases:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:peppers:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:peppers:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:peppers:first",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:peppers:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:peppers:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:peppers:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_pixels:peppers:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_npcr:peppers:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "differential_uaci:peppers:last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_same_nonce_recurrence:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_key_independent_count:bridge",
+      "passed": true,
+      "detail": "Derived solely from original image pair: 65302 / 65536"
+    },
+    {
+      "name": "cpa_same_nonce_known_plaintext:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_artifacts:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_measurements:bridge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_same_nonce_recurrence:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_key_independent_count:mandrill",
+      "passed": true,
+      "detail": "Derived solely from original image pair: 261094 / 262144"
+    },
+    {
+      "name": "cpa_same_nonce_known_plaintext:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_artifacts:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_measurements:mandrill",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_same_nonce_recurrence:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_key_independent_count:airport",
+      "passed": true,
+      "detail": "Derived solely from original image pair: 1044381 / 1048576"
+    },
+    {
+      "name": "cpa_same_nonce_known_plaintext:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_artifacts:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cpa_fresh_nonce_measurements:airport",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_densities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_masks:1percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_recovered_pixels:1percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_changed_counts:1percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:noise:1percent:mse",
+      "passed": true,
+      "detail": "Recomputed value: 187.30224609375"
+    },
+    {
+      "name": "metric:noise:1percent:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 25.405373754826748"
+    },
+    {
+      "name": "metric:noise:1percent:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.7886018262588912"
+    },
+    {
+      "name": "metric:noise:1percent:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.9720881790614959"
+    },
+    {
+      "name": "noise_masks:5percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_recovered_pixels:5percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_changed_counts:5percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:noise:5percent:mse",
+      "passed": true,
+      "detail": "Recomputed value: 897.0936889648438"
+    },
+    {
+      "name": "metric:noise:5percent:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 18.602425594339703"
+    },
+    {
+      "name": "metric:noise:5percent:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.36724627142840943"
+    },
+    {
+      "name": "metric:noise:5percent:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.8705933643827681"
+    },
+    {
+      "name": "noise_masks:10percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_recovered_pixels:10percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_changed_counts:10percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:noise:10percent:mse",
+      "passed": true,
+      "detail": "Recomputed value: 1774.9506378173828"
+    },
+    {
+      "name": "metric:noise:10percent:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 15.63894081235456"
+    },
+    {
+      "name": "metric:noise:10percent:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.20416196027253405"
+    },
+    {
+      "name": "metric:noise:10percent:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.7539457357469601"
+    },
+    {
+      "name": "noise_masks:25percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_recovered_pixels:25percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "noise_changed_counts:25percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:noise:25percent:mse",
+      "passed": true,
+      "detail": "Recomputed value: 4052.955825805664"
+    },
+    {
+      "name": "metric:noise:25percent:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 12.053084905862201"
+    },
+    {
+      "name": "metric:noise:25percent:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.0829109632961575"
+    },
+    {
+      "name": "metric:noise:25percent:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.48690023329397325"
+    },
+    {
+      "name": "key_sensitivity_cases",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong_key_one_bit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong_key_fingerprint:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong_key_exact_flag:mountain",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:wrong_key:mountain:mse",
+      "passed": true,
+      "detail": "Recomputed value: 12066.956432291667"
+    },
+    {
+      "name": "metric:wrong_key:mountain:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 7.3148261615100765"
+    },
+    {
+      "name": "metric:wrong_key:mountain:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.0061617054380080855"
+    },
+    {
+      "name": "metric:wrong_key:mountain:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.004761134579282389"
+    },
+    {
+      "name": "wrong_key_fingerprint:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong_key_exact_flag:peppers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:wrong_key:peppers:mse",
+      "passed": true,
+      "detail": "Recomputed value: 9299.899806976318"
+    },
+    {
+      "name": "metric:wrong_key:peppers:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 8.446020911862016"
+    },
+    {
+      "name": "metric:wrong_key:peppers:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.009231513875144788"
+    },
+    {
+      "name": "metric:wrong_key:peppers:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.006332685130120008"
+    },
+    {
+      "name": "nist_configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_source_path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_source_hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_tested_input",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_trailing_bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_inventory",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/ApproximateEntropy/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/ApproximateEntropy/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/BlockFrequency/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/BlockFrequency/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/CumulativeSums/data1.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/CumulativeSums/data2.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/CumulativeSums/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/CumulativeSums/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/FFT/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/FFT/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/finalAnalysisReport.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/freq.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Frequency/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Frequency/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/LinearComplexity/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/LinearComplexity/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/LongestRun/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/LongestRun/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data1.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data10.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data100.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data101.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data102.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data103.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data104.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data105.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data106.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data107.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data108.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data109.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data11.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data110.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data111.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data112.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data113.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data114.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data115.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data116.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data117.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data118.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data119.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data12.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data120.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data121.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data122.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data123.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data124.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data125.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data126.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data127.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data128.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data129.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data13.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data130.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data131.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data132.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data133.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data134.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data135.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data136.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data137.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data138.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data139.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data14.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data140.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data141.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data142.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data143.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data144.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data145.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data146.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data147.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data148.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data15.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data16.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data17.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data18.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data19.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data2.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data20.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data21.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data22.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data23.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data24.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data25.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data26.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data27.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data28.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data29.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data3.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data30.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data31.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data32.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data33.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data34.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data35.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data36.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data37.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data38.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data39.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data4.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data40.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data41.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data42.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data43.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data44.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data45.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data46.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data47.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data48.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data49.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data5.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data50.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data51.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data52.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data53.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data54.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data55.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data56.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data57.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data58.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data59.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data6.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data60.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data61.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data62.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data63.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data64.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data65.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data66.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data67.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data68.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data69.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data7.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data70.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data71.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data72.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data73.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data74.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data75.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data76.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data77.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data78.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data79.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data8.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data80.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data81.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data82.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data83.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data84.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data85.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data86.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data87.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data88.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data89.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data9.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data90.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data91.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data92.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data93.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data94.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data95.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data96.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data97.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data98.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/data99.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/NonOverlappingTemplate/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/OverlappingTemplate/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/OverlappingTemplate/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data1.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data2.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data3.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data4.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data5.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data6.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data7.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/data8.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursions/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data1.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data10.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data11.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data12.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data13.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data14.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data15.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data16.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data17.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data18.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data2.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data3.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data4.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data5.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data6.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data7.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data8.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/data9.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/RandomExcursionsVariant/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Rank/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Rank/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Runs/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Runs/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Serial/data1.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Serial/data2.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Serial/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Serial/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Universal/results.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_hash:experiments/AlgorithmTesting/Universal/stats.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_test_families",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:Frequency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:BlockFrequency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:CumulativeSums",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:Runs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:LongestRun",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:Rank",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:FFT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:NonOverlappingTemplate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:OverlappingTemplate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:Universal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:ApproximateEntropy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:RandomExcursions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:RandomExcursionsVariant",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:Serial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_raw_p_values:LinearComplexity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_outcome_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_outcome_totals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "nist_no_second_level_claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_classification",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_configuration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_key",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_base_artifacts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_stream_prefix",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_cases",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_geometry:corner",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_actual_area:corner",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_ciphertext:corner",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_recovered:corner",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_changed_counts:corner",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:cropping:corner:mse",
+      "passed": true,
+      "detail": "Recomputed value: 1418.7411041259766"
+    },
+    {
+      "name": "metric:cropping:corner:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 16.61177209461012"
+    },
+    {
+      "name": "metric:cropping:corner:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.7970968294963205"
+    },
+    {
+      "name": "metric:cropping:corner:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.8346995262739354"
+    },
+    {
+      "name": "cropping_geometry:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_actual_area:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_ciphertext:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_recovered:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_changed_counts:center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:cropping:center:mse",
+      "passed": true,
+      "detail": "Recomputed value: 1960.4783935546875"
+    },
+    {
+      "name": "metric:cropping:center:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 15.207183005676608"
+    },
+    {
+      "name": "metric:cropping:center:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.8286834303071124"
+    },
+    {
+      "name": "metric:cropping:center:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.7467927911566692"
+    },
+    {
+      "name": "cropping_geometry:random",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_actual_area:random",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_ciphertext:random",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_recovered:random",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cropping_changed_counts:random",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metric:cropping:random:mse",
+      "passed": true,
+      "detail": "Recomputed value: 3563.7337036132812"
+    },
+    {
+      "name": "metric:cropping:random:psnr",
+      "passed": true,
+      "detail": "Recomputed value: 12.611751165053596"
+    },
+    {
+      "name": "metric:cropping:random:ssim",
+      "passed": true,
+      "detail": "Recomputed value: 0.5689795626680153"
+    },
+    {
+      "name": "metric:cropping:random:ssim_global",
+      "passed": true,
+      "detail": "Recomputed value: 0.5681687961900437"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "plan_sha256": "851b4e425ebd93bc2f7a3e93b0e1201f7f47e22d2e3b13af5ef4bdd6b28202b3",
+  "measurement_count": 103020,
+  "results": [
+    {
+      "image": "clock",
+      "traversal": "C",
+      "positions_exhausted": 7,
+      "best": {
+        "image": "clock",
+        "traversal": "C",
+        "index": 272,
+        "xor_delta": 64,
+        "npcr": 99.5849609375,
+        "uaci": 24.993872549019606,
+        "uaci_error_pp": 10.366127450980393
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "clock",
+      "traversal": "F",
+      "positions_exhausted": 7,
+      "best": {
+        "image": "clock",
+        "traversal": "F",
+        "index": 272,
+        "xor_delta": 120,
+        "npcr": 99.5849609375,
+        "uaci": 25.12283624387255,
+        "uaci_error_pp": 10.237163756127451
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "peppers",
+      "traversal": "C",
+      "positions_exhausted": 26,
+      "best": {
+        "image": "peppers",
+        "traversal": "C",
+        "index": 1010,
+        "xor_delta": 86,
+        "npcr": 99.61471557617188,
+        "uaci": 25.005906048943014,
+        "uaci_error_pp": 5.9940939510569855
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "peppers",
+      "traversal": "F",
+      "positions_exhausted": 26,
+      "best": {
+        "image": "peppers",
+        "traversal": "F",
+        "index": 1010,
+        "xor_delta": 122,
+        "npcr": 99.61471557617188,
+        "uaci": 25.052418428308822,
+        "uaci_error_pp": 5.9475815716911775
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "mountain",
+      "traversal": "C",
+      "positions_exhausted": 31,
+      "best": {
+        "image": "mountain",
+        "traversal": "C",
+        "index": 1183,
+        "xor_delta": 119,
+        "npcr": 99.61490885416667,
+        "uaci": 25.014071435866015,
+        "uaci_error_pp": 10.185928564133988
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "mountain",
+      "traversal": "F",
+      "positions_exhausted": 31,
+      "best": {
+        "image": "mountain",
+        "traversal": "F",
+        "index": 1183,
+        "xor_delta": 70,
+        "npcr": 99.61490885416667,
+        "uaci": 25.00319904003268,
+        "uaci_error_pp": 10.196800959967323
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "france",
+      "traversal": "C",
+      "positions_exhausted": 34,
+      "best": {
+        "image": "france",
+        "traversal": "C",
+        "index": 1350,
+        "xor_delta": 119,
+        "npcr": 99.59497407834101,
+        "uaci": 25.027606472696604,
+        "uaci_error_pp": 10.792393527303396
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "france",
+      "traversal": "F",
+      "positions_exhausted": 34,
+      "best": {
+        "image": "france",
+        "traversal": "F",
+        "index": 1350,
+        "xor_delta": 120,
+        "npcr": 99.59497407834101,
+        "uaci": 25.051975091111714,
+        "uaci_error_pp": 10.768024908888286
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "male",
+      "traversal": "C",
+      "positions_exhausted": 104,
+      "best": {
+        "image": "male",
+        "traversal": "C",
+        "index": 4038,
+        "xor_delta": 78,
+        "npcr": 99.61490631103516,
+        "uaci": 25.00882167442172,
+        "uaci_error_pp": 7.511178325578282
+      },
+      "best_uaci_matches_round2": false
+    },
+    {
+      "image": "male",
+      "traversal": "F",
+      "positions_exhausted": 104,
+      "best": {
+        "image": "male",
+        "traversal": "F",
+        "index": 4038,
+        "xor_delta": 90,
+        "npcr": 99.61490631103516,
+        "uaci": 25.005533554974726,
+        "uaci_error_pp": 7.514466445025278
+      },
+      "best_uaci_matches_round2": false
+    }
+  ],
+  "matching_image_orders": 0,
+  "measurements_sha256": "b3f3a0f8654f0c7b555cadcec9f1ffbed263ae5479cbd91d6d463c5226b6919a"
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "kind": "executed_stage",
+  "stage": "report",
+  "recorded_at_utc": "2026-10-25T18:15:36.792609+00:00",
+  "inputs": [
+    {
+      "base": "project",
+      "path": "references/paper_results.json",
+      "sha256": "88b66d81fff9d9b9fa3e94b6320258996ca57f232d77d31ac63d192d1eb6c1e0",
+      "snapshot": "provenance/sources/88b66d81fff9d9b9fa3e94b6320258996ca57f232d77d31ac63d192d1eb6c1e0/paper_results.json"
+    },
+    {
+      "base": "run",
+      "path": "config.json",
+      "sha256": "e65bc792c26041a9bd4a67427d109b3614fb98cf7148860ec33a9aeaa393e85b"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/summary.json",
+      "sha256": "1f1ab56641c1ae7a28dbe2b4508462b9997c75a4930054e055cf2cf76bd88759"
+    },
+    {
+      "base": "run",
+      "path": "nist/summary.json",
+      "sha256": "40cd1a3a414763e2f999fcafe65b45bc12fc1e8342ceba8ad911d00ece98afe9"
+    },
+    {
+      "base": "run",
+      "path": "source_manifest.json",
+      "sha256": "eee4a07baffa12d7bc235a0ae13842f1b88107bcecc0f329075a1202bd9dec3b"
+    },
+    {
+      "base": "run",
+      "path": "summary.json",
+      "sha256": "ef7966025a96462809c9deae91c4d8022526cbc986a7db266b5a731ac0359c32"
+    },
+    {
+      "base": "run",
+      "path": "verification.json",
+      "sha256": "bf32860c3e35b9e98fe7cb58d3a248e3899cea7a7dbf500efa96b43c09a1f43c"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/artifacts.py",
+      "sha256": "f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf",
+      "snapshot": "provenance/sources/f36b49b0c7ec0d06da79e99e87438de5515fe95d1b25f385c15838eaf65ca5bf/artifacts.py"
+    },
+    {
+      "base": "project",
+      "path": "src/petri_cipher/report.py",
+      "sha256": "93575498eb26d4302df49db333c0f1cded7539fff09f9e7709d8ac7ebae568af",
+      "snapshot": "provenance/sources/93575498eb26d4302df49db333c0f1cded7539fff09f9e7709d8ac7ebae568af/report.py"
+    }
+  ],
+  "outputs": [
+    {
+      "base": "run",
+      "path": "comparison.csv",
+      "sha256": "6ee788f7b75abe8fd48bf3b1c6df19729e86d2a16eb054dac77cd1f023da6b1f"
+    },
+    {
+      "base": "run",
+      "path": "cropping_reconstruction/report.md",
+      "sha256": "aaac324c5f6a3b6b6a8140e0cd0fbc9b0644bd5a2f8afc37f15c6c5dcbcb0943"
+    },
+    {
+      "base": "run",
+      "path": "report.md",
+      "sha256": "6d322efd07ffb5fca6921a2f97acbdbfadd8262a36435526b08d7dabe4726a83"
+    }
+  ]
+}

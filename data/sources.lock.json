@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-25T17:49:31.392780+00:00",
+  "provenance": {
+    "kind": "baseline-derived lock created after baseline verification",
+    "source_manifest": "data/manifest.json",
+    "source_manifest_sha256": "eee4a07baffa12d7bc235a0ae13842f1b88107bcecc0f329075a1202bd9dec3b",
+    "baseline_manifest_created_at_utc": "2026-10-25T16:37:24.777415+00:00",
+    "note": "Created now from the verified collected baseline. This is not a historical acquisition-time lock or an author-supplied checksum list."
+  },
+  "policy": "Pinned official-source candidates. Never refresh hashes automatically; revised sources require an explicitly reviewed new lock.",
+  "images": [
+    {
+      "name": "clock",
+      "repository": "USC-SIPI",
+      "source_id": "5.1.12",
+      "source_url": "https://sipi.usc.edu/database/download.php?img=5.1.12&vol=misc",
+      "width": 256,
+      "height": 256,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "ec07e39dd5a342e91d56852a971d45bd3ec31ccca778ade7ebcfe47a2fc215ac",
+      "decoded_pixel_sha256": "387ee5db9823967215c379decb3b0b8255696921b47a29508bdcc4864b4bcba3",
+      "paper_dimensions_as_printed": [
+        256,
+        256
+      ],
+      "paper_experiments": "main, CPA",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "peppers",
+      "repository": "Waterloo",
+      "source_id": "peppers2.tif",
+      "source_url": "https://links.uwaterloo.ca/Repository/TIF/peppers2.tif",
+      "width": 512,
+      "height": 512,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "a6bb4aab5b8475133fa63ffcb1a777aab5fbbc55212ff9d517ffd3b6caa9af30",
+      "decoded_pixel_sha256": "f0007ce0b4d7c6c13d45acb47108d6115bc5f6d2421f0fa4747a9b3017df91bf",
+      "paper_dimensions_as_printed": [
+        512,
+        512
+      ],
+      "paper_experiments": "main, CPA, noise",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "mountain",
+      "repository": "Waterloo",
+      "source_id": "mountain.tif",
+      "source_url": "https://links.uwaterloo.ca/Repository/TIF/mountain.tif",
+      "width": 640,
+      "height": 480,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "c2507b7cd1a8adb671a3e56329564a9fff3972e27e36db2f06b720c1037fd369",
+      "decoded_pixel_sha256": "780d9bf02c0fbba9d28bff0a8b03b578df773e16a5e0e3c96876959a5b472162",
+      "paper_dimensions_as_printed": [
+        640,
+        480
+      ],
+      "paper_experiments": "main",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "france",
+      "repository": "Waterloo",
+      "source_id": "france.tif",
+      "source_url": "https://links.uwaterloo.ca/Repository/TIF/france.tif",
+      "width": 672,
+      "height": 496,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "d5df8502044d097eec65f1a40c6ed795d0db7cb17bc16d64f16749e426a8cf70",
+      "decoded_pixel_sha256": "dcefdbad53004a38817d42dbb0e3f47901c8c894a4a864c15715678f3dccd0cd",
+      "paper_dimensions_as_printed": [
+        672,
+        496
+      ],
+      "paper_experiments": "main",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "male",
+      "repository": "USC-SIPI",
+      "source_id": "5.3.01",
+      "source_url": "https://sipi.usc.edu/database/download.php?img=5.3.01&vol=misc",
+      "width": 1024,
+      "height": 1024,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "20654c370b0197d5c874a686e07c47642abc953790c5d0da23dacfd301f4a18d",
+      "decoded_pixel_sha256": "c38a69664336adc86e4cca2c245394409e26abef4e0b5d7ff490975f381714e1",
+      "paper_dimensions_as_printed": [
+        1024,
+        1024
+      ],
+      "paper_experiments": "main, CPA",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "bridge",
+      "repository": "Waterloo",
+      "source_id": "bridge.tif",
+      "source_url": "https://links.uwaterloo.ca/Repository/TIF/bridge.tif",
+      "width": 256,
+      "height": 256,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "e41694ec5fd498687fb625ae15edbc077ecd47c359f42569e89d41f6375b9ff2",
+      "decoded_pixel_sha256": "406c85dc0a70bf9d50ea0b8636cbcc918d83aa55040e2f4248215e2ad746a6ee",
+      "paper_dimensions_as_printed": [
+        256,
+        256
+      ],
+      "paper_experiments": "CPA",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "mandrill",
+      "repository": "Waterloo",
+      "source_id": "mandrill.tif",
+      "source_url": "https://links.uwaterloo.ca/Repository/TIF/mandrill.tif",
+      "width": 512,
+      "height": 512,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "4fc937a08087b77b21736dfb594224a655a93cf536c0cdf181b16d9cd32900da",
+      "decoded_pixel_sha256": "b5657adbd6db0b2dc12ddd25d27ec5f69909e814f84078533dcb95ba7d022166",
+      "paper_dimensions_as_printed": [
+        512,
+        512
+      ],
+      "paper_experiments": "CPA",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    },
+    {
+      "name": "airport",
+      "repository": "USC-SIPI",
+      "source_id": "5.3.02",
+      "source_url": "https://sipi.usc.edu/database/download.php?img=5.3.02&vol=misc",
+      "width": 1024,
+      "height": 1024,
+      "mode": "L",
+      "bits_per_sample": [
+        8
+      ],
+      "file_sha256": "0fb2a6580c10b58276f403ff03d1736891960cfe2ca021bb1df1f4f7b90ec1b5",
+      "decoded_pixel_sha256": "f57a368aa920e27e25179b9f81bc5a0b7701e21d14a30cf7b4f52a2f9b042f2a",
+      "paper_dimensions_as_printed": [
+        1024,
+        1024
+      ],
+      "paper_experiments": "CPA",
+      "mapping_status": "matching_official_candidate_not_author_confirmed"
+    }
+  ]
+}

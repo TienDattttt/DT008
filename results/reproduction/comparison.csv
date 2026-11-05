@@ -1,0 +1,112 @@
+﻿image,metric,paper,measured,measured_minus_paper,comparison_limit
+clock,entropy,7.9973,7.996979887297372,-0.00032011270262799485,Declared profile; keys differ
+clock,mse_encrypted,12127.9311,12200.498916625977,72.56781662597677,Declared profile; keys differ
+clock,mae_encrypted,90.1673,90.29820251464844,0.13090251464844016,Declared profile; keys differ
+clock,psnr_encrypted,7.2929,7.267027701679789,-0.025872298320211762,Declared profile; keys differ
+clock,mse_decrypted,0,0.0,0.0,Declared profile; keys differ
+clock,ssim_decrypted,1,1.0,0.0,Declared profile; keys differ
+clock,ssim_global_encrypted,0.0038,0.00536513310309937,0.0015651331030993704,"Literal Eq.12, population whole-image moments"
+clock,ssim_local_encrypted,0.0038,0.009481705676786498,0.005681705676786499,7x7 local diagnostic; author SSIM settings unavailable
+clock,correlation_horizontal,0.00381,0.00042684899607233737,-0.0033831510039276625,All adjacent pairs; author sampling configuration unavailable
+clock,correlation_vertical,-0.00107,-0.0014478218160228424,-0.00037782181602284237,All adjacent pairs; author sampling configuration unavailable
+clock,correlation_diagonal,0.00071,-0.0006450836462244325,-0.0013550836462244325,All adjacent pairs; author sampling configuration unavailable
+clock,correlation_original_horizontal,0.95649,0.9564902737786873,2.7377868738742706e-07,All adjacent pairs; author sampling configuration unavailable
+clock,correlation_original_vertical,0.97408,0.9740774626575083,-2.537342491670813e-06,All adjacent pairs; author sampling configuration unavailable
+clock,correlation_original_diagonal,0.93893,0.9389333558604938,3.355860493714502e-06,All adjacent pairs; author sampling configuration unavailable
+clock,encryption_seconds,4.1009,4.360216666672689,0.2593166666726887,Different hardware/runtime
+clock,decryption_seconds,3.9323,4.328065100009553,0.395765100009553,Different hardware/runtime
+clock,npcr_same_nonce_center,99.58,50.0,-49.58,Conditions differ or unknown; original/cipher is not differential security
+clock,uaci_same_nonce_center,35.36,0.19607843137254902,-35.16392156862745,Conditions differ or unknown; original/cipher is not differential security
+clock,npcr_fresh_nonce_center,99.58,99.658203125,0.0782031250000017,Conditions differ or unknown; original/cipher is not differential security
+clock,uaci_fresh_nonce_center,35.36,33.53233187806373,-1.82766812193627,Conditions differ or unknown; original/cipher is not differential security
+clock,npcr_original_vs_cipher_diagnostic,99.58,99.615478515625,0.035478515625001705,Conditions differ or unknown; original/cipher is not differential security
+clock,uaci_original_vs_cipher_diagnostic,35.36,35.41105980966605,0.05105980966605017,Conditions differ or unknown; original/cipher is not differential security
+peppers,entropy,7.9994,7.999254188849549,-0.00014581115045064763,Declared profile; keys differ
+peppers,mse_encrypted,9313.5647,9306.208267211914,-7.3564327880867495,Declared profile; keys differ
+peppers,mae_encrypted,79.0616,79.0187759399414,-0.042824060058592295,Declared profile; keys differ
+peppers,psnr_encrypted,8.4396,8.443075933187611,0.003475933187610636,Declared profile; keys differ
+peppers,mse_decrypted,0,0.0,0.0,Declared profile; keys differ
+peppers,ssim_decrypted,1,1.0,0.0,Declared profile; keys differ
+peppers,gvd,0.97875,0.9787894117756721,3.9411775672126836e-05,Declared profile; keys differ
+peppers,ssim_global_encrypted,0.007,0.005145647676920892,-0.0018543523230791078,"Literal Eq.12, population whole-image moments"
+peppers,ssim_local_encrypted,0.007,0.008275492650585435,0.001275492650585435,7x7 local diagnostic; author SSIM settings unavailable
+peppers,correlation_horizontal,0.00363,-0.0001797979746909409,-0.003809797974690941,All adjacent pairs; author sampling configuration unavailable
+peppers,correlation_vertical,0.00342,-0.002075003055401883,-0.005495003055401883,All adjacent pairs; author sampling configuration unavailable
+peppers,correlation_diagonal,-0.00273,0.0035821106446848744,0.006312110644684874,All adjacent pairs; author sampling configuration unavailable
+peppers,correlation_original_horizontal,0.97917,0.9791739506945228,3.9506945228584556e-06,All adjacent pairs; author sampling configuration unavailable
+peppers,correlation_original_vertical,0.98264,0.9826385282452701,-1.471754729864827e-06,All adjacent pairs; author sampling configuration unavailable
+peppers,correlation_original_diagonal,0.96797,0.9679697746251824,-2.2537481758622135e-07,All adjacent pairs; author sampling configuration unavailable
+peppers,encryption_seconds,16.5407,17.212642333344167,0.6719423333441661,Different hardware/runtime
+peppers,decryption_seconds,15.3325,17.536048999997245,2.2035489999972455,Different hardware/runtime
+peppers,npcr_same_nonce_center,99.61,50.0,-49.61,Conditions differ or unknown; original/cipher is not differential security
+peppers,uaci_same_nonce_center,31.0,0.19607843137254902,-30.80392156862745,Conditions differ or unknown; original/cipher is not differential security
+peppers,npcr_fresh_nonce_center,99.61,99.59945678710938,-0.010543212890624432,Conditions differ or unknown; original/cipher is not differential security
+peppers,uaci_fresh_nonce_center,31.0,33.472919838101255,2.472919838101255,Conditions differ or unknown; original/cipher is not differential security
+peppers,npcr_original_vs_cipher_diagnostic,99.61,99.60708618164062,-0.0029138183593744316,Conditions differ or unknown; original/cipher is not differential security
+peppers,uaci_original_vs_cipher_diagnostic,31.0,30.98775527056526,-0.012244729434740975,Conditions differ or unknown; original/cipher is not differential security
+mountain,entropy,7.9994,7.999339411195045,-6.0588804954520015e-05,Declared profile; keys differ
+mountain,mse_encrypted,12061.94,12048.861311848957,-13.078688151043025,Declared profile; keys differ
+mountain,mae_encrypted,89.7557,89.722861328125,-0.032838671874998226,Declared profile; keys differ
+mountain,psnr_encrypted,7.3166,7.321343553966643,0.004743553966642722,Declared profile; keys differ
+mountain,mse_decrypted,0,0.0,0.0,Declared profile; keys differ
+mountain,ssim_decrypted,1,1.0,0.0,Declared profile; keys differ
+mountain,ssim_global_encrypted,0.007,0.005461628768356253,-0.001538371231643747,"Literal Eq.12, population whole-image moments"
+mountain,ssim_local_encrypted,0.007,0.006430170706729896,-0.0005698292932701044,7x7 local diagnostic; author SSIM settings unavailable
+mountain,correlation_horizontal,-0.00213,-0.0015744863493683222,0.0005555136506316778,All adjacent pairs; author sampling configuration unavailable
+mountain,correlation_vertical,-0.00025,0.0013825114284072959,0.0016325114284072959,All adjacent pairs; author sampling configuration unavailable
+mountain,correlation_diagonal,-0.00127,-0.0015234396345607782,-0.0002534396345607781,All adjacent pairs; author sampling configuration unavailable
+mountain,correlation_original_horizontal,0.86325,0.8632470745158554,-2.9254841446002544e-06,All adjacent pairs; author sampling configuration unavailable
+mountain,correlation_original_vertical,0.85804,0.8580389261957403,-1.0738042597324693e-06,All adjacent pairs; author sampling configuration unavailable
+mountain,correlation_original_diagonal,0.82658,0.8265830316274185,3.031627418548233e-06,All adjacent pairs; author sampling configuration unavailable
+mountain,encryption_seconds,19.1429,20.299561633340392,1.1566616333403914,Different hardware/runtime
+mountain,decryption_seconds,18.5561,20.370673999985836,1.8145739999858357,Different hardware/runtime
+mountain,npcr_same_nonce_center,99.61,50.0,-49.61,Conditions differ or unknown; original/cipher is not differential security
+mountain,uaci_same_nonce_center,35.2,0.19607843137254902,-35.003921568627455,Conditions differ or unknown; original/cipher is not differential security
+mountain,npcr_fresh_nonce_center,99.61,99.59733072916667,-0.012669270833328028,Conditions differ or unknown; original/cipher is not differential security
+mountain,uaci_fresh_nonce_center,35.2,33.44950342116013,-1.750496578839872,Conditions differ or unknown; original/cipher is not differential security
+mountain,npcr_original_vs_cipher_diagnostic,99.61,99.625,0.015000000000000568,Conditions differ or unknown; original/cipher is not differential security
+mountain,uaci_original_vs_cipher_diagnostic,35.2,35.185435814950985,-0.014564185049017908,Conditions differ or unknown; original/cipher is not differential security
+france,entropy,7.9995,7.999541999232923,4.1999232922584895e-05,Declared profile; keys differ
+france,mse_encrypted,12466.1381,12471.612072172618,5.473972172618232,Declared profile; keys differ
+france,mae_encrypted,91.3338,91.41654965917819,0.08274965917819088,Declared profile; keys differ
+france,psnr_encrypted,7.1735,7.171577671488775,-0.001922328511224869,Declared profile; keys differ
+france,mse_decrypted,0,0.0,0.0,Declared profile; keys differ
+france,ssim_decrypted,1,1.0,0.0,Declared profile; keys differ
+france,ssim_global_encrypted,0.0063,0.002849813116423523,-0.0034501868835764772,"Literal Eq.12, population whole-image moments"
+france,ssim_local_encrypted,0.0063,0.006560759769937494,0.00026075976993749413,7x7 local diagnostic; author SSIM settings unavailable
+france,correlation_horizontal,-0.0003,0.0005754343326726596,0.0008754343326726596,All adjacent pairs; author sampling configuration unavailable
+france,correlation_vertical,-0.00033,0.0024560714571556486,0.0027860714571556486,All adjacent pairs; author sampling configuration unavailable
+france,correlation_diagonal,-0.00139,-0.0041991241492277745,-0.0028091241492277748,All adjacent pairs; author sampling configuration unavailable
+france,correlation_original_horizontal,0.89167,0.8916677788262126,-2.221173787342323e-06,All adjacent pairs; author sampling configuration unavailable
+france,correlation_original_vertical,0.88787,0.8878687869688757,-1.2130311243252478e-06,All adjacent pairs; author sampling configuration unavailable
+france,correlation_original_diagonal,0.82292,0.8229255943792891,5.594379289153295e-06,All adjacent pairs; author sampling configuration unavailable
+france,encryption_seconds,19.5121,22.03857043334089,2.52647043334089,Different hardware/runtime
+france,decryption_seconds,19.5239,25.50833763333503,5.98443763333503,Different hardware/runtime
+france,npcr_same_nonce_center,99.59,50.0,-49.59,Conditions differ or unknown; original/cipher is not differential security
+france,uaci_same_nonce_center,35.82,0.19607843137254902,-35.62392156862745,Conditions differ or unknown; original/cipher is not differential security
+france,npcr_fresh_nonce_center,99.59,99.61147513440861,0.021475134408603935,Conditions differ or unknown; original/cipher is not differential security
+france,uaci_fresh_nonce_center,35.82,33.478853234842326,-2.3411467651576743,Conditions differ or unknown; original/cipher is not differential security
+france,npcr_original_vs_cipher_diagnostic,99.59,99.61087509600614,0.020875096006136573,Conditions differ or unknown; original/cipher is not differential security
+france,uaci_original_vs_cipher_diagnostic,35.82,35.84962731732478,0.02962731732478119,Conditions differ or unknown; original/cipher is not differential security
+male,entropy,7.9998,7.999822640785793,2.264078579372608e-05,Declared profile; keys differ
+male,mse_encrypted,10305.7706,10311.511486053467,5.740886053466966,Declared profile; keys differ
+male,mae_encrypted,82.9362,82.95229721069336,0.016097210693359898,Declared profile; keys differ
+male,psnr_encrypted,8.0,7.997580309927741,-0.002419690072258618,Declared profile; keys differ
+male,mse_decrypted,0,0.0,0.0,Declared profile; keys differ
+male,ssim_decrypted,1,1.0,0.0,Declared profile; keys differ
+male,ssim_global_encrypted,0.0075,0.005588291398995753,-0.001911708601004247,"Literal Eq.12, population whole-image moments"
+male,ssim_local_encrypted,0.0075,0.007527460523895172,2.746052389517202e-05,7x7 local diagnostic; author SSIM settings unavailable
+male,correlation_horizontal,0.00122,7.939202724255041e-05,-0.0011406079727574495,All adjacent pairs; author sampling configuration unavailable
+male,correlation_vertical,0.00052,-0.0001243074608586997,-0.0006443074608586996,All adjacent pairs; author sampling configuration unavailable
+male,correlation_diagonal,-0.00059,-0.0003989990637725754,0.00019100093622742461,All adjacent pairs; author sampling configuration unavailable
+male,correlation_original_horizontal,0.97744,0.9774482313626369,8.231362636945683e-06,All adjacent pairs; author sampling configuration unavailable
+male,correlation_original_vertical,0.98127,0.9812676868488239,-2.3131511760476897e-06,All adjacent pairs; author sampling configuration unavailable
+male,correlation_original_diagonal,0.96715,0.967146373257521,-3.6267424790015212e-06,All adjacent pairs; author sampling configuration unavailable
+male,encryption_seconds,68.6464,51.33594386666664,-17.31045613333336,Different hardware/runtime
+male,decryption_seconds,71.8017,51.13385860000077,-20.667841399999226,Different hardware/runtime
+male,npcr_same_nonce_center,99.61,50.0,-49.61,Conditions differ or unknown; original/cipher is not differential security
+male,uaci_same_nonce_center,32.52,0.19607843137254902,-32.323921568627455,Conditions differ or unknown; original/cipher is not differential security
+male,npcr_fresh_nonce_center,99.61,99.61633682250977,0.0063368225097661934,Conditions differ or unknown; original/cipher is not differential security
+male,uaci_fresh_nonce_center,32.52,33.49505517996994,0.9750551799699352,Conditions differ or unknown; original/cipher is not differential security
+male,npcr_original_vs_cipher_diagnostic,99.61,99.6058464050293,-0.0041535949707025566,Conditions differ or unknown; original/cipher is not differential security
+male,uaci_original_vs_cipher_diagnostic,32.52,32.530312631644456,0.010312631644453063,Conditions differ or unknown; original/cipher is not differential security

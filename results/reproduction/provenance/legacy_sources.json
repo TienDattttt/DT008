@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "kind": "legacy_recorded_source_archive",
+  "archived_at_utc": "2026-10-25T17:43:53.582981+00:00",
+  "note": "Archived now from files matching the eight source hashes already recorded by the original run. This does not retroactively establish missing stage provenance.",
+  "sources": [
+    {
+      "project_path": "src/petri_cipher/__init__.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/__init__.py",
+      "sha256": "d8ecb4e0d5b134b80dbc98cdcfa00a33265d078d7d13078e9f3f72b691b42dd8"
+    },
+    {
+      "project_path": "src/petri_cipher/__main__.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279"
+    },
+    {
+      "project_path": "src/petri_cipher/cli.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/cli.py",
+      "sha256": "1d1f1b3f1adac48c6a07407b097389d0df945b3475e87b5c02903d275e6d6f2f"
+    },
+    {
+      "project_path": "src/petri_cipher/core.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/core.py",
+      "sha256": "81c118ad90774dd1e055a627cc52029fee3e0cb5d8b70e56c1ef32c7a6032b2a"
+    },
+    {
+      "project_path": "src/petri_cipher/experiments.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/experiments.py",
+      "sha256": "c3884415b9ca82d97b09fba96b9c5166c16d1007954c3008f280902b66fad1aa"
+    },
+    {
+      "project_path": "src/petri_cipher/figures.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/figures.py",
+      "sha256": "858c708cb5ed1a13b2b14b16e11543d983dc742adc1eab2bbf013e47486f4d2f"
+    },
+    {
+      "project_path": "src/petri_cipher/metrics.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/metrics.py",
+      "sha256": "189094e9f901513aa2f12130244e2b19f8f216ded9402b6a2d4be44e78fed1c2"
+    },
+    {
+      "project_path": "src/petri_cipher/nist.py",
+      "archive_path": "provenance/legacy_sources/src/petri_cipher/nist.py",
+      "sha256": "b92f51e3d593106bc49c59a8188aa492dfbfeb9ed6d4d1120b1f2d37109cdbaf"
+    }
+  ],
+  "previous_outputs": [
+    {
+      "path": "provenance/legacy_outputs/verification.json",
+      "sha256": "bcefdd212b4a08f11aa7bde5e7cd6f7beb5f7380ecbececc22b17a4e39ec0d43"
+    },
+    {
+      "path": "provenance/legacy_outputs/report.md",
+      "sha256": "e44ec050442aa2750405dc032db6d3ae221c7d3a89db8aaed1dbee06c5b2e030"
+    },
+    {
+      "path": "provenance/legacy_outputs/comparison.csv",
+      "sha256": "6ee788f7b75abe8fd48bf3b1c6df19729e86d2a16eb054dac77cd1f023da6b1f"
+    },
+    {
+      "path": "provenance/legacy_outputs/code_checks.txt",
+      "sha256": "52b6ebb82746fe49e2500c0544bb23057e2ba9398fc362fc99455eb327a366fb"
+    },
+    {
+      "path": "provenance/legacy_outputs/cropping_reconstruction/report.md",
+      "sha256": "4d2b26eaea2b4d7e68cef5750bd021e460cfbcdb5592d717d2c703314b67b805"
+    }
+  ]
+}

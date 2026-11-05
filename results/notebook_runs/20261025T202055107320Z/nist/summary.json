@@ -1,0 +1,1638 @@
+{
+  "suite": "Official NIST STS 2.1.2; unmodified C source",
+  "alpha": 0.01,
+  "sequence_bits": 1000000,
+  "sequence_count": 1,
+  "parameters": {
+    "block_frequency_M": 128,
+    "nonoverlapping_template_m": 9,
+    "overlapping_template_m": 9,
+    "approximate_entropy_m": 10,
+    "serial_m": 16,
+    "linear_complexity_M": 500
+  },
+  "bit_order": "most-significant bit first within each byte",
+  "source_input": "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\results\\reproduction\\keystream.bin",
+  "source_input_sha256": "322ad28e23d0da7507afe97a16cfa84135974b11310f4d802c23d268e379aff3",
+  "tested_input_sha256": "8280966c8f87aede02df7204523b98fb7349e6bc4fe64e7861fc223599f4de17",
+  "tested_bytes": 125000,
+  "ignored_trailing_bytes": 923576,
+  "elapsed_seconds": 1.6810319000001073,
+  "official_exit_code": 1,
+  "build_provenance": {
+    "suite": "NIST STS 2.1.2",
+    "official_source_url": "https://csrc.nist.gov/CSRC/media/Projects/Random-Bit-Generation/documents/sts-2_1_2.zip",
+    "archive_sha256": "0238d2f1d26e120e3cc748ed2d4c674cdc636de37fc4027c76cc2a394fff9157",
+    "archive_hash_note": "Pinned from the downloaded official NIST archive; NIST does not provide a checksum on the download page.",
+    "compiler": "Zig 0.13.0, Windows x86_64",
+    "compiler_url": "https://ziglang.org/download/0.13.0/zig-windows-x86_64-0.13.0.zip",
+    "compiler_archive_sha256": "d859994725ef9402381e557c60bb57497215682e355204d754ee3df75ee3c158",
+    "compiler_hash_source": "https://ziglang.org/download/index.json",
+    "command": [
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\.tools\\zig-windows-x86_64-0.13.0\\zig.exe",
+      "cc",
+      "-target",
+      "x86_64-windows-gnu",
+      "-std=gnu99",
+      "-O2",
+      "-fcommon",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\approximateEntropy.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\assess.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\blockFrequency.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\cephes.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\cusum.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\dfft.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\discreteFourierTransform.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\frequency.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\generators.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\genutils.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\linearComplexity.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\longestRunOfOnes.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\matrix.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\nonOverlappingTemplateMatchings.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\overlappingTemplateMatchings.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\randomExcursions.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\randomExcursionsVariant.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\rank.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\runs.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\serial.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\universal.c",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\third_party\\nist_sts\\source\\src\\utilities.c",
+      "-o",
+      "D:\\KiCuoiCung\\AT_BMHTTT\\BaoCao\\.tools\\nist_sts\\assess.exe",
+      "-lm"
+    ],
+    "source_patches": [],
+    "source_hashes": {
+      "data/data.e": "b4b49e2987dacdbd5fe75a8ad767f4139e7be7d8f0ff9ddfb23e6081a5feed2d",
+      "include/cephes.h": "cb7034d0cb25f764614173fafabfb9bc4f4fa265971a09b64f04a79f64590e9e",
+      "include/config.h": "4555f2b3072bada3c0e16d3d8dfe595647febe26976dc43f9aa47965e9c3ccb8",
+      "include/decls.h": "ae2100c46c8a9b5dc90980efd043d9dac7ca41c8787a9a3c7514a7b0da560954",
+      "include/defs.h": "8854413538d73b86d46149392abfff02b2e164523523a0f5f57002a75fa28cb7",
+      "include/externs.h": "e97571ba2be098ed035f49841cc2b35a5014e10fa18ef121e375e4d84b3614d4",
+      "include/generators.h": "2e8cd17aab01873dfdf641e967a267e7b958f7619df612b5b0b721b4b0f5fc79",
+      "include/genutils.h": "45e5af508dad97ee20a310d9d8bf3847e97513b98f876377935b83899518c1e4",
+      "include/matrix.h": "5928d67c86148a0d21b84d3c9bd81e60173a491c104acb40a79cf868221cfd2b",
+      "include/stat_fncs.h": "f40cfeb4d323d16d18b16c0257fd85d608b41800616afeac26ad3637ff6e4ec8",
+      "include/utilities.h": "13be14f121709ff2f83a92c24f6159e19c4271ead4ed88a2086edb6c76786506",
+      "makefile": "c3d3f1f0e24e4102b95304882b004f83d4e3e13094e016047910c6d72f046316",
+      "src/approximateEntropy.c": "5299138b4ffb91f4802094f0da71527c23b8e27c96835c4590921a10abc3ea16",
+      "src/assess.c": "f41cec6ddfc07a1ecba55e560071eb22aace7649bd5ae26e0b06cba5c9444242",
+      "src/blockFrequency.c": "c1ea289ab3e89a955703e6b9eace59defa2486a0ae91741e7c6144072e0b18cd",
+      "src/cephes.c": "ce8aa96f5538961968d62b77b04e3f4b4140002e03a6203e6c19be9a15e3e158",
+      "src/cusum.c": "5c59a6c9b28fd17ace7dce070d608274f0ac9ff698bc95435dad6f28f99f4607",
+      "src/dfft.c": "89057bb4459a2cdb0b28b1aa7f92c2647e3c64479a1a65f8af5dada43b37624a",
+      "src/discreteFourierTransform.c": "79dfa8aa78c7872300455434b9fca15363d07d9b11255d8ce6eb185c95f57d60",
+      "src/frequency.c": "84f983342f6df442c15f15dde3f0931ff20e06f74b965d2aecfb0d3d55f5e81c",
+      "src/generators.c": "a38518e777a24da8a09961452a855ce9663237a1b20ee4bf208c99896a34c285",
+      "src/genutils.c": "d8dbe39e6da29cdf0e1d5488e6a235ec4c7ec9879f1e003da1ab592ca496a6d1",
+      "src/linearComplexity.c": "766eea2e7e91dd06a0c69d78531bd4ecd856d9de20c1ee3b4c8cd5f8bb3f5eb1",
+      "src/longestRunOfOnes.c": "f86fa07eb17d34e82a826477c9179832d850be69c185991cb40fb7aa1a81fd41",
+      "src/matrix.c": "8a26f646cfae0b772798bb621336ddd772d4f536890f38d4c80cdc7db9bab050",
+      "src/nonOverlappingTemplateMatchings.c": "5be4c3e4e30a85218aa9d25391cb51c2c917eb1f370d9db13398c0e67d0f727d",
+      "src/overlappingTemplateMatchings.c": "6194c90840d622cca80509d4ab03a23752dc02dece422b5348fa8155787da2bb",
+      "src/randomExcursions.c": "127112da12e02830b0d6a69f9a1829d8b55bbb1c0e0d497a115d8ea0d377a207",
+      "src/randomExcursionsVariant.c": "c089d86370b51f87e58e24224b83b0dbb14520dec9efe8512b149582d999c92c",
+      "src/rank.c": "94e20f24b816ad774740e7fa4143467a01b809c91f4bb30a7421588216d344ce",
+      "src/runs.c": "17fe4145c287b260f7876bc83c3f61ef06600bc718934c47f8d0e8c6baeedd26",
+      "src/serial.c": "eb2450d5ae5a2e46981d798f679990d0a95bef1c69711c912326cc13af56804a",
+      "src/universal.c": "8c576108f205e7e2c32821d0381bfe99f75e8849bba36ba38b83264fc4f8bed5",
+      "src/utilities.c": "c1b7322713c02af6ef96f3b360f6c83f8dd0e3ad20bdecb0572159fa7fee4cd5",
+      "templates/template9": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca"
+    },
+    "executable_sha256": "647b621de9af277c18012616652aa85872788f279af5e5bbe153bf8c71a90998",
+    "executable": ".tools/nist_sts/assess.exe"
+  },
+  "passed_p_values": 161,
+  "failed_p_values": 1,
+  "not_applicable_p_values": 26,
+  "second_level_claim": null,
+  "interpretation": "First-level p-values only. No uniformity or passing-proportion conclusion is made from this run.",
+  "paper_comparison_limit": "The paper does not disclose its NIST sequence length, sequence count, or test parameters; exact Table 1 p-values are not reproducible from the published description.",
+  "tests": [
+    {
+      "name": "Frequency",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.266138,
+              "raw_sts_value": 0.266138,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BlockFrequency",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.731049,
+              "raw_sts_value": 0.731049,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CumulativeSums",
+      "subtests_per_sequence": 2,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "forward",
+              "p_value": 0.35457,
+              "raw_sts_value": 0.35457,
+              "status": "pass"
+            },
+            {
+              "subtest": "reverse",
+              "p_value": 0.4635,
+              "raw_sts_value": 0.4635,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Runs",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.569516,
+              "raw_sts_value": 0.569516,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LongestRun",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.525453,
+              "raw_sts_value": 0.525453,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rank",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.783122,
+              "raw_sts_value": 0.783122,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FFT",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.919596,
+              "raw_sts_value": 0.919596,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NonOverlappingTemplate",
+      "subtests_per_sequence": 148,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "000000001",
+              "p_value": 0.786364,
+              "raw_sts_value": 0.786364,
+              "status": "pass"
+            },
+            {
+              "subtest": "000000011",
+              "p_value": 0.733235,
+              "raw_sts_value": 0.733235,
+              "status": "pass"
+            },
+            {
+              "subtest": "000000101",
+              "p_value": 0.227012,
+              "raw_sts_value": 0.227012,
+              "status": "pass"
+            },
+            {
+              "subtest": "000000111",
+              "p_value": 0.841822,
+              "raw_sts_value": 0.841822,
+              "status": "pass"
+            },
+            {
+              "subtest": "000001001",
+              "p_value": 0.618465,
+              "raw_sts_value": 0.618465,
+              "status": "pass"
+            },
+            {
+              "subtest": "000001011",
+              "p_value": 0.714191,
+              "raw_sts_value": 0.714191,
+              "status": "pass"
+            },
+            {
+              "subtest": "000001101",
+              "p_value": 0.634933,
+              "raw_sts_value": 0.634933,
+              "status": "pass"
+            },
+            {
+              "subtest": "000001111",
+              "p_value": 0.555307,
+              "raw_sts_value": 0.555307,
+              "status": "pass"
+            },
+            {
+              "subtest": "000010001",
+              "p_value": 0.839231,
+              "raw_sts_value": 0.839231,
+              "status": "pass"
+            },
+            {
+              "subtest": "000010011",
+              "p_value": 0.769415,
+              "raw_sts_value": 0.769415,
+              "status": "pass"
+            },
+            {
+              "subtest": "000010101",
+              "p_value": 0.16812,
+              "raw_sts_value": 0.16812,
+              "status": "pass"
+            },
+            {
+              "subtest": "000010111",
+              "p_value": 0.396115,
+              "raw_sts_value": 0.396115,
+              "status": "pass"
+            },
+            {
+              "subtest": "000011001",
+              "p_value": 0.305982,
+              "raw_sts_value": 0.305982,
+              "status": "pass"
+            },
+            {
+              "subtest": "000011011",
+              "p_value": 0.589692,
+              "raw_sts_value": 0.589692,
+              "status": "pass"
+            },
+            {
+              "subtest": "000011101",
+              "p_value": 0.596392,
+              "raw_sts_value": 0.596392,
+              "status": "pass"
+            },
+            {
+              "subtest": "000011111",
+              "p_value": 0.912705,
+              "raw_sts_value": 0.912705,
+              "status": "pass"
+            },
+            {
+              "subtest": "000100011",
+              "p_value": 0.521113,
+              "raw_sts_value": 0.521113,
+              "status": "pass"
+            },
+            {
+              "subtest": "000100101",
+              "p_value": 0.896042,
+              "raw_sts_value": 0.896042,
+              "status": "pass"
+            },
+            {
+              "subtest": "000100111",
+              "p_value": 0.743587,
+              "raw_sts_value": 0.743587,
+              "status": "pass"
+            },
+            {
+              "subtest": "000101001",
+              "p_value": 0.275502,
+              "raw_sts_value": 0.275502,
+              "status": "pass"
+            },
+            {
+              "subtest": "000101011",
+              "p_value": 0.171402,
+              "raw_sts_value": 0.171402,
+              "status": "pass"
+            },
+            {
+              "subtest": "000101101",
+              "p_value": 0.680805,
+              "raw_sts_value": 0.680805,
+              "status": "pass"
+            },
+            {
+              "subtest": "000101111",
+              "p_value": 0.042421,
+              "raw_sts_value": 0.042421,
+              "status": "pass"
+            },
+            {
+              "subtest": "000110011",
+              "p_value": 0.28152,
+              "raw_sts_value": 0.28152,
+              "status": "pass"
+            },
+            {
+              "subtest": "000110101",
+              "p_value": 0.913547,
+              "raw_sts_value": 0.913547,
+              "status": "pass"
+            },
+            {
+              "subtest": "000110111",
+              "p_value": 0.57016,
+              "raw_sts_value": 0.57016,
+              "status": "pass"
+            },
+            {
+              "subtest": "000111001",
+              "p_value": 0.031573,
+              "raw_sts_value": 0.031573,
+              "status": "pass"
+            },
+            {
+              "subtest": "000111011",
+              "p_value": 0.019991,
+              "raw_sts_value": 0.019991,
+              "status": "pass"
+            },
+            {
+              "subtest": "000111101",
+              "p_value": 0.007628,
+              "raw_sts_value": 0.007628,
+              "status": "fail"
+            },
+            {
+              "subtest": "000111111",
+              "p_value": 0.389474,
+              "raw_sts_value": 0.389474,
+              "status": "pass"
+            },
+            {
+              "subtest": "001000011",
+              "p_value": 0.839331,
+              "raw_sts_value": 0.839331,
+              "status": "pass"
+            },
+            {
+              "subtest": "001000101",
+              "p_value": 0.183447,
+              "raw_sts_value": 0.183447,
+              "status": "pass"
+            },
+            {
+              "subtest": "001000111",
+              "p_value": 0.725133,
+              "raw_sts_value": 0.725133,
+              "status": "pass"
+            },
+            {
+              "subtest": "001001011",
+              "p_value": 0.862063,
+              "raw_sts_value": 0.862063,
+              "status": "pass"
+            },
+            {
+              "subtest": "001001101",
+              "p_value": 0.301543,
+              "raw_sts_value": 0.301543,
+              "status": "pass"
+            },
+            {
+              "subtest": "001001111",
+              "p_value": 0.234089,
+              "raw_sts_value": 0.234089,
+              "status": "pass"
+            },
+            {
+              "subtest": "001010011",
+              "p_value": 0.653915,
+              "raw_sts_value": 0.653915,
+              "status": "pass"
+            },
+            {
+              "subtest": "001010101",
+              "p_value": 0.785706,
+              "raw_sts_value": 0.785706,
+              "status": "pass"
+            },
+            {
+              "subtest": "001010111",
+              "p_value": 0.817862,
+              "raw_sts_value": 0.817862,
+              "status": "pass"
+            },
+            {
+              "subtest": "001011011",
+              "p_value": 0.96367,
+              "raw_sts_value": 0.96367,
+              "status": "pass"
+            },
+            {
+              "subtest": "001011101",
+              "p_value": 0.466677,
+              "raw_sts_value": 0.466677,
+              "status": "pass"
+            },
+            {
+              "subtest": "001011111",
+              "p_value": 0.294328,
+              "raw_sts_value": 0.294328,
+              "status": "pass"
+            },
+            {
+              "subtest": "001100101",
+              "p_value": 0.229929,
+              "raw_sts_value": 0.229929,
+              "status": "pass"
+            },
+            {
+              "subtest": "001100111",
+              "p_value": 0.126846,
+              "raw_sts_value": 0.126846,
+              "status": "pass"
+            },
+            {
+              "subtest": "001101011",
+              "p_value": 0.904224,
+              "raw_sts_value": 0.904224,
+              "status": "pass"
+            },
+            {
+              "subtest": "001101101",
+              "p_value": 0.570509,
+              "raw_sts_value": 0.570509,
+              "status": "pass"
+            },
+            {
+              "subtest": "001101111",
+              "p_value": 0.817444,
+              "raw_sts_value": 0.817444,
+              "status": "pass"
+            },
+            {
+              "subtest": "001110101",
+              "p_value": 0.314662,
+              "raw_sts_value": 0.314662,
+              "status": "pass"
+            },
+            {
+              "subtest": "001110111",
+              "p_value": 0.460352,
+              "raw_sts_value": 0.460352,
+              "status": "pass"
+            },
+            {
+              "subtest": "001111011",
+              "p_value": 0.681514,
+              "raw_sts_value": 0.681514,
+              "status": "pass"
+            },
+            {
+              "subtest": "001111101",
+              "p_value": 0.842517,
+              "raw_sts_value": 0.842517,
+              "status": "pass"
+            },
+            {
+              "subtest": "001111111",
+              "p_value": 0.954938,
+              "raw_sts_value": 0.954938,
+              "status": "pass"
+            },
+            {
+              "subtest": "010000011",
+              "p_value": 0.053866,
+              "raw_sts_value": 0.053866,
+              "status": "pass"
+            },
+            {
+              "subtest": "010000111",
+              "p_value": 0.843607,
+              "raw_sts_value": 0.843607,
+              "status": "pass"
+            },
+            {
+              "subtest": "010001011",
+              "p_value": 0.658778,
+              "raw_sts_value": 0.658778,
+              "status": "pass"
+            },
+            {
+              "subtest": "010001111",
+              "p_value": 0.171559,
+              "raw_sts_value": 0.171559,
+              "status": "pass"
+            },
+            {
+              "subtest": "010010011",
+              "p_value": 0.961575,
+              "raw_sts_value": 0.961575,
+              "status": "pass"
+            },
+            {
+              "subtest": "010010111",
+              "p_value": 0.440495,
+              "raw_sts_value": 0.440495,
+              "status": "pass"
+            },
+            {
+              "subtest": "010011011",
+              "p_value": 0.667669,
+              "raw_sts_value": 0.667669,
+              "status": "pass"
+            },
+            {
+              "subtest": "010011111",
+              "p_value": 0.376876,
+              "raw_sts_value": 0.376876,
+              "status": "pass"
+            },
+            {
+              "subtest": "010100011",
+              "p_value": 0.779537,
+              "raw_sts_value": 0.779537,
+              "status": "pass"
+            },
+            {
+              "subtest": "010100111",
+              "p_value": 0.885645,
+              "raw_sts_value": 0.885645,
+              "status": "pass"
+            },
+            {
+              "subtest": "010101011",
+              "p_value": 0.711504,
+              "raw_sts_value": 0.711504,
+              "status": "pass"
+            },
+            {
+              "subtest": "010101111",
+              "p_value": 0.830143,
+              "raw_sts_value": 0.830143,
+              "status": "pass"
+            },
+            {
+              "subtest": "010110011",
+              "p_value": 0.772096,
+              "raw_sts_value": 0.772096,
+              "status": "pass"
+            },
+            {
+              "subtest": "010110111",
+              "p_value": 0.902208,
+              "raw_sts_value": 0.902208,
+              "status": "pass"
+            },
+            {
+              "subtest": "010111011",
+              "p_value": 0.535201,
+              "raw_sts_value": 0.535201,
+              "status": "pass"
+            },
+            {
+              "subtest": "010111111",
+              "p_value": 0.8338,
+              "raw_sts_value": 0.8338,
+              "status": "pass"
+            },
+            {
+              "subtest": "011000111",
+              "p_value": 0.138549,
+              "raw_sts_value": 0.138549,
+              "status": "pass"
+            },
+            {
+              "subtest": "011001111",
+              "p_value": 0.575174,
+              "raw_sts_value": 0.575174,
+              "status": "pass"
+            },
+            {
+              "subtest": "011010111",
+              "p_value": 0.76189,
+              "raw_sts_value": 0.76189,
+              "status": "pass"
+            },
+            {
+              "subtest": "011011111",
+              "p_value": 0.988076,
+              "raw_sts_value": 0.988076,
+              "status": "pass"
+            },
+            {
+              "subtest": "011101111",
+              "p_value": 0.713023,
+              "raw_sts_value": 0.713023,
+              "status": "pass"
+            },
+            {
+              "subtest": "011111111",
+              "p_value": 0.654626,
+              "raw_sts_value": 0.654626,
+              "status": "pass"
+            },
+            {
+              "subtest": "100000000",
+              "p_value": 0.786364,
+              "raw_sts_value": 0.786364,
+              "status": "pass"
+            },
+            {
+              "subtest": "100010000",
+              "p_value": 0.14891,
+              "raw_sts_value": 0.14891,
+              "status": "pass"
+            },
+            {
+              "subtest": "100100000",
+              "p_value": 0.417661,
+              "raw_sts_value": 0.417661,
+              "status": "pass"
+            },
+            {
+              "subtest": "100101000",
+              "p_value": 0.128934,
+              "raw_sts_value": 0.128934,
+              "status": "pass"
+            },
+            {
+              "subtest": "100110000",
+              "p_value": 0.203024,
+              "raw_sts_value": 0.203024,
+              "status": "pass"
+            },
+            {
+              "subtest": "100111000",
+              "p_value": 0.465602,
+              "raw_sts_value": 0.465602,
+              "status": "pass"
+            },
+            {
+              "subtest": "101000000",
+              "p_value": 0.897786,
+              "raw_sts_value": 0.897786,
+              "status": "pass"
+            },
+            {
+              "subtest": "101000100",
+              "p_value": 0.249894,
+              "raw_sts_value": 0.249894,
+              "status": "pass"
+            },
+            {
+              "subtest": "101001000",
+              "p_value": 0.426631,
+              "raw_sts_value": 0.426631,
+              "status": "pass"
+            },
+            {
+              "subtest": "101001100",
+              "p_value": 0.617518,
+              "raw_sts_value": 0.617518,
+              "status": "pass"
+            },
+            {
+              "subtest": "101010000",
+              "p_value": 0.717224,
+              "raw_sts_value": 0.717224,
+              "status": "pass"
+            },
+            {
+              "subtest": "101010100",
+              "p_value": 0.52848,
+              "raw_sts_value": 0.52848,
+              "status": "pass"
+            },
+            {
+              "subtest": "101011000",
+              "p_value": 0.758842,
+              "raw_sts_value": 0.758842,
+              "status": "pass"
+            },
+            {
+              "subtest": "101011100",
+              "p_value": 0.426836,
+              "raw_sts_value": 0.426836,
+              "status": "pass"
+            },
+            {
+              "subtest": "101100000",
+              "p_value": 0.483935,
+              "raw_sts_value": 0.483935,
+              "status": "pass"
+            },
+            {
+              "subtest": "101100100",
+              "p_value": 0.782738,
+              "raw_sts_value": 0.782738,
+              "status": "pass"
+            },
+            {
+              "subtest": "101101000",
+              "p_value": 0.313063,
+              "raw_sts_value": 0.313063,
+              "status": "pass"
+            },
+            {
+              "subtest": "101101100",
+              "p_value": 0.278036,
+              "raw_sts_value": 0.278036,
+              "status": "pass"
+            },
+            {
+              "subtest": "101110000",
+              "p_value": 0.860268,
+              "raw_sts_value": 0.860268,
+              "status": "pass"
+            },
+            {
+              "subtest": "101110100",
+              "p_value": 0.428787,
+              "raw_sts_value": 0.428787,
+              "status": "pass"
+            },
+            {
+              "subtest": "101111000",
+              "p_value": 0.271544,
+              "raw_sts_value": 0.271544,
+              "status": "pass"
+            },
+            {
+              "subtest": "101111100",
+              "p_value": 0.284879,
+              "raw_sts_value": 0.284879,
+              "status": "pass"
+            },
+            {
+              "subtest": "110000000",
+              "p_value": 0.152396,
+              "raw_sts_value": 0.152396,
+              "status": "pass"
+            },
+            {
+              "subtest": "110000010",
+              "p_value": 0.879838,
+              "raw_sts_value": 0.879838,
+              "status": "pass"
+            },
+            {
+              "subtest": "110000100",
+              "p_value": 0.998205,
+              "raw_sts_value": 0.998205,
+              "status": "pass"
+            },
+            {
+              "subtest": "110001000",
+              "p_value": 0.064249,
+              "raw_sts_value": 0.064249,
+              "status": "pass"
+            },
+            {
+              "subtest": "110001010",
+              "p_value": 0.454389,
+              "raw_sts_value": 0.454389,
+              "status": "pass"
+            },
+            {
+              "subtest": "110010000",
+              "p_value": 0.242377,
+              "raw_sts_value": 0.242377,
+              "status": "pass"
+            },
+            {
+              "subtest": "110010010",
+              "p_value": 0.935937,
+              "raw_sts_value": 0.935937,
+              "status": "pass"
+            },
+            {
+              "subtest": "110010100",
+              "p_value": 0.352469,
+              "raw_sts_value": 0.352469,
+              "status": "pass"
+            },
+            {
+              "subtest": "110011000",
+              "p_value": 0.020817,
+              "raw_sts_value": 0.020817,
+              "status": "pass"
+            },
+            {
+              "subtest": "110011010",
+              "p_value": 0.964621,
+              "raw_sts_value": 0.964621,
+              "status": "pass"
+            },
+            {
+              "subtest": "110100000",
+              "p_value": 0.394644,
+              "raw_sts_value": 0.394644,
+              "status": "pass"
+            },
+            {
+              "subtest": "110100010",
+              "p_value": 0.982058,
+              "raw_sts_value": 0.982058,
+              "status": "pass"
+            },
+            {
+              "subtest": "110100100",
+              "p_value": 0.449521,
+              "raw_sts_value": 0.449521,
+              "status": "pass"
+            },
+            {
+              "subtest": "110101000",
+              "p_value": 0.486676,
+              "raw_sts_value": 0.486676,
+              "status": "pass"
+            },
+            {
+              "subtest": "110101010",
+              "p_value": 0.228798,
+              "raw_sts_value": 0.228798,
+              "status": "pass"
+            },
+            {
+              "subtest": "110101100",
+              "p_value": 0.877964,
+              "raw_sts_value": 0.877964,
+              "status": "pass"
+            },
+            {
+              "subtest": "110110000",
+              "p_value": 0.371476,
+              "raw_sts_value": 0.371476,
+              "status": "pass"
+            },
+            {
+              "subtest": "110110010",
+              "p_value": 0.533261,
+              "raw_sts_value": 0.533261,
+              "status": "pass"
+            },
+            {
+              "subtest": "110110100",
+              "p_value": 0.830551,
+              "raw_sts_value": 0.830551,
+              "status": "pass"
+            },
+            {
+              "subtest": "110111000",
+              "p_value": 0.674182,
+              "raw_sts_value": 0.674182,
+              "status": "pass"
+            },
+            {
+              "subtest": "110111010",
+              "p_value": 0.177259,
+              "raw_sts_value": 0.177259,
+              "status": "pass"
+            },
+            {
+              "subtest": "110111100",
+              "p_value": 0.063586,
+              "raw_sts_value": 0.063586,
+              "status": "pass"
+            },
+            {
+              "subtest": "111000000",
+              "p_value": 0.143446,
+              "raw_sts_value": 0.143446,
+              "status": "pass"
+            },
+            {
+              "subtest": "111000010",
+              "p_value": 0.332015,
+              "raw_sts_value": 0.332015,
+              "status": "pass"
+            },
+            {
+              "subtest": "111000100",
+              "p_value": 0.563068,
+              "raw_sts_value": 0.563068,
+              "status": "pass"
+            },
+            {
+              "subtest": "111000110",
+              "p_value": 0.401735,
+              "raw_sts_value": 0.401735,
+              "status": "pass"
+            },
+            {
+              "subtest": "111001000",
+              "p_value": 0.107104,
+              "raw_sts_value": 0.107104,
+              "status": "pass"
+            },
+            {
+              "subtest": "111001010",
+              "p_value": 0.448151,
+              "raw_sts_value": 0.448151,
+              "status": "pass"
+            },
+            {
+              "subtest": "111001100",
+              "p_value": 0.551151,
+              "raw_sts_value": 0.551151,
+              "status": "pass"
+            },
+            {
+              "subtest": "111010000",
+              "p_value": 0.83983,
+              "raw_sts_value": 0.83983,
+              "status": "pass"
+            },
+            {
+              "subtest": "111010010",
+              "p_value": 0.757937,
+              "raw_sts_value": 0.757937,
+              "status": "pass"
+            },
+            {
+              "subtest": "111010100",
+              "p_value": 0.992543,
+              "raw_sts_value": 0.992543,
+              "status": "pass"
+            },
+            {
+              "subtest": "111010110",
+              "p_value": 0.512888,
+              "raw_sts_value": 0.512888,
+              "status": "pass"
+            },
+            {
+              "subtest": "111011000",
+              "p_value": 0.529845,
+              "raw_sts_value": 0.529845,
+              "status": "pass"
+            },
+            {
+              "subtest": "111011010",
+              "p_value": 0.292564,
+              "raw_sts_value": 0.292564,
+              "status": "pass"
+            },
+            {
+              "subtest": "111011100",
+              "p_value": 0.617991,
+              "raw_sts_value": 0.617991,
+              "status": "pass"
+            },
+            {
+              "subtest": "111100000",
+              "p_value": 0.228201,
+              "raw_sts_value": 0.228201,
+              "status": "pass"
+            },
+            {
+              "subtest": "111100010",
+              "p_value": 0.239062,
+              "raw_sts_value": 0.239062,
+              "status": "pass"
+            },
+            {
+              "subtest": "111100100",
+              "p_value": 0.289694,
+              "raw_sts_value": 0.289694,
+              "status": "pass"
+            },
+            {
+              "subtest": "111100110",
+              "p_value": 0.879571,
+              "raw_sts_value": 0.879571,
+              "status": "pass"
+            },
+            {
+              "subtest": "111101000",
+              "p_value": 0.875446,
+              "raw_sts_value": 0.875446,
+              "status": "pass"
+            },
+            {
+              "subtest": "111101010",
+              "p_value": 0.862722,
+              "raw_sts_value": 0.862722,
+              "status": "pass"
+            },
+            {
+              "subtest": "111101100",
+              "p_value": 0.16745,
+              "raw_sts_value": 0.16745,
+              "status": "pass"
+            },
+            {
+              "subtest": "111101110",
+              "p_value": 0.534402,
+              "raw_sts_value": 0.534402,
+              "status": "pass"
+            },
+            {
+              "subtest": "111110000",
+              "p_value": 0.435604,
+              "raw_sts_value": 0.435604,
+              "status": "pass"
+            },
+            {
+              "subtest": "111110010",
+              "p_value": 0.746677,
+              "raw_sts_value": 0.746677,
+              "status": "pass"
+            },
+            {
+              "subtest": "111110100",
+              "p_value": 0.756011,
+              "raw_sts_value": 0.756011,
+              "status": "pass"
+            },
+            {
+              "subtest": "111110110",
+              "p_value": 0.575524,
+              "raw_sts_value": 0.575524,
+              "status": "pass"
+            },
+            {
+              "subtest": "111111000",
+              "p_value": 0.570742,
+              "raw_sts_value": 0.570742,
+              "status": "pass"
+            },
+            {
+              "subtest": "111111010",
+              "p_value": 0.371948,
+              "raw_sts_value": 0.371948,
+              "status": "pass"
+            },
+            {
+              "subtest": "111111100",
+              "p_value": 0.361938,
+              "raw_sts_value": 0.361938,
+              "status": "pass"
+            },
+            {
+              "subtest": "111111110",
+              "p_value": 0.654626,
+              "raw_sts_value": 0.654626,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OverlappingTemplate",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.069819,
+              "raw_sts_value": 0.069819,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Universal",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.713198,
+              "raw_sts_value": 0.713198,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ApproximateEntropy",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.425717,
+              "raw_sts_value": 0.425717,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RandomExcursions",
+      "subtests_per_sequence": 8,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": false,
+          "p_values": [
+            {
+              "subtest": "-4",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-3",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-2",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-1",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "1",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "2",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "3",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "4",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            }
+          ],
+          "cycles": 300,
+          "minimum_cycles": 500
+        }
+      ]
+    },
+    {
+      "name": "RandomExcursionsVariant",
+      "subtests_per_sequence": 18,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": false,
+          "p_values": [
+            {
+              "subtest": "-9",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-8",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-7",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-6",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-5",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-4",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-3",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-2",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "-1",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "1",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "2",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "3",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "4",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "5",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "6",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "7",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "8",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            },
+            {
+              "subtest": "9",
+              "p_value": null,
+              "raw_sts_value": 0.0,
+              "status": "not_applicable"
+            }
+          ],
+          "cycles": 300,
+          "minimum_cycles": 500
+        }
+      ]
+    },
+    {
+      "name": "Serial",
+      "subtests_per_sequence": 2,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "delta_1",
+              "p_value": 0.042112,
+              "raw_sts_value": 0.042112,
+              "status": "pass"
+            },
+            {
+              "subtest": "delta_2",
+              "p_value": 0.010067,
+              "raw_sts_value": 0.010067,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LinearComplexity",
+      "subtests_per_sequence": 1,
+      "sequences": [
+        {
+          "sequence_index": 0,
+          "applicable": true,
+          "p_values": [
+            {
+              "subtest": "p_value",
+              "p_value": 0.979,
+              "raw_sts_value": 0.979,
+              "status": "pass"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "raw_file_sha256": {
+    "experiments/AlgorithmTesting/ApproximateEntropy/results.txt": "e233e4423697768f0b24d68abc5d1a4c8523dda538ae0b1f2e625f642cbd9097",
+    "experiments/AlgorithmTesting/ApproximateEntropy/stats.txt": "3d24e81ddc9131a7e4d896aa305cd47f9275d3f786b93a9069d26145f84e5295",
+    "experiments/AlgorithmTesting/BlockFrequency/results.txt": "8f14f69f005a45b6c79daa80b5dd60e1e283f4ef5625f3ba7942a6591782bb4c",
+    "experiments/AlgorithmTesting/BlockFrequency/stats.txt": "98181893f3de81bd45b943ec5e23a20776a643599e0ac5610395ab7a45d8c0be",
+    "experiments/AlgorithmTesting/CumulativeSums/data1.txt": "edd3584e4f9596b585adace24c468a43e3a58152da0e7cf004689a9d5dc5dbf2",
+    "experiments/AlgorithmTesting/CumulativeSums/data2.txt": "820562a6f63ba06c8a2f3c0306445677b7ec66f8976a586173a93f4c6aa8a546",
+    "experiments/AlgorithmTesting/CumulativeSums/results.txt": "7e86740f8a7c00566ebb6a4ea5fe218f1781c5f46684723bfb276946b406e307",
+    "experiments/AlgorithmTesting/CumulativeSums/stats.txt": "71f6222226dfa8511eee24816165b174072b9f4ad31e882f7a0df289b675f6c6",
+    "experiments/AlgorithmTesting/FFT/results.txt": "c53f6e89a3b749d87fceb3362c18c63acd6f521ec06148873102ecd0eeb5565b",
+    "experiments/AlgorithmTesting/FFT/stats.txt": "2d3fb4f25f521cc1db1e7eeef7a86e7a38563ba98df4e5c2ff63164eb21223da",
+    "experiments/AlgorithmTesting/finalAnalysisReport.txt": "59432e0883ce71df7b79931b12deba582c419e995e54d9615d24fccb672defd1",
+    "experiments/AlgorithmTesting/freq.txt": "983ebff09d0f9cf2f3958dc7f1d8e009d1743274bf56e4202701a6034e1357ce",
+    "experiments/AlgorithmTesting/Frequency/results.txt": "98b1ae95498637c82e64b4087fa43b5603e336a002a98e3919ca19c09d52b46f",
+    "experiments/AlgorithmTesting/Frequency/stats.txt": "179c5c1d94e3561e0724aa194e54834f8b12801353b331973ca25972c3076323",
+    "experiments/AlgorithmTesting/LinearComplexity/results.txt": "64a09fc585d8c97db21651e78a06f3a0747d3ac7282833c9fd9bac41d4793a8e",
+    "experiments/AlgorithmTesting/LinearComplexity/stats.txt": "48007913e36aadccb867ee74976ef78917aae42e5c7fea5e1c41a21503540845",
+    "experiments/AlgorithmTesting/LongestRun/results.txt": "d3292e4abe0ddd3825b125245efac5da9dc608706a16c48b45c488f25e73a29f",
+    "experiments/AlgorithmTesting/LongestRun/stats.txt": "38a402e18110a971d51ac0fbe1d6ab0c60c428bbb2b7e767eb7bc4a81e2d6525",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data1.txt": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data10.txt": "d07a778547eca8c191e4cb05dd6643a7a8900f53389431e2060cfacde91c26d5",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data100.txt": "0e697ff0097e54b407c5f00417143ecb6df1e36a2bba3c28aa57977a4faf2bbe",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data101.txt": "fcba8869d2f5f9d57d423c4a95e5a7dab3f302cb775ad5524b63dd89a92dd615",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data102.txt": "a227403e1ec2261c72c0cde9be70790eded1764fc856d98b9e949aaf2c5c8851",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data103.txt": "3a3dc99d39cc668e3cf4211cf7c92437c3787c8936b2ed8defe14efdfd79dd92",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data104.txt": "ab5b00514590612efa2d20be647eb3939ad5f590ad3e0de897ae4acbec2415c1",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data105.txt": "fde375ee9aa1dfbe799c5ee82b0df0671555085425f40f4f2bd307b26cffeb41",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data106.txt": "25935ef94c1dddce6d3fbc85a7e68815ee0514c00338f39b20d2696178d00a9a",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data107.txt": "540051bf7882c8f0987d2f9a3d833ff185126e44d3e008eb7cd26defca45b53e",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data108.txt": "1769c037be5ed38b2037462952ca30c983301baf6ef1aa4ccc83546973b9392f",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data109.txt": "2490854c831b31cc87875a3808165f3bd53b2826d2bc945f0895beaad04c8985",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data11.txt": "2c89425c6dd792f1d63f4f13539a05e3cf9dcaa55d5a474fee5eba004ff8f18d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data110.txt": "239aa6b2a8915fec5e04c3e8fd4d2d76c90098e87049ec0ae827c8e73b45b4b4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data111.txt": "e20d1d2c867ab65255d1ad28f2715af8a103ee0e1257aad55f299ac80ee28368",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data112.txt": "dceb5d791f2bd241c68a7d3367d2f231d7df901a5c930043c2fba700009c0a64",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data113.txt": "32a68e9f79397990f622c770de7d8de19f6440a97c11b33f5e2748412c6745a3",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data114.txt": "8420d77a6b2d17f91b43ec450312a00302cf8fdb3cb975b07f83725e0c2fc505",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data115.txt": "06b8021a1999c3579c2f58eaa75ca548067f8977cf0647627a2f3ef1c5e4496c",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data116.txt": "936fab7af2a76c3a3e79a0af4626f8c6b8b45ae160e44d2a68fa9971fde5cf2b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data117.txt": "274b8f4c2512c6d9b9e89aef183ac03ebce62c5f8e5dd858a25d5576b5015d08",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data118.txt": "26e64731346fcc085029a94ff2ccc2f1478805bd39b69348ba130087e91fb047",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data119.txt": "c7ba7f46c16a98e9c419d7f9b922441f882904e755641cadd3bca4366ad84541",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data12.txt": "33345dfb6581f2a0ae7fb2971a2ed4cadf43777aaeb7067171c6dfe11387d638",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data120.txt": "fa5eabfd2b511de3843276a5546524aafa9df1dc95ebcfd40f98b2f292acd7b6",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data121.txt": "16da8c5d313e510fc0415a411c426f6594ccc54c01f7c8954a73c9a86c661468",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data122.txt": "2f494d885f09ac1b35587f062f007890486d62cc9d67dfada8b216352e55c7ea",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data123.txt": "724431a05dba007edfe6d16a675d4c137e9dd12070b8243eb8fd7bb3121c02ed",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data124.txt": "3ced1248f7cfd31378501730a186222a151f351c6b9a92b4ac936ece3acf900e",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data125.txt": "06cd07d5688b806cf21685b1cdedb8f3941dc5e1470881f40852fb29cb1d95fe",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data126.txt": "7ef067dcdb976ed1bc7d10c08b3be4d443c5d22b187c14c3a8569dfea95e5b73",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data127.txt": "331f4b548b475383d15a3e5af5cd2dd4b08790a0afe348e8a61ff604a59f046e",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data128.txt": "e270a73e192b010bbce9e6540090943e274c61a4e31fffecf2817001e297682b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data129.txt": "b787adf48d02ba6b86954983da57c6f4adf4e2ce45be539bc234c9e50730f372",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data13.txt": "4bba3860a24f889b704e64832ef48f1715d930095001314ad8171756a30b2579",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data130.txt": "ba6c6f537d2d3390af25a8b54098f3273339b00b7d56377f2b890f234911d76b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data131.txt": "21a51f53521571f4ac01eb44e4fc614bda0f8745dcb11003602becf80bc86ccf",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data132.txt": "71fbfb528b8c0600fe4a81400e47e08a7e2931d1b3d76165ac81960b97b66290",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data133.txt": "d142fd86ef4bd4ffe6c875a094282aff190b9b348d961547d87e548db014da22",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data134.txt": "34022260f136b2c9011693cdb7626ab30de05189130d3d8af89202f05777f03b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data135.txt": "3d8febaed8232ded7e500da818ee44b9683ef35049393d81568c040e9fbf3617",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data136.txt": "2f76a631f01c710a5f2c1607379862b960b3441c63458575e13c37ba8eb1bc93",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data137.txt": "3072ef3b6821a136d1ed81b808f19bfb099980a0bc739ea0be8c2975989c763c",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data138.txt": "6651fd558c90d956e9f7e89ad47c3f710297e8c0a255084183ce20803bda7d7b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data139.txt": "3a25b688c6508353cfa28b272d495a2df74a67c4e9344a1c31cfff551d985f1f",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data14.txt": "4a3b6236ced2a9ff0b745fa117873552ff3cddf8136df69d95084fd3ecf2e372",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data140.txt": "6873e037a38e5afddd58b40729619680377b4fe4d8f9f003be578fb02a10af2b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data141.txt": "462fff883c19bc17f1b5165574a68d78c249df9f0a97df474e83ec586410b89d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data142.txt": "89a1e01640e4486ef2f4702b0c87f1ee1c81f25d9ec82f06b915e934d8727d01",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data143.txt": "97bd654d6b591a9929be69e24b36719ccfa60030c9475dce8a5a4ccc65596426",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data144.txt": "2de6254b3ed828d22325c6574d428c590d488be8e4b9283cce1756df2317325d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data145.txt": "76b27d1a0c4649750d2d9a332c911a7a7ad7b194f88999427f49b5d17026ec6d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data146.txt": "3ec92d08b9073aa77f37427c38c3a4c6173089df5c1be6e9cc0d9fb5c6931565",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data147.txt": "72f64fa073498831395d2806e225410f105026f9eca2532f968ce0b67627e6d7",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data148.txt": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data15.txt": "21e45d7ec626c6b4e7c833674fc342b3891d217448fc87c00f6649b77f15b955",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data16.txt": "6c6c685444940119cb8be57b99e41fb43a353b54de6b764792ceb11b08d55609",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data17.txt": "9d51901b7078f7649a4207eafc04f5e7be7509d410c2dad868adb5b2385cc237",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data18.txt": "0790d582545bcda4736fb8df4f8380c19a4c3def417c642659b6d182cc9cceca",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data19.txt": "79cbf2444afb027c1123f90db88c4fe696c8a0aac5a3cb9cd737296c52f498e3",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data2.txt": "3557c10b97fab729428281cabfcfbe2fff13867dbec0a0516f7ee611fae925b4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data20.txt": "581567ca473047859a8d8de5e145531d90b2fccbe08a939947a1b170e8936805",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data21.txt": "f6932c886471679041eea3a314f94fffcd0e0411590faaac5b4f00fd0a3c95b4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data22.txt": "92d9a11f65e182903c32ed3cddfc52ba527be41e96c424a42d4cef7eeb9a9de3",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data23.txt": "c376ae5744cb48f933741dacc0aafda5b08efa943856707fac5dda8d5e195cb1",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data24.txt": "db3e6d1ddd48a59d1450f612cec2f51517d1e79103c9c21bb669499366b46da8",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data25.txt": "cfd41977c7e562bbaa6c4f81bb109ed861c98d9011de4b6c96ff27f2a96e59a2",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data26.txt": "141d29d4f1fd4b60a57cbafa0b3217d9222c9a8567806040eb20172eb9bf80c4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data27.txt": "c50f0340df382245803ffc39bf36278312c588f2771a7a149be4c4ea29e42875",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data28.txt": "71363d3a51d04e7c3bca08f50f968f8e11405e8ecacfe09a4defc02ac9876add",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data29.txt": "12e0192d9035544754d1f607e153f9d304c1388c9fe8b45d63c9eb1b2688a336",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data3.txt": "b485e69d79fcf76e87376eb778139f86b3d792f5c9f7d36879a5eac9c7cb91f9",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data30.txt": "ef21185728f40a7a125a3c5c077303962d8ba977a481419b6ef97fc636f034c9",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data31.txt": "7fd281b640e6bc48431255a4c3b378a857001395618dbde5e481e76bad5875be",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data32.txt": "8b531c8adb3caa44767ca5f423a6568b74c46d94e141611a90affd2f2202c0a1",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data33.txt": "89a8dc7e805ac40ab58d08fd8a4d5f61e8e9dd7ada5284d8aefde6d7331df778",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data34.txt": "dbf753d48f854ddc356ade47bb85447a74780a8f02b88f58f90925a0e8aeb72b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data35.txt": "324fa1e5efb448354785ea3e1c01850e39e09a44e0adf3724a31f3aee06179cb",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data36.txt": "48bdea11d257bc7a5b4409c29fe541055eb614c0d6d4757527299ac0eeb1b7df",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data37.txt": "99df5c64509a1e961b80b4b7b40d8634b2da224f821110b71e6d88b6a451f9ca",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data38.txt": "7971df8b13c4bac0f2f29b91e3ec25f0e457d7e94548a4080b05e0d0dac16350",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data39.txt": "d87ecd525f88a0451240c2987dd9b12fa4ef7f6152d2bc3b7c78846397827ba9",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data4.txt": "4b079dcaa1480596a5dc433ef86e4467a70630b300105ed19ebda9666582611b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data40.txt": "e3d375495e01074eb8a61f4693ab98477f1818a31fd053cef6adf90f2c0e9918",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data41.txt": "e43a198f8daf7ec484b02fc88a9f44c28fdceb1416712ef45b3ea195dfbdc478",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data42.txt": "2e111bcbacd30b35c1332adf886a04142204f324131f11d3bd5989997b84723e",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data43.txt": "e0526c8a6e05a4abeb8c302eae8150b88fdd1d4115a0fb1c9642f7e35912f9f4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data44.txt": "d36d67be24c515f7a1fd552f1aae0a74920f79ef8c91cd137a2ced089a0e145f",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data45.txt": "a0dc66f6314b0da30c82a64fe48bbbcc066d1b37782f3f269635188742b8d52b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data46.txt": "2c846eed9eb6c7a1ea072e34c9c54b010a23b4164434d421f7994bd8abc98f50",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data47.txt": "c5d2fe223307aba00468dbfb586ec0c84e70015a12a7e29046dc0fad6acb6dd2",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data48.txt": "33d4d3f6c648edd39dce056b0b0ec2fd16d0c03e2446f0b6c5101e9cc08319f1",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data49.txt": "881ab115f41a0597bf894d79d34537d35e04337ed88206b48e9acc1dccb90a02",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data5.txt": "4fbee0ab53be19dea9a32c714f023e787076a23ade4fa462724c30f15dc828f0",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data50.txt": "e5121a5ce5c4365071bd2b4919808427a81ccc9f5cc8c92dbf24f3e40bebfbda",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data51.txt": "c32ace546193b5d8c2a5316374bda4548da9c6214e637a4f1fbb1de497daae49",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data52.txt": "f7e0aa5989ff1b064f15227fe50ea1f89885688101e0d3411e3fce351cc11352",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data53.txt": "46db1280f537ce3daaf1a209bc590bc709def2978a9326eaa2c9a4d4f146fe7d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data54.txt": "4d3caeda725877ec5cf4f59ecdd2bb596d93c11de75e821e0fc425331e94b9db",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data55.txt": "3d64216277ec9b1116623b5c6f0cd13b8c0b31124800e06fa27114c20138d628",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data56.txt": "087cd9efb5910be4f158f041f0010baeab8a279c55f891bd968c2778c0bc53a9",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data57.txt": "1caceb6bca3e94dc8631fc7f6cb20d049c1620d0eb4eed1a57587528976a9f04",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data58.txt": "dcda2233339077a12bbe3b60f9a47047b82d4b843110831205c6501ee28cc7fa",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data59.txt": "a663a576611d21f48a59d7bcee6ee3a52ec4a879916f61ca722eade45985e988",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data6.txt": "a3cba6baecc1bcfb3695690b3e9ff6d0b028f1d83613606c2cb9dbda06f24c84",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data60.txt": "adb16724538fc89e755609f58437c3df87ebfb7d49c211c7f400fb018be05acc",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data61.txt": "325a65d0d22f25c420d848a4308499df0c715a495e8e271ac4e88651c2a4cd2f",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data62.txt": "580e013285eca102a06d4de493b7ff65b68833c945b7347da01b7bf4f8ea0084",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data63.txt": "41882d1b3c2e7cb6372e6ca727f773167519b949887eb36a512bcfb92b12d543",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data64.txt": "a0472cbd57e967c5c4bc56351c3dc8e810ec9950d06cba2c01ce269edfcbd8e8",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data65.txt": "8efb215959d668df7a7160d95180304a7f0b321d0bfadefd3224674c90f3e1ec",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data66.txt": "b00e2c4c884714d7b9dec2b95334051420cfa1bc6a198dc412084e8836b404f4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data67.txt": "bd7d6d8d80e091c20c0523bb0dad59af93ba915ef42a0d09f8150e32a77f84b8",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data68.txt": "dcb05a3109c50a6dfbd31116c463e078e7fe324c79ee45e2b491f00f880b5d81",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data69.txt": "e84ecbc7b16636cab194d1588bfd23168be09457058717a24eb953d26ac2a745",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data7.txt": "333c167640da4390d8e725e02bb70606e49f1edcb343656ae94b2f141f042398",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data70.txt": "71516c9f36505f945eb472a6e44cf220f1e6bf7b7d84980d6978e7e0f22f6c38",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data71.txt": "a8ea05f1e0225012eb95078c52190c342459b7c401158ff046052e2e7d1bb007",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data72.txt": "768f25f45d7b329eb04d5fabb7617fb345fad674d1b33ed54529b76fd92d1d0d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data73.txt": "718fc26673f8383f673063630c40b1b8897f921c454ae5a87946fec65acb7d18",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data74.txt": "740698929f140d7cd8493915dc6191548dfd0bb66eab15b0121c7d9e4da378e0",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data75.txt": "7700d017e50359fc14d792a50d97ac246ea04b1a7e41c3e970d8d6748f5b44dc",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data76.txt": "275b37a25ca73b9dffa0a5bf0ceec54908316ce1bbe6164e88599df8deb231a0",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data77.txt": "6c7cf7eae0fbf95ca1f7c63fc27cfa90179dda90bdf763938350dde145603a3d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data78.txt": "3a8f470bebcd61858a322a54719720835be45899fdee054b2b12a8b059618fe4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data79.txt": "45ac1398a8734d0f85c2dc20a8988bcfac999e0a46df85c01b2f167cfa153146",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data8.txt": "d974f7f022916ead76e4175ea0b53e54e61833432f9da6074fee4cbd2a3babdd",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data80.txt": "4c5942611bafa1923a6bafaec0e513e83e285b31704b29a9d55ec751f2c1d3f4",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data81.txt": "d35cc5e3c45eff6fd0c9b95743af83cd3d69327123ac38359513efe7966b5631",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data82.txt": "e000137daefdcf3f2b0f680da826f4230e1d3672fa10386d8ea11a064b3e20f2",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data83.txt": "f6ccc9dba61d4e97473b2f9882b2d59129f0c664d4e39364590e39b367cd9e0b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data84.txt": "3d84b403f0f4bb04d4df4831f6b1131e804f1b01b2060f96ab13ef3e8e22791c",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data85.txt": "ed2d5e1f596f7817b673b31ec24f895876d080c9d679ae091cb1e87406b850a9",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data86.txt": "e0f14612ef8a557744d76eec298bf515d2b50dfed417eec5b70ef19073cff03d",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data87.txt": "582e95ebf295728e56e209a66b1d25e97c3fcddcc6001ed3e6aa6aa42505a650",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data88.txt": "e9997bf192d1e8d58a839a1294f50fdd887f0ea5f4c2b26cd8b8ab56eb322e4b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data89.txt": "b47aa5f483941596162304f6f3cb6e1e92fbe25a6164612e4be27560d3a4ced1",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data9.txt": "019e6599f9a661de9e45899ef8aa6a2ce9a821888cd449451a8e761d734da419",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data90.txt": "e05b6fe5d8897974d600f87219e20652ae0b3afdc952e21f89d5dd5fcf59258a",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data91.txt": "34faa560a2ad8227b2c66b66a155909745323432ef728c989fc4f2ffc6c13c59",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data92.txt": "f01dfdade6aafaf316c25b39de315a96cf6da7d8e619137e9423a6a338982152",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data93.txt": "fe37f5b1e276cdcf2f1bf16c399d86b14707cd6392f3c42f2740fed1bfa2785b",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data94.txt": "5a551353a177bd8165322cbd6717618faa9ea37c044b4ef970f7524e70aff8d3",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data95.txt": "ee5e33e13df49baa9458f64c8a4772196befa0f9fba41efe1f271a1ac134a61c",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data96.txt": "a40051dcffc28d15a7af8bb5b4d0b0844b0b565308767ef4885d3d98c0774889",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data97.txt": "82936ad3c3d31b433d85138910fdfe50ff89de90a9e8574e6efc4dfb8f3b5fcc",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data98.txt": "779a795f6ac1f8e52bc84d7990f34f3eddcc49c5d3ff6fe4a9b277cf0bfcf46f",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/data99.txt": "42826f1ed04cf0b07279b368de9fc1efee23a7e0e117167f8f62afeefd518f98",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/results.txt": "c97a779b71f43eb0a662859890188e80c6a2690eea572962b3ec25c9240fa826",
+    "experiments/AlgorithmTesting/NonOverlappingTemplate/stats.txt": "b90db84e113de0094a36933b7747b7af51159d41828060350d8d1ad89833ed63",
+    "experiments/AlgorithmTesting/OverlappingTemplate/results.txt": "22214145c96558c90a1114b93d3d578d1564bfc949805d8304dfd902c7348aed",
+    "experiments/AlgorithmTesting/OverlappingTemplate/stats.txt": "1def4cc26e56fdd21de0abfcba99c59ea70da83c7a2657d0cca89e9475609fdb",
+    "experiments/AlgorithmTesting/RandomExcursions/data1.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data2.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data3.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data4.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data5.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data6.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data7.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/data8.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursions/results.txt": "59c22ce470ed1f7dc53a390a76567b88ea82fbbf1822e2ac614fa842f2b4a1d7",
+    "experiments/AlgorithmTesting/RandomExcursions/stats.txt": "e093ed29e9be89ab35443d49fb3d304535e6532a15b822b4a4b6e947d6c2df70",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data1.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data10.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data11.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data12.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data13.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data14.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data15.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data16.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data17.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data18.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data2.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data3.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data4.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data5.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data6.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data7.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data8.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/data9.txt": "1950a3217d699d8386dff8dfb61be895966def355038a9262e73bdac59f8a2fa",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/results.txt": "fd80d1a90395bc521e662bf58f6403a0f05b35924757430720a17d0b12c7a8f1",
+    "experiments/AlgorithmTesting/RandomExcursionsVariant/stats.txt": "a297147baaf89b2ebac28014c78203b4e31f5734bd4b246209a927b63cafb341",
+    "experiments/AlgorithmTesting/Rank/results.txt": "445dfbeeba12fa960ac23a03fc934852f80038c52f8cfac5acd4a8caa9ec0529",
+    "experiments/AlgorithmTesting/Rank/stats.txt": "5b34ec6e02dab0092a3937e036033a98f14308b39f42ac29f6ad30aff7e405ad",
+    "experiments/AlgorithmTesting/Runs/results.txt": "e705be8933f864909d5b25f805ca6fd42864e85608126ec6160f62a509c79116",
+    "experiments/AlgorithmTesting/Runs/stats.txt": "30ebc458f03dc6c18af2cabebe92199f3e0545e46397a2b856446c63f2a1c8b4",
+    "experiments/AlgorithmTesting/Serial/data1.txt": "6c58368f13153ea7e27d9ca88330e656e415e78f4b5e289ba9fbb6524f94c28d",
+    "experiments/AlgorithmTesting/Serial/data2.txt": "a3bce7b94e656c04529fc2ec63c1d6271ebdd9101f1596b4711074cc0831515a",
+    "experiments/AlgorithmTesting/Serial/results.txt": "2b1c4c28337f74ee335daddd1972c6a63f0483351d80c489776d5e96045dc1cc",
+    "experiments/AlgorithmTesting/Serial/stats.txt": "5e613ae4680b965c0e4de485babf3f606a7893cf4d620e3e8e8e7799a79d3a7d",
+    "experiments/AlgorithmTesting/Universal/results.txt": "1bb0963af912686679bf1bd3eca7668321f48e348957ba95fed6ea54d3a24aed",
+    "experiments/AlgorithmTesting/Universal/stats.txt": "4509a8c1f8b8ea3461e38f2135b03ada929046502d639ae1669688f370aa3be4"
+  }
+}

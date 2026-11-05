@@ -1,0 +1,7 @@
+{
+  "kind": "Source retained after execution; byte equality anchored to pre-measurement plan hash",
+  "executed_script_sha256": "7cfb6968f44fb9c09e638e6f20157dd781646c422147b696a4c7a6449235858f",
+  "snapshot": "executed_script.py",
+  "current_maintained_script": "scripts/study_occlusion.py",
+  "changes_after_run": "Added automatic source snapshot for later runs; differential also adds exact-nonce replay CLI and no-op flag. No measured value altered."
+}

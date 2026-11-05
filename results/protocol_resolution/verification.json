@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-10-25T20:05:13.400817+00:00",
+  "differential_rows_remeasured": 26210,
+  "npcr_window_rows_remeasured": 103020,
+  "occlusion_rows_remeasured": 195,
+  "ssim_rows_remeasured": 160,
+  "new_keystream_prefixes_regenerated": 10,
+  "baseline_hash_records_unchanged": 1380,
+  "baseline_verifier_checks": 651,
+  "baseline_verifier_errors": 0,
+  "verification_script_sha256": "b73db8a8ceb62b32a49ef5e8afcf8a324eaa828324972907f8a128846674cec9",
+  "method": "Remeasure saved artifacts; exact histogram sums; independent SSIM moments; no new timing"
+}

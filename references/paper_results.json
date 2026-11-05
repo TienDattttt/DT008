@@ -1,0 +1,83 @@
+{
+  "source": "https://academic.oup.com/cybersecurity/article/12/1/tyag019/8728273",
+  "doi": "10.1093/cybsec/tyag019",
+  "purpose": "Published observations for reporting only; never input to cipher or experiments.",
+  "images": {
+    "clock": {
+      "width": 256, "height": 256,
+      "entropy": 7.9973,
+      "correlation": {"horizontal": 0.00381, "vertical": -0.00107, "diagonal": 0.00071},
+      "correlation_original": {"horizontal": 0.95649, "vertical": 0.97408, "diagonal": 0.93893},
+      "npcr": 99.58, "uaci": 35.36,
+      "mse_encrypted": 12127.9311, "mae_encrypted": 90.1673,
+      "psnr_encrypted": 7.2929, "ssim_encrypted": 0.0038,
+      "mse_decrypted": 0, "ssim_decrypted": 1,
+      "encryption_seconds": 4.1009, "decryption_seconds": 3.9323
+    },
+    "peppers": {
+      "width": 512, "height": 512,
+      "entropy": 7.9994,
+      "correlation": {"horizontal": 0.00363, "vertical": 0.00342, "diagonal": -0.00273},
+      "correlation_original": {"horizontal": 0.97917, "vertical": 0.98264, "diagonal": 0.96797},
+      "npcr": 99.61, "uaci": 31.00,
+      "mse_encrypted": 9313.5647, "mae_encrypted": 79.0616,
+      "psnr_encrypted": 8.4396, "ssim_encrypted": 0.0070,
+      "mse_decrypted": 0, "ssim_decrypted": 1,
+      "encryption_seconds": 16.5407, "decryption_seconds": 15.3325,
+      "gvd": 0.97875
+    },
+    "mountain": {
+      "width": 640, "height": 480,
+      "entropy": 7.9994,
+      "correlation": {"horizontal": -0.00213, "vertical": -0.00025, "diagonal": -0.00127},
+      "correlation_original": {"horizontal": 0.86325, "vertical": 0.85804, "diagonal": 0.82658},
+      "npcr": 99.61, "uaci": 35.20,
+      "mse_encrypted": 12061.9400, "mae_encrypted": 89.7557,
+      "psnr_encrypted": 7.3166, "ssim_encrypted": 0.0070,
+      "mse_decrypted": 0, "ssim_decrypted": 1,
+      "encryption_seconds": 19.1429, "decryption_seconds": 18.5561
+    },
+    "france": {
+      "width": 672, "height": 496,
+      "entropy": 7.9995,
+      "correlation": {"horizontal": -0.00030, "vertical": -0.00033, "diagonal": -0.00139},
+      "correlation_original": {"horizontal": 0.89167, "vertical": 0.88787, "diagonal": 0.82292},
+      "npcr": 99.59, "uaci": 35.82,
+      "mse_encrypted": 12466.1381, "mae_encrypted": 91.3338,
+      "psnr_encrypted": 7.1735, "ssim_encrypted": 0.0063,
+      "mse_decrypted": 0, "ssim_decrypted": 1,
+      "encryption_seconds": 19.5121, "decryption_seconds": 19.5239
+    },
+    "male": {
+      "width": 1024, "height": 1024,
+      "entropy": 7.9998,
+      "correlation": {"horizontal": 0.00122, "vertical": 0.00052, "diagonal": -0.00059},
+      "correlation_original": {"horizontal": 0.97744, "vertical": 0.98127, "diagonal": 0.96715},
+      "npcr": 99.61, "uaci": 32.52,
+      "mse_encrypted": 10305.7706, "mae_encrypted": 82.9362,
+      "psnr_encrypted": 8.0000, "ssim_encrypted": 0.0075,
+      "mse_decrypted": 0, "ssim_decrypted": 1,
+      "encryption_seconds": 68.6464, "decryption_seconds": 71.8017
+    }
+  },
+  "nist_p_values": {
+    "Frequency": 0.968093, "BlockFrequency": 0.406211,
+    "Runs": 0.618482, "LongestRun": 0.788386, "Rank": 0.326844,
+    "FFT": 0.213309, "NonOverlappingTemplate": 0.769750,
+    "OverlappingTemplate": 0.097559, "Universal": 0.768014,
+    "LinearComplexity": 0.405537, "Serial": 0.619894,
+    "ApproximateEntropy": 0.388120,
+    "CumulativeSumsForward": 0.286911, "CumulativeSumsReverse": 0.654716,
+    "RandomExcursions": 0.057032, "RandomExcursionsVariant": 0.092393
+  },
+  "cpa": [
+    {"first": "clock", "second": "bridge", "pixels": 65302, "percentage": 99.6429},
+    {"first": "peppers", "second": "mandrill", "pixels": 261094, "percentage": 99.5995},
+    {"first": "male", "second": "airport", "pixels": 1044381, "percentage": 99.5999}
+  ],
+  "cropping": [
+    {"case": "corner", "area_percent": 19.77, "mse": 1437.56, "psnr": 16.55, "ssim": 0.7963},
+    {"case": "center", "area_percent": 14.91, "mse": 1943.84, "psnr": 15.24, "ssim": 0.8305},
+    {"case": "random", "area_percent": 32.87, "mse": 2841.69, "psnr": 13.60, "ssim": 0.6059}
+  ]
+}
