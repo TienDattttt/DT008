@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-07T14:16:00.618334+00:00",
+  "git_repo": "https://github.com/TienDattttt/DT008.git",
+  "git_tag": "protocol-frozen-v1",
+  "git_commit": "c6f74dacb04514ddc30fa41415c29388258076c2",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "cryptography": "50.0.2",
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cpu_info": "CPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\nNUMA node0 CPU(s):                       0,1",
+  "mem_info": "total        used        free      shared  buff/cache   available\nMem:            12Gi       1.4Gi       8.1Gi       2.4Mi       3.5Gi        11Gi",
+  "single_thread_env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "frozen_protocol_sha256": "f54cce771c8e7fe95f52f21e32d14a233a5cb7df56e1321679a8308be72b158c",
+  "frozen_manifest_sha256": "151065b711e8a6f8c74e436bb53675c5ffd497cdadd5993e4791ee8a1f967df4",
+  "assess_bin_sha256": "05b852711ef5dfc3deb6a6d6973a928a3b91f990a34f321e5505a872b18d991d",
+  "n_frozen_test_images": 44
+}

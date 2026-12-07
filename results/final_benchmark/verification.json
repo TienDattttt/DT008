@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-07T15:54:17.610549+00:00",
+  "git_tag": "protocol-frozen-v1",
+  "git_commit": "c6f74dacb04514ddc30fa41415c29388258076c2",
+  "total_checks": 11,
+  "passed_checks": 11,
+  "error_count": 0,
+  "checks": [
+    {
+      "check": "frozen_protocol_sha256",
+      "passed": true,
+      "detail": "sha256=f54cce771c8e7fe9..."
+    },
+    {
+      "check": "data_locks_5of5",
+      "passed": true,
+      "detail": "5 lock files verified"
+    },
+    {
+      "check": "frozen_code_cells_c03_c07",
+      "passed": true,
+      "detail": "0 byte drift from protocol-frozen-v1"
+    },
+    {
+      "check": "nist_sts_2_1_2_archive",
+      "passed": true,
+      "detail": "Unmodified NIST STS 2.1.2 archive verified"
+    },
+    {
+      "check": "archived_ciphertext_decrypt_and_hash",
+      "passed": true,
+      "detail": "35/35 raw .bin ciphertexts bit-exact & SHA-256 matched"
+    },
+    {
+      "check": "nist_level2_independent_reparse",
+      "passed": true,
+      "detail": "6/6 generators (1,128 subtest summaries) re-parsed from raw NIST C output with 0 mismatches"
+    },
+    {
+      "check": "differential_3600_consistency",
+      "passed": true,
+      "detail": "3,600 trials verified; M3 total Wu pass=360/400"
+    },
+    {
+      "check": "key_sensitivity_270_consistency",
+      "passed": true,
+      "detail": "9 models x 30 keys = 270 trials verified"
+    },
+    {
+      "check": "tampering_suite_consistency",
+      "passed": true,
+      "detail": "8,755 tamper trials verified; all 4 AEAD models = 100.0% rejection"
+    },
+    {
+      "check": "timing_summary_consistency",
+      "passed": true,
+      "detail": "1304 raw timing rows verified; M3 S2 median=234.7404 ms"
+    },
+    {
+      "check": "petri_1M_conservation_invariant",
+      "passed": true,
+      "detail": "RC-SPN 10^6 steps: drift===0, halts===0, sat_256===0"
+    }
+  ],
+  "errors": [],
+  "artifact_sha256": {
+    "attack_kpa_cpa_nonce_reuse.csv": "e0b03d754d6ec49b305a82d463577a3206fad5ef877d72115fff821272183db0",
+    "counterexample_whitebox_audit.csv": "f8c609b2817eca8ed4f9d83e4095a77c868765431a5fca7aa907f29cbe2bad3f",
+    "diff_100trials_all_3600.csv": "8722786b11426ac402e2e548f6bab97c47fef7b68221092bee6a7c30a5638032",
+    "diff_summary_by_image_model.csv": "49a7e4b3030e9139ebed5ae41ae6f1758d2920dadcea2f618f2611d085f54c2b",
+    "key_sensitivity_30trials_all9.csv": "9673e47345923dff1eb100882d22a2ef69bd8c9644c22016a3596b3aed306c9f",
+    "key_sensitivity_summary.csv": "6d152c57f69175734fcc53379a698c5b003b1357f0d7b99fb8369e07782a9262",
+    "matrix_stats_8models_44images.csv": "a05f9804c1279f90865ebf33e75fd0466130cba0637de89f6abe1186582f1f6b",
+    "matrix_stats_m0_representative.csv": "669e7a265ed4f03105c047b8eb56c23ae78e5b7910f513b81a861777bd4456eb",
+    "nist_l1_M0_tyag019_1seq.json": "37c8b558f48a36d917584fddfd22d4e3f6c1e62c36daf3019f5e61d8ede8ef25",
+    "nist_l2_B1_B2_aes_256_ctr.json": "5175aea082eca05e1e7177ac2841a2c8cf356c58fb627faa098154373be09e2c",
+    "nist_l2_B3_chacha20.json": "68f3ff13f1f785ba0a2728a0d0deb8ef087fb6bc5bdf98581924f75fafde07e8",
+    "nist_l2_B4_chaos_2d_lscm.json": "146764ded7254485602e62dc4e3ee553d016a7e610f8834c8ba7ca9dfb2f3660",
+    "nist_l2_M0_counter_sha256.json": "88508b6798e92a28367744d0f0c29ea5b7111424d904bd5a713c4dc0e219dcb7",
+    "nist_l2_M1_M3_rc_spn_sha256.json": "623135b6cf4db1fe766a87eab54a9b00581ba4347145a8ad50fc9dcb127b9939",
+    "nist_l2_Raw_rc_spn_markings_4bit.json": "4e7d4de9890228222bda0af121d6a0eaa775fa44ca07f73b6f641b7ad1febd5e",
+    "nist_level2_by_family_6gens.csv": "300fa7e23e5159966f15446d24669a502196a9ed6e22f76d015948bc326f1c9b",
+    "nist_level2_summary_6gens.csv": "c1c2a2428271901b10fced666e96663d57ff00a6fffb0e39bbcbceb073042ec4",
+    "petri_dynamics_m0_10k.csv": "57a3e97eb062ed837e49987a57c21040da5cb8af34d8709cacaf5618178c8eef",
+    "petri_dynamics_rc_spn_1M.csv": "d0045f9fff167de8be8fda8ad3af11fd10c4c7e6e58aa43fff8dde2c2a7926a6",
+    "petri_dynamics_summary.json": "5d44df42130cb49e691c8e98f42ba182ce591f5e25ce8b6294c19f6a2785b62f",
+    "plaintext_stats_44.csv": "eacc2b1604f23b2bd5c46bf810481f7bb4749e0a29659d5fbc5142147adc7ffe",
+    "resource_ram_all9.csv": "c5386523866f93c5ca647dff92bf68637c1aab55408d11a593a367426cc90cc2",
+    "runtime_info.json": "9bd77bace6f794508d1d843dbf3ac3329530d1563e5153250f608b00b3426646",
+    "tamper_1000trials_all9.csv": "3eec206e6b87cc430b139bd3a69cde31205dc61c163f73f1e259755076c90d7f",
+    "tamper_summary_all9.csv": "efa1d5fe381d825616b9cf5b59238d3c1d3f6911e3bd16f3150ecfdf9399f45a",
+    "timing_raw_all_sizes.csv": "ffced0aef01b4e7aae82b0d5a0f017c9b810566b1df1dcf965b3a61ade502ab2",
+    "timing_summary_all_sizes.csv": "b1247bb6808bd93d4d525d5f710b1778ca4fb58eb54ce6975fff2252d1120c87"
+  }
+}

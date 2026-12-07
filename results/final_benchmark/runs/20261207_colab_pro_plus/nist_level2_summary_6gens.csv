@@ -1,0 +1,7 @@
+generator,sequences,bits_per_seq,applicable_prop,prop_passed,prop_pct,applicable_unif_m55,unif_passed,unif_pct,both_passed_strict,both_passed_nist
+M1_M3_rc_spn_sha256,100,1000000,188,187,99.47,188,188,100.0,187,187
+Raw_rc_spn_markings_4bit,100,1000000,188,24,12.77,162,2,1.23,2,24
+M0_counter_sha256,100,1000000,188,185,98.4,188,188,100.0,185,185
+B1_B2_aes_256_ctr,100,1000000,188,184,97.87,188,188,100.0,184,184
+B3_chacha20,100,1000000,188,185,98.4,188,188,100.0,185,185
+B4_chaos_2d_lscm,100,1000000,188,182,96.81,188,188,100.0,182,182

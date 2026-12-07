@@ -1,0 +1,37 @@
+{
+  "RC_SPN_1M_steps": {
+    "steps": 1000000,
+    "warmup_steps": 128,
+    "S0": 1920,
+    "final_total_tokens": 1920,
+    "max_abs_drift": 0,
+    "halts": 0,
+    "halt_rate_pct": 0.0,
+    "sat_256": 0,
+    "en_mean": 170.4217,
+    "en_sd": 12.9728,
+    "en_min": 110,
+    "en_max": 234,
+    "m_min_final": 0,
+    "m_max_final": 15,
+    "token_entropy_final_bits": 3.959325,
+    "elapsed_s": 6.573
+  },
+  "M0_tyag019_10k_steps": {
+    "steps": 10000,
+    "S0": 32404,
+    "final_total_tokens": 387979,
+    "total_drift": 355575,
+    "drift_per_step": 35.5575,
+    "halts": 1904,
+    "halt_rate_pct": 19.04,
+    "halt_injections": 199460,
+    "sat_256": 80,
+    "en_mean": 16.6584,
+    "en_min": 0,
+    "en_max": 256,
+    "m_min_final": 0,
+    "m_max_final": 5993,
+    "n_drained_zero_final": 4
+  }
+}
