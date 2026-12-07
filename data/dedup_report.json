@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-07T13:11:23.907399+00:00",
+  "thresholds": {
+    "exact_hash": "decoded_pixel_sha256 equality",
+    "perceptual_phash_hamming_le": 10,
+    "ncc_64x64_ge": 0.85
+  },
+  "total_curated_images": 50,
+  "stage1_exact_duplicates": [],
+  "stage1_exact_duplicate_count": 0,
+  "stage2a_cross_repo_excluded_audit": [
+    {
+      "excluded_candidate": "audit_sipi_peppers_rgb",
+      "excluded_source_id": "4.2.07",
+      "matched_T1": "peppers",
+      "matched_T1_repo": "Waterloo",
+      "phash_hamming": 4,
+      "dhash_hamming": 1,
+      "ncc_64x64": 0.98865,
+      "decision": "EXCLUDED_FROM_T2_SCENE_OVERLAP"
+    },
+    {
+      "excluded_candidate": "audit_sipi_mandrill_rgb",
+      "excluded_source_id": "4.2.03",
+      "matched_T1": "mandrill",
+      "matched_T1_repo": "Waterloo",
+      "phash_hamming": 0,
+      "dhash_hamming": 0,
+      "ncc_64x64": 0.999904,
+      "decision": "EXCLUDED_FROM_T2_SCENE_OVERLAP"
+    }
+  ],
+  "stage2b_dev_vs_test": {
+    "dev_count": 6,
+    "test_count": 44,
+    "pairs_checked": 264,
+    "min_phash_hamming": 20,
+    "max_abs_ncc": 0.572257,
+    "closest_pair": [
+      "boss_5948",
+      "boss_5275",
+      20,
+      30,
+      0.4075
+    ],
+    "leakage_flags": [],
+    "leakage_count": 0
+  },
+  "stage2c_natural_pool": {
+    "natural_count": 40,
+    "pairs_checked": 780,
+    "min_phash_hamming": 20,
+    "max_abs_ncc": 0.59916,
+    "closest_pair": [
+      "mountain",
+      "boss_4332",
+      20,
+      27,
+      0.2313
+    ],
+    "near_duplicate_flags": [],
+    "near_duplicate_count": 0
+  },
+  "stage2d_synthetic_zero_variance_note": "Constant/impulse images inside T4 (all_zero, all_255, single_impulse) have mathematically zero DCT AC variance by construction; they remain distinct in decoded_pixel_sha256 and have zero overlap with Dev.",
+  "status": "PASSED_ZERO_LEAKAGE"
+}

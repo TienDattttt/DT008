@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-07T13:11:23.907399+00:00",
+  "master_seed": 20261207,
+  "policy": "Strict Dev/Test isolation. Dev/Calibration is used ONLY at Step 6; Frozen Test (T1-T4) is locked until Step 7.",
+  "summary_counts": {
+    "total": 50,
+    "Dev": 6,
+    "Test_total": 44,
+    "T1_tyag019_gray": 8,
+    "T2_rgb": 13,
+    "T3_bossbase_gray": 15,
+    "T4_edge": 8
+  },
+  "strata_cross_tab": {
+    "by_group_x_mode": {
+      "L": {
+        "Dev_calibration": 3,
+        "T1_tyag019_gray": 8,
+        "T2_rgb": 0,
+        "T3_bossbase_gray": 15,
+        "T4_edge": 4
+      },
+      "RGB": {
+        "Dev_calibration": 3,
+        "T1_tyag019_gray": 0,
+        "T2_rgb": 13,
+        "T3_bossbase_gray": 0,
+        "T4_edge": 4
+      }
+    },
+    "by_group_x_res": {
+      "Large (>=1024 / 2K)": {
+        "Dev_calibration": 0,
+        "T1_tyag019_gray": 2,
+        "T2_rgb": 3,
+        "T3_bossbase_gray": 0,
+        "T4_edge": 0
+      },
+      "Medium (512x512)": {
+        "Dev_calibration": 3,
+        "T1_tyag019_gray": 2,
+        "T2_rgb": 2,
+        "T3_bossbase_gray": 15,
+        "T4_edge": 4
+      },
+      "Non-Square (<1K)": {
+        "Dev_calibration": 1,
+        "T1_tyag019_gray": 2,
+        "T2_rgb": 5,
+        "T3_bossbase_gray": 0,
+        "T4_edge": 0
+      },
+      "Small (256x256)": {
+        "Dev_calibration": 2,
+        "T1_tyag019_gray": 2,
+        "T2_rgb": 3,
+        "T3_bossbase_gray": 0,
+        "T4_edge": 4
+      }
+    },
+    "by_group_x_entropy": {
+      "Edge (Synthetic)": {
+        "Dev_calibration": 2,
+        "T1_tyag019_gray": 0,
+        "T2_rgb": 0,
+        "T3_bossbase_gray": 0,
+        "T4_edge": 8
+      },
+      "High (>=7.4)": {
+        "Dev_calibration": 0,
+        "T1_tyag019_gray": 3,
+        "T2_rgb": 5,
+        "T3_bossbase_gray": 5,
+        "T4_edge": 0
+      },
+      "Low (<6.5)": {
+        "Dev_calibration": 1,
+        "T1_tyag019_gray": 2,
+        "T2_rgb": 1,
+        "T3_bossbase_gray": 5,
+        "T4_edge": 0
+      },
+      "Mid [6.5, 7.4)": {
+        "Dev_calibration": 3,
+        "T1_tyag019_gray": 3,
+        "T2_rgb": 7,
+        "T3_bossbase_gray": 5,
+        "T4_edge": 0
+      }
+    }
+  },
+  "splits": {
+    "Dev_calibration": [
+      {
+        "name": "sipi_splash",
+        "rel_path": "data/extended/usc_sipi_color/sipi_splash.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.242831,
+        "decoded_pixel_sha256": "fe342d2ced2367f4e855036acfd1278426a8942d6dd79013665b7ca51225280b"
+      },
+      {
+        "name": "kodak_kodim01",
+        "rel_path": "data/extended/kodak/kodim01.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 768,
+        "height": 512,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.326479,
+        "decoded_pixel_sha256": "a00210743353594464ac67e680a41710f484444ca5f9dfddeb570de25c428273"
+      },
+      {
+        "name": "boss_5948",
+        "rel_path": "data/extended/bossbase/5948.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 6.005282,
+        "decoded_pixel_sha256": "8882a802af8b65a917037173204efddf2b5262483e8f7e400317effc64720a7d"
+      },
+      {
+        "name": "boss_9954",
+        "rel_path": "data/extended/bossbase/9954.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.788877,
+        "decoded_pixel_sha256": "65ccc663a77f2a433a672ea0f69cef0279b5e259ca2db90a7652b18a1da77a5d"
+      },
+      {
+        "name": "dev_binary_mosaic_256_gray",
+        "rel_path": "data/extended/synthetic_edge/dev_binary_mosaic_256_gray.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "L",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 1.0,
+        "decoded_pixel_sha256": "17f1ead1fcc0b127913860ad982b838e1d7fd48361b8c488618d8a54db656545"
+      },
+      {
+        "name": "dev_4level_mosaic_256_rgb",
+        "rel_path": "data/extended/synthetic_edge/dev_4level_mosaic_256_rgb.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 2.0,
+        "decoded_pixel_sha256": "88054775d566f339c649ee2da8bbfaf6f5862e2f1b3b728e34bf814cf1269b0f"
+      }
+    ],
+    "T1_tyag019_gray": [
+      {
+        "name": "clock",
+        "rel_path": "data/raw/clock.tif",
+        "repository": "USC-SIPI",
+        "mode": "L",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.705667,
+        "decoded_pixel_sha256": "387ee5db9823967215c379decb3b0b8255696921b47a29508bdcc4864b4bcba3"
+      },
+      {
+        "name": "peppers",
+        "rel_path": "data/raw/peppers.tif",
+        "repository": "Waterloo",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.571478,
+        "decoded_pixel_sha256": "f0007ce0b4d7c6c13d45acb47108d6115bc5f6d2421f0fa4747a9b3017df91bf"
+      },
+      {
+        "name": "mountain",
+        "rel_path": "data/raw/mountain.tif",
+        "repository": "Waterloo",
+        "mode": "L",
+        "width": 640,
+        "height": 480,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 6.224039,
+        "decoded_pixel_sha256": "780d9bf02c0fbba9d28bff0a8b03b578df773e16a5e0e3c96876959a5b472162"
+      },
+      {
+        "name": "france",
+        "rel_path": "data/raw/france.tif",
+        "repository": "Waterloo",
+        "mode": "L",
+        "width": 672,
+        "height": 496,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 6.27747,
+        "decoded_pixel_sha256": "dcefdbad53004a38817d42dbb0e3f47901c8c894a4a864c15715678f3dccd0cd"
+      },
+      {
+        "name": "male",
+        "rel_path": "data/raw/male.tif",
+        "repository": "USC-SIPI",
+        "mode": "L",
+        "width": 1024,
+        "height": 1024,
+        "res_stratum": "Large (>=1024 / 2K)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.523737,
+        "decoded_pixel_sha256": "c38a69664336adc86e4cca2c245394409e26abef4e0b5d7ff490975f381714e1"
+      },
+      {
+        "name": "bridge",
+        "rel_path": "data/raw/bridge.tif",
+        "repository": "Waterloo",
+        "mode": "L",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.668557,
+        "decoded_pixel_sha256": "406c85dc0a70bf9d50ea0b8636cbcc918d83aa55040e2f4248215e2ad746a6ee"
+      },
+      {
+        "name": "mandrill",
+        "rel_path": "data/raw/mandrill.tif",
+        "repository": "Waterloo",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.357949,
+        "decoded_pixel_sha256": "b5657adbd6db0b2dc12ddd25d27ec5f69909e814f84078533dcb95ba7d022166"
+      },
+      {
+        "name": "airport",
+        "rel_path": "data/raw/airport.tif",
+        "repository": "USC-SIPI",
+        "mode": "L",
+        "width": 1024,
+        "height": 1024,
+        "res_stratum": "Large (>=1024 / 2K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.83033,
+        "decoded_pixel_sha256": "f57a368aa920e27e25179b9f81bc5a0b7701e21d14a30cf7b4f52a2f9b042f2a"
+      }
+    ],
+    "T2_rgb": [
+      {
+        "name": "sipi_house",
+        "rel_path": "data/extended/usc_sipi_color/sipi_house.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.068625,
+        "decoded_pixel_sha256": "98705d3fad694efaeb0963d44ee4e491b719fddbb49ffd639e4a15a9592c79ca"
+      },
+      {
+        "name": "sipi_tree",
+        "rel_path": "data/extended/usc_sipi_color/sipi_tree.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.537089,
+        "decoded_pixel_sha256": "741287f8adbc1408d1d184fa9ea115a336d304587786991390ff9984a8bd6252"
+      },
+      {
+        "name": "sipi_jellybeans",
+        "rel_path": "data/extended/usc_sipi_color/sipi_jellybeans.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.583485,
+        "decoded_pixel_sha256": "ce61dcf9531fe03b261a99d0b9a15205d7898b23d1769c8f74317e8338f8b50d"
+      },
+      {
+        "name": "sipi_airplane",
+        "rel_path": "data/extended/usc_sipi_color/sipi_airplane.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.663908,
+        "decoded_pixel_sha256": "c9ca18e8a90f4c9d045fdb27e034bd7991a7576974920c9ff7ee16cd3cadbd6d"
+      },
+      {
+        "name": "sipi_sailboat",
+        "rel_path": "data/extended/usc_sipi_color/sipi_sailboat.tif",
+        "repository": "USC-SIPI",
+        "mode": "RGB",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.76217,
+        "decoded_pixel_sha256": "d9feb994df236f0ebf6e7b19c6b4dedd0a9a6ca7c7c4902d6df5565e095e7923"
+      },
+      {
+        "name": "kodak_kodim10",
+        "rel_path": "data/extended/kodak/kodim10.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 512,
+        "height": 768,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.19773,
+        "decoded_pixel_sha256": "fabe11b5c4f028394e093a5b5907e5fabc8072da0d5334fb3a38547a7e1be842"
+      },
+      {
+        "name": "kodak_kodim11",
+        "rel_path": "data/extended/kodak/kodim11.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 768,
+        "height": 512,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.162766,
+        "decoded_pixel_sha256": "ab4dd9bf8431e717d33892b3ba03c63bfea3c7fa72c2610010de7df3c194c075"
+      },
+      {
+        "name": "kodak_kodim16",
+        "rel_path": "data/extended/kodak/kodim16.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 768,
+        "height": 512,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.320745,
+        "decoded_pixel_sha256": "ed21745fd32fce95cc2c6af7fc52b1b15e590c7a14ab18ab34bd65ecaf955ac7"
+      },
+      {
+        "name": "kodak_kodim22",
+        "rel_path": "data/extended/kodak/kodim22.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 768,
+        "height": 512,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.385259,
+        "decoded_pixel_sha256": "f430842120c108b67725ada96b8b7b2a914f6a0915eacd5595064c6c1a5d70a0"
+      },
+      {
+        "name": "kodak_kodim08",
+        "rel_path": "data/extended/kodak/kodim08.png",
+        "repository": "Kodak",
+        "mode": "RGB",
+        "width": 768,
+        "height": 512,
+        "res_stratum": "Non-Square (<1K)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.673796,
+        "decoded_pixel_sha256": "889c3740e4ed54ca53d11ae735a44d15fa24fe312b3bd1609a80618a4092c208"
+      },
+      {
+        "name": "div2k_0839",
+        "rel_path": "data/extended/div2k/0839.png",
+        "repository": "DIV2K-valid-HR",
+        "mode": "RGB",
+        "width": 2040,
+        "height": 1356,
+        "res_stratum": "Large (>=1024 / 2K)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 5.604691,
+        "decoded_pixel_sha256": "9b9fe81b9d404db1b2d8c043482eddb501e2e52312852eff6dbea04dda7addad"
+      },
+      {
+        "name": "div2k_0832",
+        "rel_path": "data/extended/div2k/0832.png",
+        "repository": "DIV2K-valid-HR",
+        "mode": "RGB",
+        "width": 2040,
+        "height": 1356,
+        "res_stratum": "Large (>=1024 / 2K)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.619564,
+        "decoded_pixel_sha256": "8d1075c38879f13c1046f24271e162d0dc131e607e0b2f5337a590166833b939"
+      },
+      {
+        "name": "div2k_0842",
+        "rel_path": "data/extended/div2k/0842.png",
+        "repository": "DIV2K-valid-HR",
+        "mode": "RGB",
+        "width": 2040,
+        "height": 1356,
+        "res_stratum": "Large (>=1024 / 2K)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.728889,
+        "decoded_pixel_sha256": "56092c21bec2e20eb7622eaa8352acb5016ccfa1355d94618cce5521050335fd"
+      }
+    ],
+    "T3_bossbase_gray": [
+      {
+        "name": "boss_8710",
+        "rel_path": "data/extended/bossbase/8710.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 5.934965,
+        "decoded_pixel_sha256": "839a550a308357d8445dcbf70b03ff3dd1af7a5866d294867a76c1053b0e9679"
+      },
+      {
+        "name": "boss_5607",
+        "rel_path": "data/extended/bossbase/5607.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 5.518986,
+        "decoded_pixel_sha256": "10a8f2be3fb8a6e6dc1e72e0dcc042f50681fbb137c940c5e59c6a027dabba3e"
+      },
+      {
+        "name": "boss_7308",
+        "rel_path": "data/extended/bossbase/7308.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 5.547704,
+        "decoded_pixel_sha256": "3769a1c254ea5833611a3e8f9e7241024b6fbaec93f15cf3b4f8194e98e084fd"
+      },
+      {
+        "name": "boss_9091",
+        "rel_path": "data/extended/bossbase/9091.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 6.251556,
+        "decoded_pixel_sha256": "667d12a89c81ca94698405e12fbe66f76b32df175caea08f96339c3bb4e76485"
+      },
+      {
+        "name": "boss_6018",
+        "rel_path": "data/extended/bossbase/6018.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Low (<6.5)",
+        "entropy_global": 6.117355,
+        "decoded_pixel_sha256": "9d6df30650c5c956d4fe993dd699ad1b22017b3678ce3039b968f6bfe01480f0"
+      },
+      {
+        "name": "boss_232",
+        "rel_path": "data/extended/bossbase/232.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.231006,
+        "decoded_pixel_sha256": "b22e7903a07b93561a633171d33ea2474909b016cbe95e106e3819ccc4727fe3"
+      },
+      {
+        "name": "boss_6278",
+        "rel_path": "data/extended/bossbase/6278.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.619306,
+        "decoded_pixel_sha256": "88c28444535b05be6cbc5409b13b5ea42f6d558cdc521d019b010577dadf44b3"
+      },
+      {
+        "name": "boss_8418",
+        "rel_path": "data/extended/bossbase/8418.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.859449,
+        "decoded_pixel_sha256": "2b72327478fc7981297385498ab72fd1a8c14ac7ff806613fac39b3c52ce01a4"
+      },
+      {
+        "name": "boss_5275",
+        "rel_path": "data/extended/bossbase/5275.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 6.921506,
+        "decoded_pixel_sha256": "980ca7403c820cb10b5ef0d0aadf5fe96905abadd8e4de3d98a17c2a4924920a"
+      },
+      {
+        "name": "boss_9017",
+        "rel_path": "data/extended/bossbase/9017.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Mid [6.5, 7.4)",
+        "entropy_global": 7.009824,
+        "decoded_pixel_sha256": "0bde2c6ab76f98416b4b885d819593cc706246fcf202f23e140650b63a23e10a"
+      },
+      {
+        "name": "boss_1099",
+        "rel_path": "data/extended/bossbase/1099.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.690231,
+        "decoded_pixel_sha256": "f054b29a36e0911b6de5f7aa700db6e380f218c6f49b7b55e14d03c6c0461fe8"
+      },
+      {
+        "name": "boss_6918",
+        "rel_path": "data/extended/bossbase/6918.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.470513,
+        "decoded_pixel_sha256": "6584c0dcdd9417b54c8436e7e53774de2a8c4109659e37cacd598c262c061450"
+      },
+      {
+        "name": "boss_3185",
+        "rel_path": "data/extended/bossbase/3185.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.644274,
+        "decoded_pixel_sha256": "ebb858a171dad833a5b1dd88c814419597e006043871879f6dcc5a8fd03d0eed"
+      },
+      {
+        "name": "boss_4332",
+        "rel_path": "data/extended/bossbase/4332.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.84128,
+        "decoded_pixel_sha256": "83e2c612219ffd41d2670b820a12d2751e6eb7335479191972601538be92df4e"
+      },
+      {
+        "name": "boss_3881",
+        "rel_path": "data/extended/bossbase/3881.pgm",
+        "repository": "BOSSbase-1.01",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "High (>=7.4)",
+        "entropy_global": 7.65603,
+        "decoded_pixel_sha256": "42c5fe87762595043128ad80c082f6ce5002a0fba7cf5472968e61ee0215551b"
+      }
+    ],
+    "T4_edge": [
+      {
+        "name": "edge_all_zero_256_gray",
+        "rel_path": "data/extended/synthetic_edge/edge_all_zero_256_gray.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "L",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 0.0,
+        "decoded_pixel_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+      },
+      {
+        "name": "edge_all_zero_256_rgb",
+        "rel_path": "data/extended/synthetic_edge/edge_all_zero_256_rgb.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 0.0,
+        "decoded_pixel_sha256": "3381de4ca9f3a477f25989dfc8b744e7916046b7aa369f61a9a2f7dc0963ec9e"
+      },
+      {
+        "name": "edge_all_255_256_gray",
+        "rel_path": "data/extended/synthetic_edge/edge_all_255_256_gray.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "L",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 0.0,
+        "decoded_pixel_sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+      },
+      {
+        "name": "edge_all_255_256_rgb",
+        "rel_path": "data/extended/synthetic_edge/edge_all_255_256_rgb.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "RGB",
+        "width": 256,
+        "height": 256,
+        "res_stratum": "Small (256x256)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 0.0,
+        "decoded_pixel_sha256": "c1f7d702a80ae5e7dc52d62ef2577cbbb25c045d6dda3a49a872130518f48cc0"
+      },
+      {
+        "name": "edge_single_impulse_512_gray",
+        "rel_path": "data/extended/synthetic_edge/edge_single_impulse_512_gray.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 7.4e-05,
+        "decoded_pixel_sha256": "b17e88962b16fa49930af47381603051d5e3236effe31b34eebd2f5322cb9d62"
+      },
+      {
+        "name": "edge_single_impulse_512_rgb",
+        "rel_path": "data/extended/synthetic_edge/edge_single_impulse_512_rgb.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "RGB",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 2.7e-05,
+        "decoded_pixel_sha256": "c29c8706ac61d7b788b2ecd840f02118c49f13ff2e8d19cd3307f66d1bca8c15"
+      },
+      {
+        "name": "edge_checkerboard_512_gray",
+        "rel_path": "data/extended/synthetic_edge/edge_checkerboard_512_gray.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "L",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 1.0,
+        "decoded_pixel_sha256": "0f4f327db8078f7804b9640fddba58e01cfec8a91453b7fc52644619494b0727"
+      },
+      {
+        "name": "edge_checkerboard_512_rgb",
+        "rel_path": "data/extended/synthetic_edge/edge_checkerboard_512_rgb.png",
+        "repository": "Synthetic-PetriAEAD",
+        "mode": "RGB",
+        "width": 512,
+        "height": 512,
+        "res_stratum": "Medium (512x512)",
+        "entropy_stratum_final": "Edge (Synthetic)",
+        "entropy_global": 1.0,
+        "decoded_pixel_sha256": "8f039c8a583b261d886fae9e56dc92380370b612d5e7e062ac0ae831a606c9c3"
+      }
+    ]
+  }
+}

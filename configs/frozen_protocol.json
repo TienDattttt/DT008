@@ -1,0 +1,470 @@
+{
+  "protocol_version": "frozen-v1",
+  "created_at_utc": "2026-12-07T13:55:31.198253+00:00",
+  "frozen_before_test": true,
+  "dev_only_calibration_verified": true,
+  "master_seed": 20261207,
+  "hardware_env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "pillow": "11.3.0",
+    "cryptography": "50.0.2",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "cpu_info": "CPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU @ 2.00GHz\nNUMA node0 CPU(s):                       0,1",
+    "mem_info": "total        used        free      shared  buff/cache   available\nMem:            12Gi       2.6Gi       3.0Gi       3.2Mi       7.4Gi        10Gi",
+    "single_thread_env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "models": {
+    "M0_tyag019": {
+      "profile": "declared-v1",
+      "key_seed": 20261025,
+      "key_fingerprint_sha256": "d077c0fbc5ce770ad1128f24d6902e5b7f1fa917bd2fcabbbe7be379d4f67c0f",
+      "key_bytes_int64": 1050624,
+      "nonce_bytes": 16,
+      "mixing_steps": 256,
+      "warmup_steps": 1024,
+      "overhead_bytes": 16,
+      "aead": false,
+      "implementation": "Python/NumPy (src/petri_cipher/core.py exact)"
+    },
+    "M0_counter": {
+      "key_bytes": 32,
+      "nonce_bytes": 16,
+      "kdf": "HKDF-SHA256",
+      "hash": "SHA-256",
+      "bytes_per_hash": 32,
+      "cipher_layer": "1D-XOR-CBC",
+      "overhead_bytes": 28,
+      "aead": false,
+      "implementation": "Python/NumPy"
+    },
+    "M1_sparse_petri": {
+      "key_bytes": 32,
+      "nonce_bytes": 16,
+      "kdf": "HKDF-SHA256",
+      "petri_topology": "RC-SPN (Doubly-Balanced Reversible Capacitated)",
+      "degree_d": 4,
+      "place_capacity_c_max": 15,
+      "warmup_steps": 128,
+      "selector": "SHA-256-CTR (uint32)",
+      "hash": "SHA-256",
+      "bytes_per_hash": 32,
+      "cipher_layer": "1D-XOR-CBC",
+      "overhead_bytes": 28,
+      "aead": false,
+      "implementation": "Python/NumPy"
+    },
+    "M2_petri_aead": {
+      "inherits": "M1_sparse_petri",
+      "diffusion_rounds": 2,
+      "diffusion_core": "Key-Whiten + 2D Row-Col Nonlinear (AES S-box + mod 256) + Middle Global Perm",
+      "aead_mode": "SIV-HMAC-SHA256 (RFC 5297 paradigm)",
+      "rgb_mode": "channel-wise (isolates G14)",
+      "overhead_bytes_gray": 60,
+      "overhead_bytes_rgb": 124,
+      "aead": true,
+      "implementation": "Python/NumPy"
+    },
+    "M3_petri_aead_rgb": {
+      "inherits": "M2_petri_aead",
+      "cross_channel": true,
+      "cross_channel_operator": "4-step Invertible Nonlinear RGB Mix + Global HxWx3 Perm",
+      "rgb_mode": "joint-cross-channel",
+      "overhead_bytes": 60,
+      "aead": true,
+      "implementation": "Python/NumPy"
+    },
+    "B1_aes_256_ctr": {
+      "library": "cryptography 50.0.2",
+      "key_bytes": 32,
+      "nonce_bytes": 16,
+      "overhead_bytes": 28,
+      "aead": false,
+      "implementation": "C / OpenSSL AES-NI"
+    },
+    "B2_aes_256_gcm": {
+      "library": "cryptography 50.0.2",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "tag_bytes": 16,
+      "overhead_bytes": 40,
+      "aead": true,
+      "implementation": "C / OpenSSL AES-NI"
+    },
+    "B3_chacha20_poly1305": {
+      "library": "cryptography 50.0.2",
+      "key_bytes": 32,
+      "nonce_bytes": 12,
+      "tag_bytes": 16,
+      "overhead_bytes": 40,
+      "aead": true,
+      "implementation": "C / OpenSSL AVX2/SW"
+    },
+    "B4_chaos_2d_diff": {
+      "family": "2D Logistic-Sine Coupling Map (Hua et al. 2015 paradigm) + Perm + 2-Pass 2D Diff",
+      "key_bytes": 32,
+      "nonce_bytes": 16,
+      "transient_steps": 200,
+      "lanes": 256,
+      "overhead_bytes": 28,
+      "aead": false,
+      "implementation": "Python/NumPy"
+    }
+  },
+  "thresholds": {
+    "nist_sts_archive_sha256": "0238d2f1d26e120e3cc748ed2d4c674cdc636de37fc4027c76cc2a394fff9157",
+    "nist_alpha": 0.01,
+    "nist_sequences": 100,
+    "nist_bits_per_sequence": 1000000,
+    "nist_uniformity_p_t_min": 0.0001,
+    "wu_differential_alpha": 0.05,
+    "differential_trials": 100,
+    "differential_pass_rate_min": 0.95,
+    "ber_target_range_pct": [
+      49.0,
+      51.0
+    ],
+    "chi_square_alpha": 0.05,
+    "chi_square_df": 255,
+    "chi_square_critical": 293.2478,
+    "lse_k": 30,
+    "lse_tb": 1936,
+    "lse_alpha": 0.05,
+    "lse_exact_interval_single_channel": [
+      7.8993,
+      7.9056
+    ],
+    "lse_exact_interval_rgb_3ch_mean": [
+      7.90063,
+      7.90427
+    ],
+    "lse_wu2013_table1_reference_note": {
+      "published_bounds": [
+        7.9019013,
+        7.9030373
+      ],
+      "audit_finding": "Published Table 1 divides block SD by k=30 instead of sqrt(30), yielding ~71.4% false rejection on True Uniform; both intervals are logged transparently."
+    },
+    "max_abs_correlation": 0.01,
+    "key_sensitivity_trials": 30,
+    "tamper_trials": 1000,
+    "tamper_rejection_rate_required": 1.0,
+    "kpa_nonce_reuse_max_psnr_db": 10.0,
+    "timing_warmup_runs": 1,
+    "timing_repeats": 30,
+    "timing_order": "rotated-order single-thread on same Colab runtime"
+  },
+  "dev_calibration_evidence": {
+    "dev_images_used": [
+      "boss_5948",
+      "boss_9954",
+      "dev_4level_mosaic_256_rgb",
+      "dev_binary_mosaic_256_gray",
+      "kodak_kodim01",
+      "sipi_splash"
+    ],
+    "calibration_a_petri_grid": [
+      {
+        "d": 4,
+        "c_max": 7,
+        "max_drift": 0,
+        "total_halts": 0,
+        "total_sat256": 0,
+        "en_mean": 117.33,
+        "en_min": 68,
+        "en_max": 176,
+        "token_entropy_bits": 2.97,
+        "token_entropy_ratio": 0.9901,
+        "throughput_MB_s": 7.089
+      },
+      {
+        "d": 4,
+        "c_max": 11,
+        "max_drift": 0,
+        "total_halts": 0,
+        "total_sat256": 0,
+        "en_mean": 148.83,
+        "en_min": 95,
+        "en_max": 205,
+        "token_entropy_bits": 3.547,
+        "token_entropy_ratio": 0.9894,
+        "throughput_MB_s": 7.537
+      },
+      {
+        "d": 4,
+        "c_max": 15,
+        "max_drift": 0,
+        "total_halts": 0,
+        "total_sat256": 0,
+        "en_mean": 168.53,
+        "en_min": 120,
+        "en_max": 227,
+        "token_entropy_bits": 3.951,
+        "token_entropy_ratio": 0.9877,
+        "throughput_MB_s": 7.843
+      },
+      {
+        "d": 8,
+        "c_max": 15,
+        "max_drift": 0,
+        "total_halts": 0,
+        "total_sat256": 0,
+        "en_mean": 112.1,
+        "en_min": 54,
+        "en_max": 206,
+        "token_entropy_bits": 3.944,
+        "token_entropy_ratio": 0.9861,
+        "throughput_MB_s": 5.114
+      },
+      {
+        "d": 8,
+        "c_max": 31,
+        "max_drift": 0,
+        "total_halts": 0,
+        "total_sat256": 0,
+        "en_mean": 162.9,
+        "en_min": 93,
+        "en_max": 240,
+        "token_entropy_bits": 4.922,
+        "token_entropy_ratio": 0.9844,
+        "throughput_MB_s": 6.0
+      }
+    ],
+    "calibration_b_warmup": [
+      {
+        "warmup_steps": 0,
+        "mean_L1_from_M0": 0.0,
+        "sd_L1": 0.0,
+        "pct_places_changed": 0.0
+      },
+      {
+        "warmup_steps": 16,
+        "mean_L1_from_M0": 0.4117,
+        "sd_L1": 0.0441,
+        "pct_places_changed": 36.13
+      },
+      {
+        "warmup_steps": 32,
+        "mean_L1_from_M0": 0.6547,
+        "sd_L1": 0.0614,
+        "pct_places_changed": 53.28
+      },
+      {
+        "warmup_steps": 64,
+        "mean_L1_from_M0": 0.9992,
+        "sd_L1": 0.0646,
+        "pct_places_changed": 69.8
+      },
+      {
+        "warmup_steps": 128,
+        "mean_L1_from_M0": 1.3914,
+        "sd_L1": 0.0799,
+        "pct_places_changed": 77.58
+      },
+      {
+        "warmup_steps": 256,
+        "mean_L1_from_M0": 1.793,
+        "sd_L1": 0.1279,
+        "pct_places_changed": 83.63
+      }
+    ],
+    "calibration_c_diffusion_rounds": [
+      {
+        "rounds": 1,
+        "dev_image": "dev_binary_mosaic_256_gray",
+        "enc_core_ms": 8.47,
+        "npcr": 100.0,
+        "uaci": 33.6513,
+        "ber": 50.2068,
+        "wu_pass": false,
+        "corner_bits_flipped": 3
+      },
+      {
+        "rounds": 1,
+        "dev_image": "dev_4level_mosaic_256_rgb",
+        "enc_core_ms": 17.72,
+        "npcr": 100.0,
+        "uaci": 33.5157,
+        "ber": 50.0945,
+        "wu_pass": true,
+        "corner_bits_flipped": 1
+      },
+      {
+        "rounds": 1,
+        "dev_image": "boss_5948",
+        "enc_core_ms": 31.99,
+        "npcr": 100.0,
+        "uaci": 33.5974,
+        "ber": 50.2216,
+        "wu_pass": false,
+        "corner_bits_flipped": 4
+      },
+      {
+        "rounds": 1,
+        "dev_image": "sipi_splash",
+        "enc_core_ms": 53.64,
+        "npcr": 100.0,
+        "uaci": 33.587,
+        "ber": 50.2038,
+        "wu_pass": false,
+        "corner_bits_flipped": 7
+      },
+      {
+        "rounds": 2,
+        "dev_image": "dev_binary_mosaic_256_gray",
+        "enc_core_ms": 38.43,
+        "npcr": 99.5834,
+        "uaci": 33.5679,
+        "ber": 49.9851,
+        "wu_pass": true,
+        "corner_bits_flipped": 6
+      },
+      {
+        "rounds": 2,
+        "dev_image": "dev_4level_mosaic_256_rgb",
+        "enc_core_ms": 102.52,
+        "npcr": 99.647,
+        "uaci": 33.451,
+        "ber": 50.0095,
+        "wu_pass": true,
+        "corner_bits_flipped": 5
+      },
+      {
+        "rounds": 2,
+        "dev_image": "boss_5948",
+        "enc_core_ms": 131.64,
+        "npcr": 99.617,
+        "uaci": 33.4702,
+        "ber": 49.942,
+        "wu_pass": true,
+        "corner_bits_flipped": 3
+      },
+      {
+        "rounds": 2,
+        "dev_image": "sipi_splash",
+        "enc_core_ms": 405.37,
+        "npcr": 99.6043,
+        "uaci": 33.4953,
+        "ber": 49.9986,
+        "wu_pass": true,
+        "corner_bits_flipped": 6
+      }
+    ],
+    "calibration_d_dev_sanity": [
+      {
+        "model": "M0_counter",
+        "enc_ms": 26.27,
+        "dec_ms": 23.35,
+        "H": 7.99978,
+        "LSE": 7.90444,
+        "LSE_ok": false,
+        "Chi2": 242.65,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00291,
+        "max_r_cross": 0.00196
+      },
+      {
+        "model": "M1_sparse_petri",
+        "enc_ms": 157.56,
+        "dec_ms": 171.41,
+        "H": 7.99976,
+        "LSE": 7.90349,
+        "LSE_ok": true,
+        "Chi2": 260.48,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00395,
+        "max_r_cross": 0.00128
+      },
+      {
+        "model": "M2_petri_aead",
+        "enc_ms": 856.13,
+        "dec_ms": 699.59,
+        "H": 7.99975,
+        "LSE": 7.90236,
+        "LSE_ok": true,
+        "Chi2": 267.49,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00223,
+        "max_r_cross": 0.00079
+      },
+      {
+        "model": "M3_petri_aead_rgb",
+        "enc_ms": 898.62,
+        "dec_ms": 696.5,
+        "H": 7.99976,
+        "LSE": 7.90264,
+        "LSE_ok": true,
+        "Chi2": 259.47,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00307,
+        "max_r_cross": 0.00191
+      },
+      {
+        "model": "B1_aes_256_ctr",
+        "enc_ms": 0.64,
+        "dec_ms": 0.45,
+        "H": 7.99976,
+        "LSE": 7.90447,
+        "LSE_ok": false,
+        "Chi2": 266.64,
+        "Chi2_ok": true,
+        "max_r_intra": 0.0035,
+        "max_r_cross": 0.00129
+      },
+      {
+        "model": "B2_aes_256_gcm",
+        "enc_ms": 0.89,
+        "dec_ms": 0.51,
+        "H": 7.99979,
+        "LSE": 7.90321,
+        "LSE_ok": true,
+        "Chi2": 227.77,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00252,
+        "max_r_cross": 0.00316
+      },
+      {
+        "model": "B3_chacha20_poly1305",
+        "enc_ms": 0.64,
+        "dec_ms": 0.46,
+        "H": 7.99974,
+        "LSE": 7.90245,
+        "LSE_ok": true,
+        "Chi2": 285.47,
+        "Chi2_ok": true,
+        "max_r_intra": 0.00351,
+        "max_r_cross": 0.00177
+      },
+      {
+        "model": "B4_chaos_2d_diff",
+        "enc_ms": 277.78,
+        "dec_ms": 258.15,
+        "H": 7.9998,
+        "LSE": 7.9033,
+        "LSE_ok": true,
+        "Chi2": 222.14,
+        "Chi2_ok": true,
+        "max_r_intra": 0.0018,
+        "max_r_cross": 0.00118
+      }
+    ],
+    "nist_10seq_smoke_test": {
+      "total_subtests": 188,
+      "applicable_subtests": 188,
+      "proportion_passed": 187,
+      "uniformity_passed": 0,
+      "both_passed": 187,
+      "sequences": 10,
+      "sequence_bits": 1000000,
+      "alpha": 0.01,
+      "elapsed_seconds": 28.785
+    }
+  }
+}

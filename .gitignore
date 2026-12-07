@@ -1,4 +1,8 @@
 .venv/
+.agents/
+.agent/
+.gemini/
+.ipynb_checkpoints/
 .tools/
 __pycache__/
 *.py[cod]
