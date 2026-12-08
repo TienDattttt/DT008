@@ -1,3 +1,4 @@
+https://canva.link/zhuabuzgqv1dyh1
 # Tái lập mã hóa ảnh bằng Petri net và SHA-256
 
 Dự án học tập tái lập nghiên cứu **Enhancing grayscale image encryption through
